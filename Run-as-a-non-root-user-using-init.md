@@ -88,7 +88,7 @@ apt install weewx
 2.  Stop WeeWX if it is running:
     ```
     shell
-    sudo /etc/init.d/weewx stop 
+    sudo /etc/init.d/weewx start
     ```
 
 3.  Rather than edit the startup script directly (and risk losing changes each update), we override parameters by creating a file `/etc/default/weewx` (if it doesn't exist already), in which we specify the user, and a location for the process ID (PID) file. For example:
@@ -114,7 +114,7 @@ apt install weewx
 6.  Start WeeWX and check status
     ```
     shell
-    /etc/init.d/weewx start
+    /etc/init.d/weewx status
     /etc/init.d/weewx status
     ``` 
 

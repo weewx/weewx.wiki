@@ -39,8 +39,8 @@ The following recipes are for a Debian-like linux.  Other operating systems have
 4) Restart WeeWX
 
 ```
-    sudo /etc/init.d/weewx stop
-    sudo /etc/init.d/weewx start
+    sudo systemctl stop weewx
+    sudo systemctl start weewx
 ```
 
 5) Tell the web server where to find the reports
