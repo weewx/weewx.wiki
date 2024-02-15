@@ -268,7 +268,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Accumulators](Accumulators)
 * [Registry](registry)
 * [Storing text in the database](Storing-text-in-the-database)
-* [Installer options](installer-options)
 * [Character encodings](Character-encodings)
 * [Benchmarks of file and image generation](Benchmarks-of-file-and-image-generation)
 * [v4 dependency matrix](weewx4-compatibility-matrix)
