@@ -34,7 +34,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 #### WeeWX configuration and installation
 * [Change from one driver to another](Change-driver)
 * [Run multiple instances of WeeWX on one computer](weewx-multi)
-* [Convert from setup.py to deb](How%20to%20convert%20from%20setup.py%20install%20to%20debian%20install)
 * [Migrating `setup.py` installs to Version 5](v5-upgrade)
 * [Implement a multi-threaded service](multi-threaded-service)
 * [Colorize the UV index](Colored%20UV%20index)
