@@ -202,9 +202,9 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [NeoWX](https://neoground.com/projects/neowx) :heavy_check_mark:
 * [NeoWX Material](https://neoground.com/projects/neowx-material) :heavy_check_mark:
 * [Niculskin](https://gitlab.com/ngulden/niculskin)
-* [Responsive](responsive)
+* [Responsive](https://github.com/dcapslock/weewx-responsive-skin)
 * [simple](simple)
-* [SteelSeries Weather Gauges](steelseries) :heavy_check_mark:
+* [SteelSeries Weather Gauges](https://github.com/gjr80/weewx-steelseries) :heavy_check_mark:
 * [SVG weather symbols and icons](https://github.com/roe-dl/weathericons) - not a complete skin but only the symbols and icons in Scalable Vector Graphics format
 * [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
 * [Washboard](https://gitlab.com/jquagga/Washboard)
@@ -243,7 +243,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="http://www.regionalwetter-sa.de/favicon.ico" width=16 /> [Regionalwetter Sachsen-Anhalt](https://github.com/roe-dl/weewx-rwsa) :heavy_check_mark:
 * <img src="https://www.infoclimat.fr/images/footer_IClogo.png" width='16'/> [Réseau Static de www.infoclimat.fr](https://github.com/AssociationInfoclimat/StatIC-WeeWX)
 * <img src="https://rp5.ru/favicon.ico" width='16'/> [RP5](https://github.com/sapegin-o1eg/weewx-rp5)
-* <img src="http://weewx.com/consumers/seg.ico" width='16'/> [smart energy groups](seg)
 * <img src="http://thingspeak.com/favicon.ico" width='16'/> [thingspeak](thingspeak) :heavy_check_mark:
 * <img src="http://twitter.com/favicon.ico" width='16'/> [twitter](twitter) :heavy_check_mark:
 * <img src="http://weatherbug.com/favicon.ico" width='16'/> [weatherbug](weatherbug) :heavy_check_mark:
