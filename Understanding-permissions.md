@@ -302,7 +302,7 @@ ExecStart=authbind --deep weewxd /etc/weewx/weewx.conf
 # Reload the systemd configuration then restart weewxd
 sudo systemctl daemon-reload
 sudo systemctl stop weewx
-sudo systemctl daemon-reload
+sudo systemctl start weewx
 ```
 
 Here is the man page for authbind:
