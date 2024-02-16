@@ -164,6 +164,7 @@ For the WH23xx weather station, a USB-connected device with idVendor=10c4, idPro
 ```
 SUBSYSTEM=="usb",ATTRS{idVendor}=="10c4",ATTRS{idProduct}=="8468",MODE="0664",GROUP="weewx"
 ```
+_Thanks to WeeWX user Michael Waldor_
 
 #### Example: add user to group in a udev rule
 
@@ -197,6 +198,8 @@ For Linux systems, your options include:
 - use `CAP_NET_BIND_SERVICE`
 - use `iptables` to redirect traffic from port 80 to a high port
 
+#### reverse proxy
+
 The reverse proxy is perhaps the most robust approach.  If you make interceptor listen on port 8080, the reverse proxy configuration looks something like this:
 ```
 location / { 
@@ -210,15 +213,43 @@ location / {
 }
 ```
 
+#### authbind
+
+The following recipe will permit the `weewxd` process to listen on port 80.
+
+_Thanks to WeeWX user Graham Knights_
+
+```
+# Install authbind
+sudo apt install authbind
+
+# Configure authbind to allow weewx
+sudo touch /etc/authbind/byport/80
+sudo chown weewx /etc/authbind/byport/80
+sudo chmod 777 /etc/authbind/byport/80
+
+# Modifiy the systemd unit file - add 'authbind --deep' before 'weewxd'
+ExecStart=authbind --deep weewxd /etc/weewx/weewx.conf
+
+# Reload the systemd configuration then restart weewxd
+sudo systemctl daemon-reload
+sudo systemctl stop weewx
+sudo systemctl daemon-reload
+```
+
 Here is the man page for authbind:
 
 https://manpages.ubuntu.com/manpages/noble/en/man1/authbind.1.html
+
+#### CAP_NET_BIND_SERVICE
 
 Stack overflow and superuser have details about CAP_NET_BIND_SERVICE:
 
 https://stackoverflow.com/questions/413807/is-there-a-way-for-non-root-processes-to-bind-to-privileged-ports-on-linux
 
 https://superuser.com/questions/710253/allow-non-root-process-to-bind-to-port-80-and-443
+
+#### re-routing using iptables
 
 Serverfault shows how to do the iptables redirect:
 
