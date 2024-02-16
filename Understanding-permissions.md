@@ -221,7 +221,7 @@ _Thanks to WeeWX user Michael Waldor_
 
 The SDR (software-defined radio) software, `rtl-sdr`, typically installs its udev rules with permissions granted to a dedicated group.  This might be `plugdev` or `plughw` - look at the rules in `/etc/udev/rules.d` to find out.  In this case, the rules are installed, but you must put the user who runs `weewxd` into the group specified in the rules. 
 
-This is one of the udev rules from the file `/etc/udev/rules.d/rtl-sdr.rules` that was installed by the `rtl-sdr` package when compiled from source: 
+This is one of the udev rules from the file `/etc/udev/rules.d/rtl-sdr.rules` that was installed by the `rtl-sdr` package when compiled from source.  It defines read/write permissions for anyone in the `plugdev` group.
 ```
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2832", ENV{ID_SOFTWARE_RADIO}="1", MODE="0660", GROUP="plugdev"
 ```
