@@ -162,7 +162,7 @@ sudo journalctl -u weewx
 
 ### How to fix file permissions
 
-The user running `weewxd` must have permissions to read and write the the database (for sqlite) and report directories and files.  Files should be `664` and directories should be `775`.  The owner should be the user running `weewxd`.
+The user running `weewxd` must have permissions to read and write the database files (for sqlite) and the report files.  Files should be `664` and directories should be `775`.  The owner should be the user running `weewxd`.
 
 The following instructions are for user `weewx`, configuration directory `WEEWX_ROOT` of `/etc/weewx`, report directory `HTML_ROOT` of `/var/www/html/weewx`, and database directory `SQLITE_ROOT` of `/var/lib/weewx`.  This is typical for a DEB/RPM installation.
 
