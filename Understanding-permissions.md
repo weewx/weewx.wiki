@@ -268,7 +268,7 @@ For Linux systems, your options include:
 
 #### reverse proxy
 
-The reverse proxy is perhaps the most robust approach.  If you make interceptor listen on port 8080, the reverse proxy configuration looks something like this:
+The reverse proxy is perhaps the most robust approach.  If you make interceptor listen on port 8080, then install a reverse proxy configuration so that requests on port 80 are redirected to port 8080.  The reverse proxy configuration for `nginx` looks something like this:
 ```
 location / { 
   proxy_set_header X-Is-Reverse-Proxy "true";
