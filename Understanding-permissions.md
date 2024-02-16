@@ -4,9 +4,9 @@ This is an introduction to how permissions work in a Unix environment, with func
 
 Sometimes permissions and/or ownership get mixed up, typically when attaching USB and/or serial devices, upgrading from a pre-V5 installation, or when you copy files or backups from one machine to another.
 
-* [How to fix permissions on files/directories](#how-to-fix-permissions)
-* [Access to USB and/or serial devices](#readingwriting-data-to-a-device)
-* [Access to network resources](#binding-to-a-network-port)
+* [How to fix permissions on files/directories](#how-to-fix-file-permissions)
+* [How to fix permissions on USB and/or serial devices](#how-to-fix-device-permissions)
+* [How to fix permissions when binding to a network port](#how-to-fix-network-permissions)
 
 There are two general classes of users in a Unix environment: (1) privileged and (2) unprivileged.  A privileged user has the ability to do things to the system that affect how the system operates and could break the system if applied incorrectly.  For example, administrative privileges are typically required to upgrade the operating system or to install system software.  An unprivileged user can run software and save data, but only in ways that would not break the system. Usually you login to a computer as an unprivileged user, then you only *escalate* privilege when you do specific, administrative activities.  This helps prevent silly mistakes, and it provides a layer of protection against malicious behavior.
 
@@ -146,7 +146,42 @@ sudo journalctl -u weewx
 ```
 
 
-### Reading/writing data to a device
+### How to fix file permissions
+
+These instructions are for fixing the permissions and ownership of files in a DEB/RPM installation.  Files should be `664` and directories should be `775`.  Owner should be `weewx` and group should be `weewx`.
+
+For the `WEEWX_ROOT` directory (configuration file, skins, and other extensions):
+```
+# set the permissions
+sudo find /etc/weewx -type d -exec chmod 2775 {} \;
+sudo find /etc/weewx -type f -exec chmod 664 {} \;
+# set the owner and group
+sudo chown -R weewx /etc/weewx
+sudo chgrp -R weewx /etc/weewx
+```
+
+For the `HTML_ROOT` directory:
+```
+# set the permissions
+sudo find /var/www/html/weewx -type d -exec chmod 2775 {} \;
+sudo find /var/www/html/weewx -type f -exec chmod 664 {} \;
+# set the owner and group
+sudo chown -R weewx /var/www/html/weewx
+sudo chgrp -R weewx /var/www/html/weewx
+```
+
+For the `SQLITE_ROOT` directory:
+```
+# set the permissions
+sudo find /var/lib/weewx -type d -exec chmod 2775 {} \;
+sudo find /var/lib/weewx -type f -exec chmod 664 {} \;
+# set the owner and group
+sudo chown -R weewx /var/lib/weewx
+sudo chgrp -R weewx /var/lib/weewx
+```
+
+
+### How to fix device permissions
 
 First of all, most USB and serial devices are accessible to only one process at a time.  For example, if `weewxd` is running and communicating with the device `/dev/ttyUSB0`, then you will not be able to read/write to the device `/dev/ttyUSB0` even if you have sufficient permissions.
 
@@ -166,26 +201,43 @@ SUBSYSTEM=="usb",ATTRS{idVendor}=="10c4",ATTRS{idProduct}=="8468",MODE="0664",GR
 ```
 _Thanks to WeeWX user Michael Waldor_
 
-#### Example: add user to group in a udev rule
+#### Example: add the weewx user to group in a udev rule
 
-The SDR (software-defined radio) software, `rtl-sdr`, typically installs its udev rules with permissions granted to a dedicated group.  This might be `plugdev` or `plughw` - look at the rules in `/etc/udev/rules.d` to find out.  In this case, the rules are installed, but you must put the user who runs `weewxd` into the group specified in the rules.  
+The SDR (software-defined radio) software, `rtl-sdr`, typically installs its udev rules with permissions granted to a dedicated group.  This might be `plugdev` or `plughw` - look at the rules in `/etc/udev/rules.d` to find out.  In this case, the rules are installed, but you must put the user who runs `weewxd` into the group specified in the rules. 
 
-For example, this would grant permissions by putting the `weewx` user into the group `plugdev`:
+This is one of the udev rules from the file `/etc/udev/rules.d/rtl-sdr.rules` that was installed by the `rtl-sdr` package when compiled from source: 
+```
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2832", ENV{ID_SOFTWARE_RADIO}="1", MODE="0660", GROUP="plugdev"
+```
+
+Use `usermod` to grant permissions.  For example, this would grant permissions by putting the `weewx` user into the group `plugdev`:
 ```
 sudo usermod -aG plugdev weewx
 ```
 
-#### Example: add user to group defined on a device
+#### Example: add the weewx user to group defined on a device
 
 The serial port on many systems is configured so that anyone in the `dialout` group can read/write the serial ports.  So if you use a weather station connected to a serial port (e.g., a Davis station connected by serial or USB-to-serial), you must ensure that the user running WeeWX is in the group that can read/write the serial port.
 
-For example, this would grant permissions by putting the `weewx` user into the group `dialout`:
+There are a few names you might encounter for serial ports, including:
+* `/dev/ttyUSB0` - serial port when using a USB-to-serial adapter on a Linux system
+* `/dev/ttyS0` - first physical serial port on a x86-based Linux system
+* `/dev/ttyAMA0` - first physical serial port on an ARM-based Linux system
+* `/dev/cuaU0.0` - serial port on a BSD system
+* `/dev/tty.PL2303-*` - USB-to-serial adapter on a macOS system
+
+You can check the device permissions using the `ls` command:
+```
+ls -l /dev/ttyS0
+crw-rw---- 1 root dialout 4, 64 Dec 31 11:51 /dev/ttyS0
+```
+Use `usermod` to grant permissions.  For example, this would grant permissions by putting the `weewx` user into the group `dialout`:
 ```
 sudo usermod -aG dialout weewx
 ```
 
 
-### Binding to a network port
+### How to fix network permissions
 
 If you use the `interceptor` driver to listen on port 80, you might have problems when you run `weewxd` as a non-root user.  This is because only root is allowed to bind to ports lower than 1024.
 
@@ -254,38 +306,3 @@ https://superuser.com/questions/710253/allow-non-root-process-to-bind-to-port-80
 Serverfault shows how to do the iptables redirect:
 
 https://serverfault.com/questions/112795/how-to-run-a-server-on-port-80-as-a-normal-user-on-linux
-
-
-### How to fix permissions
-
-These instructions are for fixing the permissions and ownership of files in a DEB/RPM installation.  Files should be `664` and directories should be `775`.  Owner should be `weewx` and group should be `weewx`.
-
-For the `WEEWX_ROOT` directory (configuration file, skins, and other extensions):
-```
-# set the permissions
-sudo find /etc/weewx -type d -exec chmod 2775 {} \;
-sudo find /etc/weewx -type f -exec chmod 664 {} \;
-# set the owner and group
-sudo chown -R weewx /etc/weewx
-sudo chgrp -R weewx /etc/weewx
-```
-
-For the `HTML_ROOT` directory:
-```
-# set the permissions
-sudo find /var/www/html/weewx -type d -exec chmod 2775 {} \;
-sudo find /var/www/html/weewx -type f -exec chmod 664 {} \;
-# set the owner and group
-sudo chown -R weewx /var/www/html/weewx
-sudo chgrp -R weewx /var/www/html/weewx
-```
-
-For the `SQLITE_ROOT` directory:
-```
-# set the permissions
-sudo find /var/lib/weewx -type d -exec chmod 2775 {} \;
-sudo find /var/lib/weewx -type f -exec chmod 664 {} \;
-# set the owner and group
-sudo chown -R weewx /var/lib/weewx
-sudo chgrp -R weewx /var/lib/weewx
-```
