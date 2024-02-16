@@ -260,11 +260,11 @@ If you use the `interceptor` driver to listen on port 80, you might have problem
 For Linux systems, your options include:
 
 - run `nginx` with a reverse proxy rule to send traffic to `weewxd`
-- run `weewxd` as `root:root`
-- listen on a higher port (this only works if you can change the port on whatever is sending data)
 - use `authbind` to let `weewx:weewx` bind to port 80
 - use `CAP_NET_BIND_SERVICE`
 - use `iptables` to redirect traffic from port 80 to a high port
+- run `weewxd` as `root:root`
+- listen on a higher port (this only works if you can change the port on whatever is sending data)
 
 #### reverse proxy
 
