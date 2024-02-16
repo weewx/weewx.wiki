@@ -78,7 +78,7 @@ groups
 
 If somehow you were not added to the `weewx` group, you can add yourself.  Note that you must create a new shell/terminal to see the group change.  Or you can log out then log back in.
 ```
-sudo usermod -a -g weewx $USER
+sudo usermod -a -G weewx $USER
 ```
 
 
