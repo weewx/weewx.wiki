@@ -294,7 +294,7 @@ sudo apt install authbind
 # Configure authbind to allow weewx
 sudo touch /etc/authbind/byport/80
 sudo chown weewx /etc/authbind/byport/80
-sudo chmod 777 /etc/authbind/byport/80
+sudo chmod 755 /etc/authbind/byport/80
 
 # Modifiy the systemd unit file - add 'authbind --deep' before 'weewxd'
 ExecStart=authbind --deep weewxd /etc/weewx/weewx.conf
