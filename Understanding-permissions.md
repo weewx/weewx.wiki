@@ -176,7 +176,7 @@ sudo chown -R weewx /etc/weewx
 sudo chgrp -R weewx /etc/weewx
 ```
 
-For the `HTML_ROOT` directory:
+For the `HTML_ROOT` directory (location of reports):
 ```
 # set the permissions
 sudo find /var/www/html/weewx -type d -exec chmod 2775 {} \;
@@ -186,7 +186,7 @@ sudo chown -R weewx /var/www/html/weewx
 sudo chgrp -R weewx /var/www/html/weewx
 ```
 
-For the `SQLITE_ROOT` directory:
+For the `SQLITE_ROOT` directory (location of sqlite databases):
 ```
 # set the permissions
 sudo chmod 2775 /var/lib/weewx
