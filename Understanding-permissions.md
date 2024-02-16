@@ -11,7 +11,7 @@ Sometimes permissions and/or ownership get mixed up, typically when attaching US
 There are two general classes of users in a Unix environment: (1) privileged and (2) unprivileged.  A privileged user has the ability to do things to the system that affect how the system operates and could break the system if applied incorrectly.  For example, administrative privileges are typically required to upgrade the operating system or to install system software.  An unprivileged user can run software and save data, but only in ways that would not break the system. Usually you login to a computer as an unprivileged user, then you only *escalate* privilege when you do specific, administrative activities.  This helps prevent silly mistakes, and it provides a layer of protection against malicious behavior.
 
 * [Privilege escalation: sudo vs su](#sudo-vs-su)
-* [The user `weewx`](#the-weewx-user-and-group)
+* [The WeeWX user](#the-weewx-user)
 
 For each file and directory, there is a set of permissions that define who can read and write that file or directory.  The permissions are defined by `owner`, `group`, and `world`.  This lets you say "only bill can write to file X, but anyone can read it", or "anyone in the `weewx` group can write to this directory, and no one else can even read it".
 
@@ -49,13 +49,27 @@ Files and directories in your `HOME` directory do not have these restrictions.
 Here are some situations where permissions matter when you are using WeeWX.
 
 
-### The user and group `weewx`
+### The WeeWX user
 
 Before V5, WeeWX ran as the user `root`.  When WeeWX runs as the `root` user, runtime permissions are not an issue &mdash; `root` has permission to do anything.  However, any user other than `root` would have to become `root` in order to make changes to the configuration.
 
 Starting with V5, WeeWX runs as a non-root user, either the dedicated `weewx` user (DEB/RPM installs), or the user who installed WeeWX (pip installs).  Running as a non-root user is considered best practice &mdash; it minimizes the damage to the system should something go awry, and it is more secure against nefarious attacks.  However, it requires that permissions are configured for reading data from the weather station (typically USB or serial devices, or perhaps network interfaces), saving data to the database, and saving data to the files and directories that constitute the reports.
 
-For DEB/RPM installations, the WeeWX configuration files and skins are owned by the `weewx` user.  The files are also in a group called `weewx`, so anyone in the `weewx` group will also have permission to modify the files.  For DEB/RPM installations, the installer puts you into the `weewx` group.  When you are in the `weewx` group, you do not have to `sudo` to modify the WeeWX files in `/etc/weewx`, but you do need `sudo` to start/stop the `weewxd` daemon.
+You can see who is running the `weewxd` process using `ps`.  In this example, the `weewxd` process is running as the user `root`.
+```
+$ ps aux | grep weewxd
+root      3670  8.5  3.6  62528 34728 ?        Sl    2023 5738:19 /usr/bin/python /opt/weewx/bin/weewxd --daemon --log-label weewx-gem --pidfile=/var/run/weewx-gem.pid /etc/weewx/gem.conf
+```
+
+On Linux systems with `systemd`, the WeeWX unit file determines which user runs `weewxd`.  You can check it like this:
+```
+# for a DEB/RPM installation
+grep User /usr/lib/systemd/system/weewx.service
+# for a pip installation
+grep User /etc/systemd/system/weewx.service
+```
+
+For DEB/RPM installations, the WeeWX configuration files and skins are owned by the `weewx` user, and the `weewxd` application runs as the `weewx` user.  The files are also in a group called `weewx`, so anyone in the `weewx` group will also have permission to modify the files.  For DEB/RPM installations, the installer puts you into the `weewx` group.  When you are in the `weewx` group, you do not have to `sudo` to modify the WeeWX files in `/etc/weewx`, but you do need `sudo` to start/stop the `weewxd` daemon.
 
 Verify that you are in the `weewx` group using the `groups` command:
 ```
