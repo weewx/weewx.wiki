@@ -96,9 +96,11 @@ and in `paddock.conf`:
 
 To make the WeeWX instances start when the system boots, you must configure the init system.  The following instructions are for Linux systems that use systemd, or for systems that use sysV init scripts.  Use the approach that is appropriate for your system.
 
+If you installed WeeWX using a DEB/RPM package, or if you installed using `pip` and configured WeeWX to run as a daemon, then the systemd unit or sysV init files are already installed.  All you have to do is configure them.
+
 #### Using systemd
 
-If you installed WeeWX using a DEB/RPM package, or if you installed using `pip` and configured WeeWX to run as a daemon, then the unit template file is already installed.  Just enable each `weewxd` instance.
+Enable each `weewxd` instance.
 ```
 sudo systemctl enable weewx@house
 sudo systemctl enable weewx@paddock
@@ -106,7 +108,7 @@ sudo systemctl enable weewx@paddock
 
 #### Using sysV init
 
-In the defaults file `/etc/default/weewx` file, set the `WEEWX_INSTANCES` variable to match your installation.
+In the defaults file `/etc/default/weewx` file, set the `WEEWX_INSTANCES` variable to be 'house paddock'.
 ```
 sudo sed -i 's/^WEEWX_INSTANCES=.*/WEEWX_INSTANCES=\"house paddock\"/' /etc/default/weewx
 ```
