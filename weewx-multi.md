@@ -94,7 +94,9 @@ and in `paddock.conf`:
 
 ### 5. Configure the startup script
 
-#### WeeWX V5 using systemd unit template
+To make the WeeWX instances start when the system boots, you must configure the init system.  The following instructions are for Linux systems that use systemd, or for systems that use sysV init scripts.  Use the approach that is appropriate for your system.
+
+#### Using systemd
 
 If you installed WeeWX using a DEB/RPM package, or if you installed using `pip` and configured WeeWX to run as a daemon, then the unit template file is already installed.  Just enable each `weewxd` instance.
 ```
@@ -102,7 +104,7 @@ sudo systemctl enable weewx@house
 sudo systemctl enable weewx@paddock
 ```
 
-#### WeeWX V5 using sysV init
+#### Using sysV init
 
 In the defaults file `/etc/default/weewx` file, set the `WEEWX_INSTANCES` variable to match your installation.
 ```
@@ -115,7 +117,7 @@ WEEWX_BINDIR=/usr/share/weewx
 WEEWX_INSTANCES="house paddock"
 ```
 
-### Starting and stopping
+### 6. Starting and stopping
 
 Now you can start and stop each instance.
 
@@ -138,7 +140,7 @@ sudo systemctl stop weewx@\*
 sudo systemctl status weewx@\*
 ```
 
-#### Using the sysV init
+#### Using sysV init
 ```
 # check status of every instance
 /etc/init.d/weewx status
@@ -153,6 +155,6 @@ sudo /etc/init.d/weewx restart paddock
 sudo /etc/init.d/weewx stop house
 ```
 
-### Logging
+### 7. Logging
 
 The log entries for each instance will be uniquely identified.  For example, log entries from the house instance will contain `weewxd-house` and log entries from the paddock instance will be identified by `weewxd-paddock`. By default, log entries for each instance will be written to the same log file. This can make reading the log file and troubleshooting difficult, especially so if WeeWX log entries are written to the system log. You may wish to consider configuring the logging system to store WeeWX log entries in a separate log file, or even having log entries for each WeeWX instance written to separate files. Refer to the [Save WeeWX log messages to a separate file](logging#multiple-weewx-log-files) wiki page.    
