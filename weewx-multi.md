@@ -144,13 +144,13 @@ sudo systemctl status weewx@\*
 /etc/init.d/weewx status
 
 # start only the paddock instance
-sudo systemctl start weewx paddock
+sudo /etc/init.d/weewx start paddock
 
 # restart only the paddock instance
 sudo /etc/init.d/weewx restart paddock
 
 # stop only the house instance
-sudo systemctl stop weewx house
+sudo /etc/init.d/weewx stop house
 ```
 
 ### Logging
