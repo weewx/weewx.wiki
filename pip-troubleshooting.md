@@ -143,6 +143,22 @@ python3.7 -m pip install pillow=9.4.0
 Because WeeWX will run on any version of Pillow from v5.2 (released July 2018)
 or later, it's usually possible to find some version of Pillow that will work.
 
+#### Pillow runtime error
+
+If you are using a "freetype" font, you may get the following error when
+you run `weewxd`:
+
+    ImportError: cannot import name '_imagingft' from 'PIL'
+
+This can be fixed by uninstalling Pillow, then installing the freetype library,
+then reinstalling Pillow:
+
+```shell
+python3 -m pip uninstall Pillow
+sudo apt install libfreetype6-dev
+python3 -m pip install Pillow
+````
+
 ### pymysql
 
 This is the client library necessary to use MySQL. If you are not using that
