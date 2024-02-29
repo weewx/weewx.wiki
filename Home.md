@@ -259,7 +259,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [v5 testing matrix](Version-5-testing)
 * [Development recipes](https://raw.githubusercontent.com/weewx/weewx/master/DEV_NOTES.txt)
 * [Development and testing infrastructure](devtest-infrastructure)
-* [Weewx Driver Development Tips](Weewx-Driver-Development-Tips)
+* [WeeWX driver development tips](Weewx-Driver-Development-Tips)
 * [Supporting Python 3](Python-3-strategy)
 * [Proposal for logging (V4 or later)](WeeWX-v4-and-logging)
 * [Proposal for user-defined types (xtypes)](xtypes)
