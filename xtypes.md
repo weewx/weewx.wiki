@@ -266,12 +266,15 @@ class MyService(StdService):
 
 ### Including in loop packets and archive records
 
-With the previous step, the defined values can be used in templates (such as `index.html.tmpl`) and
-plots. However, if you want to see the values in loop packets and/or archive records, or want to
-publish them by MQTT, then you need to extend the section `[StdWXCalculate]`, subsection
-[`[[Calculations]]`](http://www.weewx.com/docs/usersguide.htm#[[Calculations]]), in `weewx.conf`.
+With the previous step, the defined values can be used in templates (such as
+`index.html.tmpl`) and plots. However, if you want to see the values in loop
+packets and/or archive records, or want to publish them by MQTT, then you must
+tell WeeWX to always calculate them and include them in the packets and records.
+You do this by including the types in the section
+[`[[Calculations]]`](https://www.weewx.com/docs/5.0/reference/weewx-options/stdwxcalculate/#calculations),
+in `weewx.conf`.
 
-For example, say the name of the new observation type defined in your extension is "bore_pressure", then you could
+For example, say the name of the new observation type defined in your extension is `bore_pressure`, then you could
 write:
 
 ```ini
@@ -282,9 +285,9 @@ write:
         ...
 ```
 
-where `prefer_hardware` means the value will be calculated by the extension if the hardware does not
-supply a value. See the section
-[_[[Calculations]]_](http://www.weewx.com/docs/usersguide.htm#[[Calculations]]) in the User's Guide
+where `prefer_hardware` means the value will be calculated by the extension if
+the hardware does not supply a value. See the section
+[`[[Calculations]]`](https://www.weewx.com/docs/5.0/reference/weewx-options/stdwxcalculate/#calculations)
 for other options.
 
 With this addition, if a record comes in that does not include a value for `bore_pressure`, the record will be handed
@@ -355,7 +358,7 @@ class VaporPressure(weewx.xtypes.XType):
             # Form a ValueTuple
             p_vt = ValueTuple(p_kPa, 'kPa', 'group_pressure')
         else:
-            # Don't recognize the exception. Fail hard:
+            # Don't recognize the algorithm. Fail hard:
             raise ValueError(self.algorithm)
 
         # If we got this far, we were able to calculate a value. Return it.
