@@ -263,6 +263,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Supporting Python 3](Python-3-strategy)
 * [Proposal for logging (V4 or later)](WeeWX-v4-and-logging)
 * [Proposal for user-defined types (xtypes)](xtypes)
+* [Performance of xtypes](XTypes-performance.md)
 * [Tags for series (V4.5 or later)](Tags-for-series)
 * [Accumulators](Accumulators)
 * [Registry](registry)
