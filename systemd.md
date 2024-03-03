@@ -22,7 +22,7 @@ The installation proceeds in three steps.
 1. Stop any running instances of `weewxd` that are using `rc` scripts:
 
     ```shell
-   sudo systemctl stop weewx
+   sudo /etc/init.d/weewx stop
     ```
  
 2. If it exists, get rid of you old `/etc/init.d` script:
