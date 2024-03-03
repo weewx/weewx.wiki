@@ -17,15 +17,17 @@ The installation proceeds in three steps.
 2. Installs the unit file `weewx.service`
 3. Enable and run the unit file.
 
-## Clean up old `rc` scripts
+## Clean up old sysV `rc` scripts
 
-1. Stop any running instances of `weewxd` that are using `rc` scripts:
-
+1. Stop any running instances of `weewxd` that are using sysV scripts:
     ```shell
    sudo /etc/init.d/weewx stop
     ```
- 
-2. If it exists, get rid of you old `/etc/init.d` script:
+2. Remove any sysV configuration
+   ```shell
+   sudo update-rc.d weewx remove
+   ```
+3. If it exists, get rid of the old sysV script:
     ```shell
     sudo rm /etc/init.d/weewx
    ```    
