@@ -278,7 +278,8 @@ values (and not averages, which is the case for the _Seasons_ skin), then we can
 use the daily summaries. This is because the vapor pressure formula tells us
 that there is a monotonic relationship between temperature and pressure: the
 lowest temperature will result in the lowest pressure, and the highest
-temperature gives the highest pressure.
+temperature gives the highest pressure. So, we need only find the minimum and
+maximum temperature, then calculate the vapor pressure for them.
 
 Here's what `get_aggregate()` looks like with this optimization:
 
@@ -360,11 +361,11 @@ statistics: 0.11 seconds.
 
 The following table summarizes the strategies:
 
-| Version | Optimization                 | Time (2 files) |
-|---------|------------------------------|---------------:|
-| 5.0     | None                         |         5.97 s |
-| 5.0     | In database                  |         0.11 s |
-| 5.0     | Specialized `get_aggregate`  |         1.35 s |
-| 5.0     | Optimized `get_aggregate`    |         0.11 s |
-| 5.0     | No observation stats         |         0.11 s |
-| 4.10    | None                         |         0.11 s |
+| Version | Optimization                 | Time<br/>(2 files) |
+|---------|------------------------------|-------------------:|
+| 5.0.3   | None                         |             5.97 s |
+| 5.0.3   | In database                  |             0.11 s |
+| 5.0.3   | Specialized `get_aggregate`  |             1.35 s |
+| 5.0.3   | Optimized `get_aggregate`    |             0.11 s |
+| 5.0.3   | No observation stats         |             0.11 s |
+| 4.10.2  | None                         |             0.11 s |
