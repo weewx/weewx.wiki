@@ -423,6 +423,11 @@ weewx.units.obs_group_dict['vapor_p'] = "group_pressure"
   
 The resultant file, `vaporpressure.py`, can be found in the `examples` subdirectory.
 
+### Performance
+
+See the companion document [_Performance of XTypes_](XTypes-performance) for
+some comments on how to optimize the performance of an XType.
+
 ### Using the extension
 There are several different ways you can use your extension:
 1. In an expression in a Cheetah template;
