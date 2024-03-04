@@ -149,9 +149,7 @@ weectl database calc-missing
 ```
 
 When you're done, instead of having to calculate `vapor_p` for every record, the
-tag system can just look it up in the database. In fact, because `vapor_p` will
-be included in the daily summaries, a tag such as `$year.vapor_p.min` needs only
-365 database lookups, resulting in a dramatic speed improvement.
+tag system can just look it up in the database. 
 
 With this optimization, our benchmark takes just 0.11 seconds to run.
 
@@ -248,6 +246,72 @@ class VaporPressureService(StdService):
 With this change, we see a modest speed improvement. The skin generation takes
 1.35 s. Our function `get_aggregate()` is called 40 times.
 
+### Optimized version of `get_aggregate`
+
+Providing a specialized version of `get_aggregate` as shown in the previous
+example is general, but it's not particularly fast. The reason is that while we
+only had to do 40 database queries (instead of 344,428), those queries still had
+to provide `outTemp` from every record. We could not take advantage of the daily
+summaries.
+
+Here's the reason why. Suppose `V()` represents the vapor pressure function.
+To calculate vapor pressure for a given temperature, we use
+
+    vp = V(T)
+
+If we want an average value over a time period, we could do
+
+    avg_vp = avg(V(T))
+
+That means, calculate `V(T)` for every record, then average the results. 
+
+What we would like to do is
+
+    avg_vp = V(avg(T))
+
+because then we could use the daily summaries to calculate `avg(T)` very
+quickly. Unfortunately, that only works if `V()` is linear, which it definitely
+is not &mdash; there is an exponential function in the formula.
+
+However, all is not lost. If we are only interested in the minimum and maximum
+values (and not averages, which is the case for the _Seasons_ skin), then we can
+use the daily summaries. This is because the vapor pressure formula tells us
+that there is a monotonic relationship between temperature and pressure: the
+lowest temperature will result in the lowest pressure, and the highest
+temperature gives the highest pressure.
+
+Here's what `get_aggregate()` looks like with this optimization:
+
+```python
+    def get_aggregate(self, obs_type, timespan, aggregate_type, db_manager, **option_dict):
+        if obs_type != 'vapor_p':
+            raise weewx.UnknownType(obs_type)
+        if aggregate_type not in {'min', 'max', 'mintime', 'maxtime'}:
+            raise weewx.UnknownAggregateType(aggregate_type)
+    
+        result_vt = weewx.xtypes.get_aggregate('outTemp', timespan, aggregate_type, db_manager)
+        if aggregate_type in {'mintime', 'maxtime'}:
+            # Min and max times can be returned as-is.
+            return result_vt
+    
+        # A vapor pressure is needed. First convert the temperature to celsius:
+        outTemp_C = weewx.units.convert(result_vt, 'degree_C')[0]
+        # Calculate the vapor pressure. Result will be a ValueTuple
+        vapor_vt = calc_vapor_pressure(outTemp_C, self.algorithm)
+        # Convert to the unit system that we are using and return
+        val = weewx.units.convertStd(vapor_vt, db_manager.std_unit_system)
+        return val
+```
+
+With this change, our version of `get_aggregate` gets called 40 times, and the
+benchmark runs in 0.12 seconds: just as fast as if we had put `vapor_p` in the
+database.
+
+Of course, this solution is not general. You must take a close look at the
+algorithm used by your XType and decide how you can take advantage of it in
+order to optimize the run time.
+
+
 ### Limit tags
 
 The self-provisioning system of the _Seasons_ skin causes tags to be generated
@@ -301,5 +365,6 @@ The following table summarizes the strategies:
 | 5.0     | None                         |         5.97 s |
 | 5.0     | In database                  |         0.11 s |
 | 5.0     | Specialized `get_aggregate`  |         1.35 s |
+| 5.0     | Optimized `get_aggregate`    |         0.11 s |
 | 5.0     | No observation stats         |         0.11 s |
 | 4.10    | None                         |         0.11 s |
