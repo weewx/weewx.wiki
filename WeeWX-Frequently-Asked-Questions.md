@@ -15,7 +15,7 @@ This page provides answers to some of the most frequently-asked questions (FAQ) 
 * [wget: command not found](#wget-command-not-found)
 * [gpg: command not found](#gpg-command-not-found)
 * [gpg: no valid OpenPGP data found](#gpg-no-valid-openpgp-data-found)
-* [Should I edit the version string in weewx.conf](#should-I-edit-the-version-string-in-weewx.conf)
+* [Should I edit the weewx config file version string](#should-I-edit-the-weewx-config-file-version-string)
 
 #### Registering your station
 * [Should I register my station?](#should-i-register-my-station)
@@ -177,10 +177,9 @@ sudo apt-get upgrade -y
 
 For details, see [problems downloading the apt repo key](faq-apt-key-problems).
 
-### should I edit the version string in weewx.conf?
+### Should I edit the weewx config file version string
 
-In short, no.  That string indicates the version of weewx that you started with.  The actual version string weewx uses is in the actual code.  It can be returned via `weewxd --version`.
-
+In short, no.  The version string in weewx.conf indicates the version of weewx that you started with and may be used internally during certain upgrades to identify if the file content needs to be changed.  The actual version string weewx uses in its reports and logs is within the actual code.  It can be returned via `weewxd --version`.
 ## Registering your station
 
 ### Should I register my station?
