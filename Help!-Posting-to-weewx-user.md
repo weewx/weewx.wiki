@@ -47,9 +47,14 @@ pi4 under Raspbian. My os version from /etc/os-release is 10.4
 
 ## The WeeWX debug utility
 
-The debug utility (`weectl debug`) can output more detailed information about your system.  You may be asked to run that utility and follow up to your original problem report with more details.
+The debug utility (`weectl debug`) can output more detailed information about
+your system.  You may be asked to run that utility and follow up to your
+original problem report with more details.
 
-Note that the utility *tries* to obfuscate usernames/passwords/keys so that posting your debug does not post private information.  However, you still need to examine the output to make sure it didn't miss any usernames, passwords, tokens, or other private information.
+Note that the utility *tries* to obfuscate usernames/passwords/keys so that
+posting your debug does not post private information.  However, you still need
+to examine the output to make sure it didn't miss any usernames, passwords,
+tokens, or other private information.
 
 ## Include the log!
 
@@ -84,17 +89,17 @@ of the log.
 
     | system                        | location of system log |
     |-------------------------------|------------------------|
-    | Debian, Ubuntu, Raspian       | /var/log/syslog        |
-    | Redhat, Fedora, CentOS, Rocky | /var/log/messages      |
-    | MacOS                         | /var/log/syslog        |
+    | Debian, Ubuntu, Raspian       | `/var/log/syslog`      |
+    | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    |
+    | MacOS                         | `/var/log/syslog`      |
     
 2. Stop `weewxd`
 
-    | init system | how to stop weewxd          |
-    |-------------|-----------------------------|
-    | systemd     | sudo systemctl stop weewx   |
-    | sysV        | sudo /etc/init.d/weewx stop |
-    | launchd     | sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist |
+    | init system | how to stop weewxd                                                    |
+    |-------------|-----------------------------------------------------------------------|
+    | systemd     | `sudo systemctl stop weewx`                                           |
+    | sysV        | `sudo /etc/init.d/weewx stop`                                         |
+    | launchd     | `sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist` |
  
 3. Set `debug=1` in the configuration file (typically `weewx.conf`). Setting `debug=2`
    will give you even more information, which can be helpful when debugging
@@ -122,11 +127,11 @@ of the log.
     In a _different_ terminal, start `weewxd` as you watch the log
     output in the first terminal.
 
-    | init system | how to start weewxd          |
-    |-------------|------------------------------|
-    | systemd     | sudo systemctl start weewx   |
-    | sysV        | sudo /etc/init.d/weewx start |
-    | launchd     | sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist |
+    | init system | how to start weewxd                                                 |
+    |-------------|---------------------------------------------------------------------|
+    | systemd     | `sudo systemctl start weewx`                                        |
+    | sysV        | `sudo /etc/init.d/weewx start`                                      |
+    | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
  
 6. Let `weewxd` run through at least the first reporting cycle (usually 5-10 minutes).
  
