@@ -165,7 +165,7 @@ then reinstalling Pillow:
 ```shell
 python3 -m pip uninstall Pillow
 sudo apt install libfreetype6-dev
-python3 -m pip install Pillow
+python3 -m pip install Pillow --no-cache-dir
 ````
 
 ### pymysql
