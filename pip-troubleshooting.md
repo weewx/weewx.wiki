@@ -123,18 +123,27 @@ nice almanac information.
 
 Despite its abundance of wheels (65), installing Pillow can often cause problems
 because it may be missing an underlying library. By default, it needs `zlib`,
-and `libjpeg`, which may or may not be available on your platform (`zlib` is
-necessary to create the `.png` files WeeWX uses for plots). Usually, installing
-them using `apt` (or whatever is appropriate for your platform) will solve the
-problem. See the webpage
-[Installation](https://pillow.readthedocs.io/en/latest/installation.html) on the
-Pillow website for specific instructions.
+`libjpeg`, and `libfreetype`, which may or may not be available on your
+platform. Usually, installing them using `apt` (or whatever is appropriate for
+your platform) will solve the problem:
 
-In some cases, you might have to downgrade pip or Pillow to get it to install.
-For example, on a 32-bit version of Debian 9 running Python 3.7.5, installing
-the latest version of Pillow, 9.5.0, continually gave errors that the `zlib`
-header files and/or library were missing, despite `zlib1g-dev` having been
-installed. In the end, installing a downgraded version of Pillow worked for me:
+```shell
+sudo apt install zlib-dev
+sudo apt install libjpeg-dev
+sudo apt install libopenjp2-7 libopenjp2-7-dev
+sudo apt install libfreetype6-dev
+```
+
+If that doesn't work, see the webpage [_Building from
+source_](https://pillow.readthedocs.io/en/latest/installation/building-from-source.html)
+on the Pillow website for more instructions.
+
+In some rare cases, you might have to downgrade pip or Pillow to get it to
+install. For example, on a 32-bit version of Debian 9 running Python 3.7.5,
+installing the latest version of Pillow, 9.5.0, continually gave errors that the
+`zlib` header files and/or library were missing, despite `zlib1g-dev` having
+been installed. In the end, installing a downgraded version of Pillow worked for
+me:
 
 ```shell
 python3.7 -m pip install pillow=9.4.0
