@@ -20,6 +20,9 @@ On Debian systems, it can be easily installed using `apt`:
 
     sudo apt install ntp
 
+Note that systemd may not reliably detect time synchronisation if `ntp` is installed so you may need to consider [issue #946](https://github.com/weewx/weewx/issues/946)
+
+
 ## `systemd-timesyncd`
 This is an alternative, available on operating systems using systemd. It has the advantage of being smaller and simpler. To see if you are already running `systemd-timesyncd`:
 
