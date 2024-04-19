@@ -35,7 +35,7 @@ There is some WeeWX terminology to be aware of:
 * service - does various core functions with the data
 * extension - user-supplied code that extends WeeWX to do even more things
 * skin - a set of web templates to generate a particular web dashboard
-* uploader - generally an extension that sends data to an extenal site or service
+* uploader - generally an extension that sends data to an external site or service
 
 ## Core WeeWX Functionality
 
