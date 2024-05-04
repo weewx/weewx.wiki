@@ -50,18 +50,24 @@ old station data in `/home/weewx`.
 
         source ~/weewx-venv/bin/activate
 
-2. You do not want to do Step 2, _Provision a new station_, because you will be 
-   simply reusing your old station data in `/home/weewx`. However, you do need to 
-   upgrade your old examples and daemon utility files to the V5 versions.
+2. The step to follow (step 3) will require write privileges to `/home/weewx`.
+   If you already have them, you can skip this step. Otherwise, the following
+   will create them.
+
+        sudo chown -R $USER: /home/weewx
+
+3. While you will be reusing your old station data in `/home/weewx`, you will
+   need to upgrade your old examples and daemon utility files to the V5
+   versions.
 
         weectl station upgrade --config=/home/weewx/weewx.conf
 
-3. At this point, try running the V5.0 version of `weewxd` directly, using your
+4. At this point, try running the V5.0 version of `weewxd` directly, using your
    old configuration file.
 
         weewxd --config=/home/weewx/weewx.conf
 
-4. If that works, then it's time to replace your old daemon configuration file
+5. If that works, then it's time to replace your old daemon configuration file
    with one that uses the new V5.0 executable. These steps will require root 
    privileges.
 
