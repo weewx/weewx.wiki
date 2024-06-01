@@ -69,9 +69,15 @@ Here's how to work around some of the more common problems.
 
 ### Before starting
 
-Make sure you have a suitable development environment available. In particular,
-be sure to have installed `python3-dev` on Debian systems, `python3-devel` on
-RHEL-derivative systems.
+Make sure you have a suitable development environment installed. 
+
+On Debian:
+
+    sudo apt install python3-dev build-essential
+
+On RHEL derivatives:
+
+    sudo dnf install python3-devel
 
 You should also have the Python package `wheel` installed. This module is
 usually installed when pip is installed, but not always. You can check with the
