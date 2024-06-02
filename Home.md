@@ -69,6 +69,8 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Troubleshooting Davis stations](Troubleshooting-the-Davis-Vantage-station)
 * [Deal with FineOffset USB lockup](FineOffset-USB-lockup)
 * [Troubleshooting pip installs](pip-troubleshooting)
+* [Troubleshooting rsync configuration](rsync-troubleshooting)
+* [Troubleshooting weewx v5 performance issues](v5-performance-troubleshooting)
 
 #### Hardware
 * [Use one-wire sensors with WeeWX](Onewire-sensors)
