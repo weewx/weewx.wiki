@@ -7,12 +7,12 @@ Sometimes permissions and/or ownership get mixed up, typically when attaching US
 * [How to fix permissions on files/directories](#how-to-fix-file-permissions)
 * [How to fix permissions on USB and/or serial devices](#how-to-fix-device-permissions)
 * [How to fix permissions when binding to a network port](#how-to-fix-network-permissions)
-* [More details about which groups can do what](#more-details-about-which-groups-can-do-what)
 
 There are two general classes of users in a Unix environment: (1) privileged and (2) unprivileged.  A privileged user has the ability to do things to the system that affect how the system operates and could break the system if applied incorrectly.  For example, administrative privileges are typically required to upgrade the operating system or to install system software.  An unprivileged user can run software and save data, but only in ways that would not break the system. Usually you login to a computer as an unprivileged user, then you only *escalate* privilege when you do specific, administrative activities.  This helps prevent silly mistakes, and it provides a layer of protection against malicious behavior.
 
 * [Privilege escalation: sudo vs su](#sudo-vs-su)
 * [The WeeWX user](#the-weewx-user)
+* [Which groups can do what](#more-details-about-which-groups-can-do-what)
 
 For each file and directory, there is a set of permissions that define who can read and write that file or directory.  The permissions are defined by `owner`, `group`, and `world`.  This lets you say "only bill can write to file X, but anyone can read it", or "anyone in the `weewx` group can write to this directory, and no one else can even read it".
 
@@ -81,6 +81,26 @@ If somehow you were not added to the `weewx` group, you can add yourself.  Note 
 ```
 sudo usermod -a -G weewx $USER
 ```
+
+## More details about which groups can do what
+
+It is not always self-evident which groups the weewx user needs to be in and the answer might vary slightly among the possible operating systems and versions. Depending on your hardware configuration and connected devices, you might need to provide the weewx user membership in one or more of the following groups:
+
+* adm: allows use of the command journalctl to read systemd log files as well being able to access log files under /var/log
+
+* dialout: allows access to serial/usb devices, for example a Davis Datalogger connected via USB or serial interface
+
+* plugdev: allows access to 'pluggable' external storage devices, such as external USB disks
+
+* gpio: allows access to pi-specific GPIO pin type interfaces
+
+* i2c: similarly for the I2C bus on a pi
+
+* spi: similarly for the SPI bus on a pi
+
+Just as a point of reference, the default 'pi' user is a member of the following groups in a recent raspi os:
+
+* pi **adm** **dialout** cdrom sudo audio video **plugdev** games users input render netdev **gpio** **i2c** **spi**
 
 
 ### Modifying a configuration file or skin
@@ -323,23 +343,3 @@ https://superuser.com/questions/710253/allow-non-root-process-to-bind-to-port-80
 Serverfault shows how to do the iptables redirect:
 
 https://serverfault.com/questions/112795/how-to-run-a-server-on-port-80-as-a-normal-user-on-linux
-
-## More details about which groups can do what
-
-It is not always self-evident which groups the weewx user needs to be in and the answer might vary slightly among the possible operating systems and versions. Depending on your hardware configuration and connected devices, you might need to provide the weewx user membership in one or more of the following groups:
-
-* adm: allows use of the command journalctl to read systemd log files as well being able to access log files under /var/log
-
-* dialout: allows access to serial/usb devices, for example a Davis Datalogger connected via USB or serial interface
-
-* plugdev: allows access to 'pluggable' external storage devices, such as external USB disks
-
-* gpio: allows access to pi-specific GPIO pin type interfaces
-
-* i2c: similarly for the I2C bus on a pi
-
-* spi: similarly for the SPI bus on a pi
-
-Just as a point of reference, the default 'pi' user is a member of the following groups in a recent raspi os:
-
-* pi **adm** **dialout** cdrom sudo audio video **plugdev** games users input render netdev **gpio** **i2c** **spi**
