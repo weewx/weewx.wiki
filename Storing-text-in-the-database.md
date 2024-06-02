@@ -23,7 +23,9 @@ you want to store text. This is how to do it for SQLite databases.
     ```
     Note how daily summaries will be created for `barometer` and `outTemp`, but not `comment`.
 
-3. See the directions in the Customizing Guide for how to specify that your new schema be used. [Picking a starting schema](https://www.weewx.com/docs/customizing.htm#Picking_a_starting_schema).
+3. See the directions in the Customizing Guide for how to specify that your new
+   schema be used. [Picking a starting
+   schema](https://www.weewx.com/docs/latest/custom/database/#picking-a-starting-schema).
 
 4. Read the developer's notes on [Accumulators](https://github.com/weewx/weewx/wiki/Accumulators). In your `weewx.conf` file, specify that your text type should be accumulated using the `firstlast` accumulator. This will prevent it from trying to find the average, etc, of a string. You will also need to specify an extractor, which determines how a record will be extracted from the accumulator. You can choose either `first` (the first record seen during the archive period), or `last` (the last record):
     ```ini
@@ -40,5 +42,5 @@ You can use your new type as tags. Make sure you specify the `.raw` suffix, so t
 ```html
     <p>Current comment = $current.comment.raw</p>
     <p>First comment of the day = $day.comment.first.raw</p>
-    <p>Last comment= $day.comment.last.raw</p>
+    <p>Last comment of the day = $day.comment.last.raw</p>
 ```
