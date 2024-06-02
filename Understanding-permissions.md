@@ -82,7 +82,7 @@ If somehow you were not added to the `weewx` group, you can add yourself.  Note 
 sudo usermod -a -G weewx $USER
 ```
 
-## More details about which groups can do what
+### More details about which groups can do what
 
 It is not always self-evident which groups the weewx user needs to be in and the answer might vary slightly among the possible operating systems and versions. Depending on your hardware configuration and connected devices, you might need to provide the weewx user membership in one or more of the following groups:
 
