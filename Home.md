@@ -71,6 +71,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Troubleshooting pip installs](pip-troubleshooting)
 * [Troubleshooting rsync configuration](rsync-troubleshooting)
 * [Troubleshooting weewx v5 performance issues](v5-performance-troubleshooting)
+* [Permission denied when writing web pages](web-permission-troubleshooting)
 
 #### Hardware
 * [Use one-wire sensors with WeeWX](Onewire-sensors)
