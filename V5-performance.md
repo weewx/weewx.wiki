@@ -5,13 +5,18 @@ compute-heavy skins such as
 [Belchertown](https://github.com/poblabs/weewx-belchertown). This document
 attempts to explain why.
 
+## Symptoms
+
+Typically users notice that their skins are not updating or the system is
+running very slow with the cpu maxed.
+
 The short version is that V5 is slow because it does more. In particular, it has
-the ability to calculate aggregates of XTypes on the fly, which V4.x could not
-do. See the companion document [XTypes](xtypes) for a general description of
-XTypes.
+the ability to calculate aggregates of derived types (XTypes) on the fly, which
+V4.x could not do. See the companion document [XTypes](xtypes) for a general
+description of XTypes.
 
 If you're a Belchertown user and you just want the bottom line, skip down
-to the section on the [Belchertown skin](#belchertown-skin).
+to the section on the [Belchertown skin](#belchertown-skin) below.
 
 ## Aggregates of XTypes
 
@@ -404,3 +409,7 @@ in the database_](#put-the-type-in-the-database) above, except substitute
 `appTemp` for `vapor_p`.
 
 If you are using the newer "wview extended" schema you will be unaffected.
+
+For more information, see [_issue
+924_](https://github.com/poblabs/weewx-belchertown/issues/924) in the
+Belchertown repo.
