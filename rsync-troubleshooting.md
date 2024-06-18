@@ -16,4 +16,4 @@ In short, configure ssh for the user weewx runs, much like you previously set up
 
 ### New users of rsync
 
-How to configure ssh so that rsync-over-ssh works is outside the scope of this wiki but there are many Internet HOWTOs and guides for how to do so.  The WeeWX RSYNC section in the reference documentation [(link)](https://www.weewx.com/docs/5.0/reference/weewx-options/stdreport/#rsync) details how to set up the WeeWX handler once you have the underlying ssh setup working.
+How to configure ssh so that rsync-over-ssh works is outside the scope of this wiki but there are many Internet HOWTOs and guides for how to do so.  The WeeWX RSYNC section in the reference documentation [(link)](https://www.weewx.com/docs/latest/reference/weewx-options/stdreport/#rsync) details how to set up the WeeWX handler once you have the underlying ssh setup working.

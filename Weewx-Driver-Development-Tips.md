@@ -1,7 +1,7 @@
 ## Starting point
 
 When building a new driver start with the section [_Porting to new
-hardware_](https://www.weewx.com/docs/5.0/custom/drivers/) in the _Customizing
+hardware_](https://www.weewx.com/docs/latest/custom/drivers/) in the _Customizing
 Guide_.  You can familiarize yourself with the architecture and basic
 requirements there.  You can use the [fileparse
 driver](https://github.com/weewx/weewx/tree/master/src/weewx_data/examples/fileparse)
@@ -80,7 +80,7 @@ and the driver configuration stanza will be right below the `[Station]` stanza
 for handy tweaking and debugging.
 
 The documentation contains more information about [`weectl
-extension`](https://www.weewx.com/docs/5.0/utilities/weectl-extension/).
+extension`](https://www.weewx.com/docs/latest/utilities/weectl-extension/).
 
 ## Errata
 

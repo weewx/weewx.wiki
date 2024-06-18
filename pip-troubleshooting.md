@@ -134,7 +134,6 @@ platform. Usually, installing them using `apt` (or whatever is appropriate for
 your platform) will solve the problem:
 
 ```shell
-sudo apt install zlib-dev
 sudo apt install libjpeg-dev
 sudo apt install libopenjp2-7 libopenjp2-7-dev
 sudo apt install libfreetype6-dev

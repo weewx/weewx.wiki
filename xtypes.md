@@ -271,7 +271,7 @@ With the previous step, the defined values can be used in templates (such as
 packets and/or archive records, or want to publish them by MQTT, then you must
 tell WeeWX to always calculate them and include them in the packets and records.
 You do this by including the types in the section
-[`[[Calculations]]`](https://www.weewx.com/docs/5.0/reference/weewx-options/stdwxcalculate/#calculations),
+[`[[Calculations]]`](https://www.weewx.com/docs/latest/reference/weewx-options/stdwxcalculate/#calculations),
 in `weewx.conf`.
 
 For example, say the name of the new observation type defined in your extension is `bore_pressure`, then you could
@@ -287,7 +287,7 @@ write:
 
 where `prefer_hardware` means the value will be calculated by the extension if
 the hardware does not supply a value. See the section
-[`[[Calculations]]`](https://www.weewx.com/docs/5.0/reference/weewx-options/stdwxcalculate/#calculations)
+[`[[Calculations]]`](https://www.weewx.com/docs/latest/reference/weewx-options/stdwxcalculate/#calculations)
 for other options.
 
 With this addition, if a record comes in that does not include a value for `bore_pressure`, the record will be handed

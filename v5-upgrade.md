@@ -37,9 +37,9 @@ old station data in `/home/weewx`.
 ## Migration process
 
 1. Install V5.0 by using the tool `pip`. See the guide [_Installation using
-   pip_](https://weewx.com/docs/5.0/quickstarts/pip/), but note that you are _only
+   pip_](https://weewx.com/docs/latest/quickstarts/pip/), but note that you are _only
    going to follow the first step_ [_Install in a virtual
-   environment_](https://weewx.com/docs/5.0/quickstarts/pip/#install-in-a-virtual-environment).
+   environment_](https://weewx.com/docs/latest/quickstarts/pip/#install-in-a-virtual-environment).
    Do not do step 2, _Provision a new station_.
  
     When you are done, the new V5.0 executable will be in `~/weewx-venv/bin/weewxd`,

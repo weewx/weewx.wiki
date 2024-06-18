@@ -58,7 +58,7 @@ Now save your old SQLITE database, then replace it with `/var/tmp/backup.sdb`.
 Finally, you will need to rebuild the daily summaries for any data that you have
 changed. If your changes are small, you can rebuild just the day or days you
 have touched. Otherwise, rebuild all of them. Use the tool
-[`weectl database`](https://www.weewx.com/docs/5.0/utilities/weectl-database)
+[`weectl database`](https://www.weewx.com/docs/latest/utilities/weectl-database)
 to do this.
 
 To rebuild just a single day, use option `--date`. For example, to rebuild 22 August 2019:
@@ -84,5 +84,5 @@ past, then you should delete the offending NOAA files and let WeeWX regenerate t
 
 Finally, to avoid a problem in the future, be sure to set a range of acceptable
 values for service `StdQC`. See the documentation on
-[StdQC](https://www.weewx.com/docs/5.0/reference/weewx-options/stdqc/) for
+[StdQC](https://www.weewx.com/docs/latest/reference/weewx-options/stdqc/) for
 details.

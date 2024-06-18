@@ -13,17 +13,17 @@ to do this, it's worth noting:
 
 3. If you just need to add one or two new types, you may find it easier to
    use the tool [`weectl database
-   add-column`](https://www.weewx.com/docs/5.0/utilities/weectl-database/#add-a-new-observation-type-to-the-database).
+   add-column`](https://www.weewx.com/docs/latest/utilities/weectl-database/#add-a-new-observation-type-to-the-database).
 
 Here's how to switch. Note that these instructions are just a variant on the
 instructions in section [_Reconfigure database using a new
-schema](https://www.weewx.com/docs/5.0/custom/database/#reconfigure-using-new-schema)
+schema](https://www.weewx.com/docs/latest/custom/database/#reconfigure-using-new-schema)
 of the _Customizing Guide_.
 
 **These instructions assume that you are using WeeWX V5.x**
 
 1. We will be using the utility
-   [`weectl database`](https://www.weewx.com/docs/5.0/utilities/weectl-database/)
+   [`weectl database`](https://www.weewx.com/docs/latest/utilities/weectl-database/)
    to do the switch.
 
 2. Stop `weewxd`.

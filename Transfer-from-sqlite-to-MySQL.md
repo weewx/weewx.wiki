@@ -29,7 +29,7 @@ This will result in a database `weewx` in MySQL, with a single table, `archive`,
 
 If the new database is to be used as the WeeWX archive, WeeWX will need to be
 configured to use MySQL as per the section [_Configuring MySQL /
-MariaDB_](https://www.weewx.com/docs/5.0/usersguide/mysql-mariadb/) in the
+MariaDB_](https://www.weewx.com/docs/latest/usersguide/mysql-mariadb/) in the
 User's Guide.
 
 There is one more step before the new database can be used with WeeWX: creating
@@ -110,5 +110,5 @@ This rebuilds the daily summaries of the database referred to by the binding
 
 If the new database is to be used as the WeeWX archive then WeeWX needs to be
 configured to use MySQL as per the [_Configuring MySQL /
-MariaDB_](https://www.weewx.com/docs/5.0/usersguide/mysql-mariadb/) in the
+MariaDB_](https://www.weewx.com/docs/latest/usersguide/mysql-mariadb/) in the
 User's Guide.

@@ -53,5 +53,5 @@ So in this example, I am running a pip installation (see the venv?) as user pi (
 
 ### For more webserver configuration options
 
-There are a large variety of ways to configure WeeWX and a webserver to work together.  See the Users Guide [link](https://www.weewx.com/docs/5.0/usersguide/webserver/) for more information and pointers.
+There are a large variety of ways to configure WeeWX and a webserver to work together.  See the Users Guide [link](https://www.weewx.com/docs/latest/usersguide/webserver/) for more information and pointers.
 
