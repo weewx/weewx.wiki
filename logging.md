@@ -1,3 +1,5 @@
+# How to customize logging
+
 This page contains instructions for customizing the logging configuration for WeeWX.
 
 * [Make WeeWX skip the system logging facility](#make-weewx-skip-the-system-logging-facility)
