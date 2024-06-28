@@ -20,10 +20,7 @@ This contrasts with the `setup.py` method, which installed everything under
 
 ### Station data
 
-By contrast, *station data* is specific to your station. By default, it is now
-stored in your home directory in `~/weewx-data`, although you may continue to
-use your old station data located in `/home/weewx` by following this guide.
-Station data includes:
+By contrast, *station data* is specific to your station. Typically, it includes:
 
 * The configuration file, `weewx.conf`;
 * Skins;
@@ -31,8 +28,10 @@ Station data includes:
 * Generated HTML files and images; and
 * Extensions (Python code specific to a station).
 
-With this in mind, here is how to install Version 5, while continuing to use the
-old station data in `/home/weewx`.
+By default, it is now stored in your home directory in `~/weewx-data`, although
+you may continue to use your old station data located in `/home/weewx` by
+following this guide. With this in mind, here is how to install Version 5, while
+continuing to use the old station data in `/home/weewx`.
 
 ## Migration process
 
