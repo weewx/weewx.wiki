@@ -6,8 +6,9 @@ This Wiki documents the accumulators. Accumulators ingest an irregular stream of
 then, when requested, allows regular archive records to be extracted from them. Most of the time,
 they "do the right thing," but there may be occasions where customization is called for.
 
-An accumulator is instantiated for each observation type. Which type is instantiated is set
-by option `accumulator` (described later). There are three choices
+An accumulator is instantiated for each observation type. Which type of
+accumulator is set by option `accumulator` (described later). There are three
+choices
 
 - Scalars: accumulate scalar quantities, such as temperature;
 - Vectors: accumulate vector quantities, such as wind; and
