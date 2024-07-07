@@ -56,7 +56,7 @@ For a lengthy read with many examples and opinions, see the [wxforum board](http
 
 WeeWX itself includes support for a small number of weather station models. However, many, many more weather stations, as well as other types of hardware, are supported by user-supplied `drivers` - extensions to the WeeWX core.
 
-The stations supported in WeeWX core are listed in the [hardware guide](https://weewx.com/docs/latest/hardware/drivers/).
+The stations supported in WeeWX core are listed in the [hardware guide](https://weewx.com/docs/hardware.html).
 
 Many more weather stations are listed at the [supported hardware page](http://weewx.com/hardware.html).  There you will see pictures and model numbers.  As you browse the devices on that page, remember that many devices are sold under different model numbers, by different vendors. Support for these are provided through `drivers` that you must add after you install WeeWX.
 
