@@ -28,14 +28,14 @@ To do this, create the `/var/www/html/www` directory manually and set its owner:
 
 So for packaged installations, with weewxd running as the user 'weewx':
 ````
-   mkdir /var/www/html/weewx
-   chown weewx:weewx /var/www/html/weewx
+   sudo mkdir -p /var/www/html/weewx
+   sudo chown weewx:weewx /var/www/html/weewx
 ````
 
 Or for pip installations, assuming that weewxd runs as the user 'pi':
 ````
-   mkdir /var/www/html/weewx
-   chown pi:pi /var/www/html/weewx
+   sudo mkdir -p /var/www/html/weewx
+   sudo chown pi:pi /var/www/html/weewx
 ````
 
 ### But which user is my installation running as ?
