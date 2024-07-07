@@ -18,31 +18,31 @@ ERROR weewx.imagegenerator: Unable to save to file
 
 WeeWX versions prior to v5 ran as user 'root', effectively being able to write anywhere in the filesystem.  WeeWX v5, however, runs as an unprivileged user ('weewx' for packaged installations, or the user that ran 'pip' for pip installations).   This means that the user may need to manually set permissions on their desired WeeWX output directory.
 
-By default, a webserver will run as its own user ('www-data') and its public_html document tree will not permit world write by other unprivileged users (such as 'weewx' or 'pi').   While the default v5 setting would try to write to /var/www/html/weewx, this directory does not exist and the weewxd process has no permissions to create it nor write into it.
+By default, a webserver will run as its own user (e.g., 'www-data') and its html document tree will not permit world write by other unprivileged users (such as 'weewx' or 'pi').   While the default v5 setting would try to write to `/var/www/html/weewx`, this directory does not exist and the weewxd process has no permissions to create it nor write into it.
 
 #### One fix
 
-The easiest fix is to create the /var/www/html/public_html directory manually and set its owner:group to the user:group weewxd runs as.  Again, this would be 'weewx:weewx' for packaged installations, and the user:group of the user pip was run as for pip installation (for a pi, typically pi:pi).
+The easiest fix is to make certain the HTML output directory set in weewx.conf exists and is writable by the user running `weewxd`.
 
-So for packaged installations:
+To do this, create the `/var/www/html/www` directory manually and set its owner:group to the user:group weewxd runs as.  This would be 'weewx:weewx' for packaged installations, or the user:group of the user pip was run as for pip installations (for a raspberry pi, this is typically pi:pi).
+
+So for packaged installations, with weewxd running as the user 'weewx':
 ````
    mkdir /var/www/html/weewx
    chown weewx:weewx /var/www/html/weewx
 ````
 
-Or for pip installations (this example - user 'pi'):
+Or for pip installations, assuming that weewxd runs as the user 'pi':
 ````
    mkdir /var/www/html/weewx
    chown pi:pi /var/www/html/weewx
 ````
 
-Short description is to make certain the output directory set in weewx.conf exists and is writable by the weewxd user.   Make sure the directory itself is writable by the weewxd user so it can write 'into' the directory.
-
 ### But which user is my installation running as ?
 
-If you are a packaged installation, you are running as 'weewxd'.
+If this is a packaged installation, you are running as 'weewx'.
 
-If you are a pip installation, you can look it up via the 'ps' command below.
+If this is a pip installation, you can look it up via the 'ps' command below.
 
 ```
 pi@pi4:~$ ps axu | grep weewxd | grep -v grep
