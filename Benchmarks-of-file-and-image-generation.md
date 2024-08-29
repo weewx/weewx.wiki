@@ -23,6 +23,7 @@ Debian systems, please run `dpkg --print-architecture`, rather than relying on
 | RPi 4 Model B Rev 1.5 <br>(2GB, RaspiOS lite arm64 6.6.31+rpt1)        | 5.1.0b4    | 3.11.2  |      5.11s |       5.08s |           |
 | RPi 4 Model B Rev 1.1 <br>(4GB, RaspiOS lite arm64 6.1.0-rpi4-rpi-v8)  | 5.0.0b13   | 3.11.2  |      6.24s |       6.39s |           |
 | RPi 4 Model B Rev 1.1 <br>(4GB, RaspiOS lite armhf 6.1.21-v8+)         | 5.0.0b13   | 3.9.2   |      6.36s |       6.56s |           | 
+| Intel NUC DCCP847DYE (2013 Celeron 847, 2GB, Debian 12)                | 5.1.0      | 3.11.2  |      6.83s |       7.58s |           |
 | RPi 3 Model B Plus Rev 1.3 <br>(RaspiOS lite armhf 6.1.21-v8+)         | 5.0.0b13   | 3.9.2   |     13.06s |      14.07s |           |       
 | inovato quadra Allwinner H6<br/>ARMv8 Cortex-A53 @ 1.7GHz              | 5.0.0b13   | 3.9.2   |     14.03s |      11.87s |       (1) |
 | MacBook Pro, M1 Max, 2021 (Sonoma 14.3) in a Docker Container          | 5.0.0-1    | 3.7.3   |     18.43s |      19.17s |           |
