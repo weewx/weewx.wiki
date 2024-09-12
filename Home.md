@@ -43,7 +43,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 #### Operating system configuration
 * [Time services](Time-services)
-* [Run WeeWX as a non-root user](Run-as-a-non-root-user-using-init)
 * [How to customize logging](logging) (separate log files, standalone logging, remote logging)
 * [Use logwatch to report WeeWX log messages](logwatch)
 * [Reduce the number of writes for SD cards or SSDs](Minimize-writes-on-SD-cards)
