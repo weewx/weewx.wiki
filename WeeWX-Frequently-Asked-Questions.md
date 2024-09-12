@@ -58,7 +58,7 @@ WeeWX itself includes support for a small number of weather station models. Howe
 
 The stations supported in WeeWX core are listed in the [hardware guide](https://weewx.com/docs/hardware.html).
 
-Many more weather stations are listed at the [supported hardware page](http://weewx.com/hardware.html).  There you will see pictures and model numbers.  As you browse the devices on that page, remember that many devices are sold under different model numbers, by different vendors. Support for these are provided through `drivers` that you must add after you install WeeWX.
+Many more weather stations are listed at the [supported hardware page](http://weewx.com/hardware.html).  There you will see pictures and model numbers.  As you browse the devices on that page, remember that many devices are sold under different model numbers, by different vendors. Support for these are provided through drivers that you must add after you install WeeWX.
 
 To see many of the additional drivers, browse the [*Drivers* section](https://github.com/weewx/weewx/wiki#drivers) of the WeeWX wiki.
 
@@ -96,13 +96,13 @@ A few minutes of searching will turn up tutorials specific to your operating sys
 
 There are three ways to install WeeWX: the packaged approach, the Python approach, and the run-from-source approach.
 
-The packaged approach (DEB/RPM packages using `apt`, `yum/dnf`, or `zypper`) is the fastest, easiest way to get started with WeeWX. However, this will work only if you use one of the operating systems for which these packages have been created.
+The packaged approach (DEB/RPM packages using [`apt`](https://www.weewx.com/docs/latest/quickstarts/debian/), [`yum/dnf`](https://www.weewx.com/docs/latest/quickstarts/redhat/), or [`zypper`](https://www.weewx.com/docs/latest/quickstarts/suse/)) is the fastest, easiest way to get started with WeeWX. However, this will work only if you use one of the operating systems for which these packages have been created.
 
-The Python approach (`pip` in WeeWX V5, or `setup.py` in WeeWX V4) will work on every operating system. However, this approach requires you to install additional pieces to integrate WeeWX completely into your system. This approach is typically used by those who want to do a lot of customization, or by those who use an operating system for which there is no DEB/RPM package.
+The [Python approach](https://www.weewx.com/docs/latest/quickstarts/pip/) (`pip` in WeeWX V5, or `setup.py` in WeeWX V4) will work on every operating system. However, this approach requires you to install additional pieces to integrate WeeWX completely into your system. This approach is typically used by those who want to do a lot of customization, or by those who use an operating system for which there is no DEB/RPM package.
 
-The run-from-source approach (using `git`) works on every operating system. However, this approach requires the most work to integrate WeeWX into your system. This approach is typically used by developers, or by those who need to fit WeeWX into systems with little memory or storage.
+The [run-from-source approach](https://www.weewx.com/docs/latest/quickstarts/git/) (using `git`) works on every operating system. However, this approach requires the most work to integrate WeeWX into your system &mdash you will have to install all its dependencies by hand. This approach is typically used by developers, or by those who need to fit WeeWX into systems with little memory or storage.
 
-The Installation section of the User's Guide has more details.
+The [_Installation_](https://www.weewx.com/docs/latest/#installation) section of the User's Guide has more details.
 
 
 ### Signature verification failed: NO_PUBKEY
@@ -127,7 +127,7 @@ If you somehow have an older DEB or RPM that was signed with the older keys, you
 A0CB255B75BF977C
 ED444FCCF0E2B09E
 ```
-If so, you can add those keys by running the appropriate command above, but using `keys-old.html` instead of `keys.html`.
+If so, you can add those keys by running the appropriate command above, but download from `https://weewx.com/keys-old.html` instead of `https://weewx.com/keys.html`.
 
 
 ### How should I answer the questions from `apt` when I upgrade WeeWX?
@@ -179,7 +179,8 @@ For details, see [problems downloading the apt repo key](faq-apt-key-problems).
 
 ### Should I edit the weewx config file version string
 
-In short, no.  The version string in weewx.conf indicates the version of weewx that you started with and may be used internally during certain upgrades to identify if the file content needs to be changed.  The actual version string weewx uses in its reports and logs is within the actual code.  It can be returned via `weewxd --version`.
+In short, no.  The version string in `weewx.conf` indicates the version of weewx that created the config file (_not_ the current version). The version may be used internally during certain upgrades to identify if the file content needs to be changed.  The actual version string weewx uses in its reports and logs is within the actual code, not the config file.  It can be returned via `weewxd --version`.
+
 ## Registering your station
 
 ### Should I register my station?
@@ -222,7 +223,7 @@ Extension Name    Version   Description
 windy             0.7       Upload weather data to Windy.
 ```
 
-See the Wiki article [understanding paths](Understanding-paths)
+See the Wiki article [understanding paths](Understanding-paths).
 
 
 ### Why do I get "permission denied"?
@@ -238,6 +239,7 @@ There are a few situations where you might encounter "permission denied", includ
 * upgrading to V5 from an earlier version of WeeWX
 
 To read the system logs and to start/stop WeeWX as a daemon, you can get the permissions that you need by putting a `sudo` at the beginning of the command. Invoking `sudo` executes the command as the `root` user. This process is called "privilege escalation".
+
 ```
 # run the `systemctl` program as the logged-in user:
 systemctl start weewx
@@ -249,7 +251,9 @@ If you see messages from WeeWX that it does not have permissions to read data fr
 
 If you see messages from WeeWX that it does not have permission to save images or other files in the reports, then you should ensure that the WeeWX user has write permissions on the report directory `HMTL_ROOT`.
 
-If you installed WeeWX using a DEB/RPM package, then the configuration files, skins, and database are owned by the user `weewx`.  If you are not in the `weewx` group, you will not be able to modify those files, although you *should* be able to read them.  If you need to edit the files or database, put yourself into the `weewx` group.
+If you installed WeeWX using a DEB/RPM package, then the configuration files, skins, and database are owned by the user `weewx`.  If you are not in the `weewx` group, you will not be able to modify those files, although you *should* be able to read them.  If you need to edit the files or database, put yourself into the `weewx` group:
+
+    sudo usermod -aG weewx your-user-name
 
 See the Wiki article [understanding permissions](Understanding-permissions).
 
@@ -265,9 +269,9 @@ See the Wiki article [python errors](faq-python-error)
 
 This is a Python error that arises when Python is unable to find code (a Python 'module').  Perhaps the most common reason for this is if a Python module has not been installed.  If this is the case, all you have to do is install the missing module.
 
-The error might also arise if the Python code is not invoked as the author intended it.  If this is the case, you might be able to fix it by setting the PYTHONPATH so that it includes the missing module.
+The error might also arise if the Python code is not invoked as the author intended it.  If this is the case, you might be able to fix it by setting the `PYTHONPATH` so that it includes the missing module.
 
-See the Wiki article about [Python module not found](PYTHONPATH-and-ModuleNotFoundError)
+See the Wiki article about [Python module not found](PYTHONPATH-and-ModuleNotFoundError).
 
 
 ### How do I run `weewxd` directly in order to diagnose problems?
@@ -323,6 +327,7 @@ For existing data, use a database tool, possibly with the WeeWX database tool, t
 For new data, use `StdCalibrate` to apply a correction, or use `StdQC` to filter the values from your station.
 
 Here is an example. In this case the station can emit a lightning distance reading yet show a lightning strike count of zero. The example below ensures that lightning distance is not recorded unless there is a corresponding strike count during that interval.
+
 ```
 [StdCalibrate]    
     [[Corrections]]
