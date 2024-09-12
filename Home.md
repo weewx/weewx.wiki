@@ -269,8 +269,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Supporting Python 3](Python-3-strategy)
 * [Tags for series (V4.5 or later)](Tags-for-series)
 * [v5 design notes](Version-5)
-* [v5 platform packages](Version-5-packages)
-* [v5 testing matrix](Version-5-testing)
 * [WeeWX driver development tips](Weewx-Driver-Development-Tips)
 
 
