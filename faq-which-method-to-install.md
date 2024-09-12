@@ -1,3 +1,7 @@
+> ### Note!
+>
+> As of WeeWX V5, the install method `setup.py` no longer exists. Use a [pip install](https://www.weewx.com/docs/latest/quickstarts/pip/).
+
 ## Should I install via setup.py or use a pre-packaged WeeWX ?
 
 * if you are a new Linux user who doesn't want to spend a lot of time learning Linux, use the pre-packaged WeeWX
