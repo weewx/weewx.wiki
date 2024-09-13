@@ -53,7 +53,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 #### Data management
 * [SQLite vs MySQL](SQLite-vs-MySQL)
-* [Clean up old 'bad' data](Cleaning-up-old-'bad'-data)
+* [Clean up old 'bad' data](Cleaning-up-old-bad-data)
 * [Switching to the new, extended schema `wview_extended`](Switching-to-the-new-wview_extended-schema)
 * [Transfer from MySQL to sqlite](Transfer%20from%20MySQL%20to%20sqlite/)
 * [Transfer from sqlite to MySQL](Transfer%20from%20sqlite%20to%20MySQL)
