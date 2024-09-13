@@ -12,12 +12,12 @@ Typical example:
 
 #### What is happening ?
 
-The underlying issue is trying to run legacy python2 code under the newer python3. Python3 contained some breaking changes in the language, so any legacy python2 code likely needs to be altered slightly in order to run under both major python versions.
+The underlying issue here is that the user is trying to run legacy python2 code under the newer python3. Python3 contained some breaking changes in the language, so any legacy python2 code likely needs to be altered slightly in order to run under both major python versions.
 
-The example above mentions 'forecast.py', so in this example the Forecast extension the user is running was written for python2 only.
+The example above mentions `forecast.py`, so in this example the Forecast extension the user is running was written for python2 only.
 
 
 #### What do I do ?
 
-* upgrade to a python3-compatible version of the driver/extension/skin that is throwing the error
+Upgrade to a python3-compatible version of the driver/extension/skin that is throwing the error
 

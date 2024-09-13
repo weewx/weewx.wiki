@@ -3,8 +3,8 @@
 Many stations have sensors that emit data that is obviously incorrect.
 
 You may:
- * choose to [calibrate](http://www.weewx.com/docs/usersguide.htm#StdCalibrate) your sensor to apply a correction to what it reports
- * alternately [apply min/max limits](http://www.weewx.com/docs/usersguide.htm#StdQC) to exclude data outside reasonable bounds
+ * choose to [calibrate](https://www.weewx.com/docs/latest/reference/weewx-options/stdcalibrate/) your sensor to apply a correction to what it reports;
+ * or, alternately, [apply min/max limits](https://www.weewx.com/docs/latest/reference/weewx-options/stdqc/) to exclude data outside reasonable bounds.
 
 Please read the above links from the User's Guide carefully, as there is some ordering in how WeeWX processes these stanzas.
 
