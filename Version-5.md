@@ -204,7 +204,7 @@ weectl station create
 # Skins will be untouched
 weectl station upgrade
 # Upgrade the config file only
-weectl statioin upgrade --what config
+weectl station upgrade --what config
 # Upgrade the skins only
 weectl station upgrade --what skins
 
@@ -218,7 +218,7 @@ Previously, user Python code lived amongst the rest of WeeWX's source code, that
 is, either under `/home/weewx/bin`, or `/usr/share/weewx`. However, with Version
 5, we are seeking a clean separation between WeeWX source code and station data.
 Because user Python code is customized, it will live with other station data.
-For a pip install, its location will be `~/weewx-data/bin/user` for a pip 
+For a pip install, its location will be `~/weewx-data/bin/user` for a apt/yum/zypper 
 install, it's `/etc/weewx/bin/user`.
 
 In both caes, note that it's the path of the _parent directory_ that gets
