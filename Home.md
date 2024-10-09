@@ -224,6 +224,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 
 #### Generators
 * [sftp](https://github.com/matthewwall/weewx-sftp) - Upload data using SFTP (not FTPS) :heavy_check_mark:
+* [SQL](https://github.com/roe-dl/weewx-sqlupload/tree/master) - Upload data using SQL for uninterrupted availability of the weather website :heavy_check_mark:
 * [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) - Create thumbnail images, weather mini-pics, and webcam images with weather data by converting WeeWX-created SVG files to PNG :heavy_check_mark:
 
 #### Uploaders
