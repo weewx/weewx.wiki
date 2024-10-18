@@ -12,6 +12,7 @@ Debian systems, please run `dpkg --print-architecture`, rather than relying on
 
 | Hardware                                                               | WeeWX      | Python  | Files (21) | Images (68) | Footnotes |
 |------------------------------------------------------------------------|------------|---------|-----------:|------------:|----------:|
+| MacBook Air, M3 2024                                                   | 5.1.0      | 3.7.16  |      0.54s |       0.75s |           |
 | Mac Mini, M1 2020 (Sonoma 14.0)                                        | 5.0.0b13   | 3.10.9  |      0.60s |       1.06s |           |
 | MacBook Air, M1 2020                                                   | 4.10.2     | 3.7.16  |      0.69s |       0.78s |           |
 | MacBook Air, M1 2020                                                   | 5.0.2      | 3.7.16  |      0.69s |       0.93s |           |
