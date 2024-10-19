@@ -309,11 +309,11 @@ WeeWX does not generate any reports until it has received data, so you might jus
 
 The location of the pages depends on the configuration:
 
-| configuration | location                 |
-|---------------|--------------------------|
-| DEB/RPM       | /var/www/html/weewx      |
-| pip           | ~/weewx-data/public_html |
-| setup.py      | /home/weewx/public_html  |
+| configuration | location                   |
+|---------------|----------------------------|
+| DEB/RPM       | `/var/www/html/weewx`      |
+| pip           | `~/weewx-data/public_html` |
+| setup.py      | `/home/weewx/public_html`  |
 
 You can see the web pages by navigating to the directory above.
 
@@ -322,7 +322,7 @@ To see the web pages from a different computer, you might want to install a web 
 
 ### How do I fix obviously incorrect data from my station?
 
-For existing data, use a database tool, possibly with the WeeWX database tool, to manipulate values in the database. See the Wiki article [cleaning up old 'bad' data](Cleaning-up-old-bad-data).
+For existing data, use a database tool, possibly with the WeeWX database tool, to manipulate values in the database. See the Wiki article [_Cleaning up old 'bad' data_](Cleaning-up-old-bad-data).
 
 For new data, use `StdCalibrate` to apply a correction, or use `StdQC` to filter the values from your station.
 

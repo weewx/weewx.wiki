@@ -16,7 +16,8 @@ Debian systems, please run `dpkg --print-architecture`, rather than relying on
 | Mac Mini, M1 2020 (Sonoma 14.0)                                        | 5.0.0b13   | 3.10.9  |      0.60s |       1.06s |           |
 | MacBook Air, M1 2020                                                   | 4.10.2     | 3.7.16  |      0.69s |       0.78s |           |
 | MacBook Air, M1 2020                                                   | 5.0.2      | 3.7.16  |      0.69s |       0.93s |           |
-| NUC i7, 11th gen                                                       | 5.0.0b13   | 3.7.10  |      0.89s |       1.14s |           |
+| NUC Core i7-1360P, 13th gen                                            | 5.1.0      | 3.7.17  |      0.76s |       0.99s |           | 
+| NUC Core i7-1165G7, 11th gen                                           | 5.0.0b13   | 3.7.10  |      0.89s |       1.14s |           |
 | Xen VM running on i5-9600K 3.7GHz                                      | 5.0.0rc1-1 | 3.11.2  |      1.44s |       1.51s |           |
 | RPi 5 Model B Rev 1.0<br>(4GB RaspiOS lite arm64 6.1.0-rpi6-rpi-2712 ) | 5.0.0b15   | 3.11.2  |      1.63s |       2.03s |           |
 | Intel 4th gen NUC D54250WYKH1<br>(mid-2014 i5-4250U, Ubuntu 24.04 LTS) | 5.0.2      | 3.12.2  |      2.19s |       2.31s |           |
