@@ -246,6 +246,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="http://www.regionalwetter-sa.de/favicon.ico" width=16 /> [Regionalwetter Sachsen-Anhalt](https://github.com/roe-dl/weewx-rwsa) :heavy_check_mark:
 * <img src="https://www.infoclimat.fr/images/footer_IClogo.png" width='16'/> [Réseau Static de www.infoclimat.fr](https://github.com/AssociationInfoclimat/StatIC-WeeWX)
 * <img src="https://rp5.ru/favicon.ico" width='16'/> [RP5](https://github.com/sapegin-o1eg/weewx-rp5)
+* <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" width="16" />[SQL](https://github.com/roe-dl/weewx-sqlupload)
 * <img src="http://thingspeak.com/favicon.ico" width='16'/> [thingspeak](thingspeak) :heavy_check_mark:
 * <img src="http://twitter.com/favicon.ico" width='16'/> [twitter](twitter) :heavy_check_mark:
 * <img src="http://weatherbug.com/favicon.ico" width='16'/> [weatherbug](weatherbug) :heavy_check_mark:
