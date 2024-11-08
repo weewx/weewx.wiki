@@ -38,7 +38,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Run multiple instances of WeeWX on one computer](weewx-multi)
 * [Migrating `setup.py` installs to Version 5](v5-upgrade)
 * [Colorize the UV index](Colored%20UV%20index)
-* [How to calculate values in templates](calculate-in-templates)
 * [Pip install strategies](pip-install-strategies)
 
 #### Operating system configuration
