@@ -1,6 +1,8 @@
 # Collect data from the ecowitt GW1000 wifi bridge
 
-This guide shows how to collect data from the GW1000 wifi bridge using the weewx-interceptor driver.
+This guide shows how to collect data from the GW1000 wifi bridge using the `weewx-interceptor` driver.
+
+Note that the [Ecowitt Gateway Driver](https://github.com/gjr80/weewx-gw1000/) will communicate directly with the GW1000 and GW2000 wifi bridge devices, and that solution is typically easier to configure than using the `weewx-interceptor` driver.  However, there are some wifi-enabled ecowitt stations that will not work with the `weewx-gw1000` driver, so the `weewx-interceptor` is the only solution for those devices.
 
 The GW1000 is manufactured by Fine Offset.  It receives 915MHz radio signals from a wide assortment of Fine Offset sensors, then sends the data via WiFi to various online services.  The bridge itself is small, powered by USB, and has no interface other than a single button and two LEDs.  It includes a built-in pressure, temperature, and humidity sensor at the end of an attached 1 meter wire.
 
