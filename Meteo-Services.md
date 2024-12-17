@@ -2,7 +2,7 @@
 
 https://stations.meteo-services.com
 
-More than 20 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
+More than 25 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
 
 In our independent data processing service center we run and calculate weather forecast models 4 (6) times a day. On base of the actual measurement values with more than 40.000 measurement stations worldwide our optimized numerical weather models (NMMB-Europe, NMMB-D, WRF-Europe, WRF-D, ETA-Europe, WW3) provide regional and local weather predictions worldwide. 
 
@@ -11,7 +11,7 @@ If  you are planning a trip, a tour, a sailing trip or other activities - detail
 Do you want to be sure of your plans so that your equipment and your choice are suitable to the weather?
 Meteo-Services provides weather forecasts and all relevant weather-data at a glance – sun, clouds, rain, snow, wind speed, wave forecasts and much more.
 
-Actual more then 400 (Q4/2021) stations are working with our special-build receiver based on a raspberry pi receiving DAVIS Station signals directly. We also built solar powered stations with GSM and GPS receiving DAVIS Station data building an agriculture network and also a network for sailors here. Next step is going with LORA / LORAWLAN networks. Here we are in BETA-field tests. 
+Actual more then 2000 (Q4/2024) stations are working with our special-build receiver based on a raspberry pi or orange pi receiving DAVIS Station signals directly. We also built solar powered stations with GSM and GPS receiving DAVIS Station data building an agriculture network and also a network for sailors here. Actual we are going with LORA / LORAWLAN networks. 
 
 The MeteoServices extension for weeWX will send data to our network. This extension allows weeWX to send data to the MeteoServices network. 
 
@@ -23,6 +23,7 @@ The service is free. We use your weather data for model-control, development and
 
 The extension is available at:
 ```
+* latest update 2024-12-12-- version 3.3 (small fixes with variables ) 
 * Minor Update 2022-01-21 - version 3.2 ( fixed variable and made changes for special winter service stations - 
   If you need more information about winter-service stations and partners please fell free and contact us. 
 * Update 2021-04-09 - new version 3.1 (new parameters - t005m - Groundtemperature named as Temperature1) 
@@ -43,42 +44,19 @@ Existing stations - LOGIN ( still working on this part - not ready yet )
 [https://stations.meteo-services.com/login/login.php](https://stations.meteo-services.com/login/login.php)
 
 --
-**HOW TO INSTALL - quick**
+**HOW TO INSTALL - on WEEWX Versions > 5.0  **
 
-a) Install Meteo-Services -uploader in "Batch-mode" with one line.
-
-On raspberry / linux Systems open a terminal (ctrl+alt+F1) or SSH session and as the user 'pi’ run: 
-
-`bash <(curl -sL https://stations.meteo-services.com/wxupdates/update-weewx.sh)`
-
-This installation-method works for Debian- and Python-installed weewx-systems with standard path.
-
-**(If you’re running the installation over SSH, running the installation through a screen or tmux session is highly recommended.)**
-Assuming everything went well, your data will be sent to stations.meteo-services.com and the first dataset is visible after approx 5 or 10 minutes.
-You only have to enter your stationod - received by E-Mail
-
-Find [StdRESTful] and add your station ID    replace xxxxxxxxxx with the stationid send by E-mail
-`[[METEOSERVICES]]`
-`stationid = xxxxxxxxxx`
-`password = 14991234912`
-
-**b) manual install Meteo-Services - -uploader**
+**Install Meteo-Services - -uploader**
 
 Download
 
-`https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.1.zip`
+`https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.3.zip`
 
-Installation raspberry-pi or Linux
+Installation raspberry-pi or Linux // orangepi ARMBIAN user root works too. This installation uses the new weectl. (new Version 5.x)
 
 Login on your raspberry / Linux locally or remote . On raspberry try it as Standard-User „pi“.
 
-This install describes a Debian based install.
-
-If you´re on a **python2 system** please install package python-future at first ! 
-ex. install for Linux/raspberry systems stretch / buster 
-
-`sudo apt-get update `
-`sudo apt-get install python-future`
+This install describes a Debian / Armbian based install.
 
 If you´re on a **python3 system **please install package python3-future at first ! 
 ex. install for Linux/raspberry systems stretch / buster 
@@ -88,11 +66,11 @@ ex. install for Linux/raspberry systems stretch / buster
 
 1. Fetch the Uploader ( using Terminal Window )
 
-`wget https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.2.zip`
+`wget https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.3.zip`
 
 2. Install the update
 
-`sudo weectl extension install meteoservices-3.2.zip`
+`sudo weectl extension install meteoservices-3.3.zip`
 
 3. extend weewx.conf
 
@@ -110,8 +88,11 @@ SAVE with CTRL-X
 
 4. Restart weewx ( Sometimes you have to restart twice )
 
-`sudo systemctl stop weewx`
-`sudo systemctl start weewx`
+`sudo systemctl stop weewx.service`
+`sudo systemctl start weewx.service`
+
+or do it with one command
+`sudo systemctl restart weewx.service`
 
 ----
 * Changelog - Milestones
@@ -124,6 +105,7 @@ SAVE with CTRL-X
 * STATION: Neufahrn / Freising - near Munich Airport (Germany/Bavaria)  German and English Bulletin is available 
 * https://stations.meteo-services.com/wetterstation/index.php?station_id=1   
 
+* Dec/2024 - small fixes with variables , optimized some code
 * Jan/2022 - operative winter-service stations with road predictions, based on customized DAVIS stations and own sensors
 * Nov/2021 - special stations - winter services with road predictions
 * Apr/2021 - new parameter ExtraTemp1 uses as t005m - groundtemperature / fixed Display issue with rain rate 
