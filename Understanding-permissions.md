@@ -141,7 +141,10 @@ PermissionError: [Errno 13] Permission denied: '/etc/weewx/bin/user/gw1000.py'
 
 ### Reading/writing to a database
 
-In a default configuration, the WeeWX database is world-readable, but writable only by the owner.  So you should be able to read the WeeWX database no matter how you installed WeeWX.
+In a default configuration, the WeeWX database is world-readable, but writable
+only by the owner.  So you should be able to read the WeeWX database no matter
+how you installed WeeWX. Depending on how you installed WeeWX, try to access the
+database using one of these methods:
 
 ```
 # pip install
@@ -151,7 +154,9 @@ sqlite3 ~/weewx-data/archive/weewx.sdb
 sqlite3 /var/lib/weewx/weewx.sdb
 ```
 
-If you see messages about "database locked", then the problem is probably not because of permissions or ownership.
+If you see messages about "database locked", then the problem is probably not
+because of permissions or ownership. More likely it is because another process
+is competing for access to the database.
 
 
 ### Writing reports
