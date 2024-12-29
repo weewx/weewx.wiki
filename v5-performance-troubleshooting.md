@@ -130,8 +130,8 @@ _Seasons_ skin. Here's the benchmarking environment:
 ### No optimizations
 
 In this case, we just time how long it takes to generate the two files of the
-simplified _Seasons_ skin. With v5.0, the benchmark gives 5.97s, which is
-pretty slow considering how simple the skin is.
+simplified _Seasons_ skin. With v5.0, the benchmark gives __5.97 seconds__,
+which is pretty slow considering how simple the skin is.
 
 The reason is that, by default, the skin will calculate tags such as
 `$year.vapor_p.min`, `$year.vapor_p.mintime`, etc. Because `vapor_p` does not
@@ -169,7 +169,8 @@ weectl database calc-missing
 When you're done, instead of having to calculate `vapor_p` for every record, the
 tag system can just look it up in the database. 
 
-With this optimization, our benchmark takes just 0.11 seconds to run.
+With this optimization, our benchmark takes just __0.11 seconds__ to run, a big 
+improvement on the original 5.97s.
 
 ### Specialized version of `get_aggregate`
 
@@ -261,8 +262,9 @@ class VaporPressureService(StdService):
         weewx.xtypes.xtypes.insert(0, self.vp)
 ```
 
-With this change, we see a modest speed improvement. The skin generation takes
-1.35 s. Our function `get_aggregate()` is called 40 times.
+With this change,the skin generation takes __1.35 seconds__, a decent
+improvement on our original 5.97s. Our function `get_aggregate()` is called 40
+times.
 
 ### Optimized version of `get_aggregate`
 
@@ -323,8 +325,8 @@ Here's what `get_aggregate()` looks like with this optimization:
 ```
 
 With this change, our version of `get_aggregate` gets called 40 times, and the
-benchmark runs in 0.12 seconds: just as fast as if we had put `vapor_p` in the
-database.
+benchmark runs in __0.12 seconds__: just as fast as if we had put `vapor_p` in
+the database.
 
 Of course, this solution is not general. You must take a close look at the
 algorithm used by your XType and decide how you can take advantage of it in
@@ -353,7 +355,7 @@ Modify `skin.conf` to read
 ```
 
 With this change, only the tag `$current.vapor_p` will be generated. Generation
-time drops to 0.11 seconds.
+time drops to __0.11 seconds__.
 
 ### Version 4.10
 
@@ -372,7 +374,7 @@ Version 4.10 is faster only because it was unable to calculate any of these
 values!
 
 Not surprisingly, the time it takes is the same as V5 with no observation
-statistics: 0.11 seconds. 
+statistics: __0.11 seconds__. 
 
 
 ## Summary
