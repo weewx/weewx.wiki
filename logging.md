@@ -21,7 +21,7 @@ Add this stanza to your WeeWX configuration file, then restart WeeWX.  This will
 [Logging]
     LOG_ROOT = log
     [[root]]
-        handlers = timed_rotate
+        handlers = timed_rotate,
     [[handlers]]
         [[[timed_rotate]]]
             filename = {process_name}.log
