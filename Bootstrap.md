@@ -1,7 +1,7 @@
-Bootstrap template with simple gauges (for Weewx v4)
+Bootstrap template with simple gauges (for Weewx v5)
 ==================
 
-This skin uses the Bootstrap front end and apache eCharts create sophisticated gauge and charts representations of the current weather, and a colourful monthly history summary. It can be configured to work with MQTT and display live weather data with moving gauges and interactive charts.
+This skin uses the Bootstrap front end and apache eCharts create sophisticated gauge and charts representations of the current weather, and a colorful monthly history summary. It can be configured to work with MQTT and display live weather data with moving gauges and interactive charts.
 
 To see a live example of this skin, visit this weather site for "Rif bei Hallein, AT":
 
@@ -9,7 +9,7 @@ https://www.kainzbauer.net/weather/Rif/
 
 Before we begin...
 --------
-1. This has been tested on weewx version 4.10.1 running on Raspberry Pi OS.
+1. This has been tested on weewx version 5.1.0 running on Raspberry Pi OS.
 2. Works with sqlite, mysql, and any other weewx supported database.
 
 Install
