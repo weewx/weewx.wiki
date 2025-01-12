@@ -77,3 +77,37 @@ searched nor translated.  _Send only plain text!_
 
 The wiki article [*How to view the log*](view-logs) explains where to find the log on
 your system, how to view it, and how to create a copy that you can post.
+
+## Provide some context
+
+Even if you do not know how to solve a problem, you know a lot more about your system
+than anyone else.  Provide this information in your posting and you will reach a
+solution much faster.
+
+These are the things you should include:
+
+1. On what platform are you running WeeWX?
+* physical computer
+* virtual machine
+* docker container
+* network storage device (NAS)
+
+2. What is the operating system and operating system version?
+
+3. What is the weather station type?
+
+4. How does WeeWX connect to the weather station?
+* serial
+* USB
+* network
+
+5. Is this a new installation or an upgrade?
+* if new installation, which WeeWX version?
+* if upgrade, what is old WeeWX version and what is new WeeWX version?
+
+6. Which installation method are you using?
+* packaged (deb/apt, rpm/yum, rpm/zypper)
+* pip (WeeWX v5+)
+* setup.py (WeeWX v4 and earlier)
+
+7. Which WeeWX driver are you using?
