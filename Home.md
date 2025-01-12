@@ -12,7 +12,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [How to view and report the log](view-logs)
 * [Informationen auf Deutsch](https://www.woellsdorf-wetter.de/software/weewx.html)
 * [WeeWX Overview](WeeWX-overview)
-* [WeeWX Problem Reporting Questionnaire](WeeWX-Problem-Reporting-Questionnaire)
 
 ### Basic principles
 * [What you should know about paths](Understanding-paths)
