@@ -82,15 +82,7 @@ logger -p info "this is my first message"
 
 This section shows how to create a log report that you can give to others, for example, when you need to include the log in a posting to the user group.
 
-1. Figure out where the log is located
-
-    | system                        | location of system log |
-    |-------------------------------|------------------------|
-    | Debian, Ubuntu, Raspian       | `/var/log/syslog`      |
-    | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    |
-    | MacOS                         | `/var/log/syslog`      |
-    
-2. Stop the WeeWX daemon `weewxd`
+1. Stop WeeWX
 
     | init system | how to stop weewxd                                                    |
     |-------------|-----------------------------------------------------------------------|
@@ -98,12 +90,23 @@ This section shows how to create a log report that you can give to others, for e
     | sysV        | `sudo /etc/init.d/weewx stop`                                         |
     | launchd     | `sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist` |
  
-3. Enable debug.  Set `debug=1` in the configuration file (typically `weewx.conf`). 
+2. Enable debug.  Set `debug=1` in the configuration file (typically `weewx.conf`). 
    Setting `debug=2` will give you even more information, which can be helpful when 
    debugging RESTful uploads and FTP. However, it will generate a lot of log entries.
  
-4. View and save the system log
+3. View and save the log
 
+4. Figure out where the log is located
+
+    The log location depends on the operating system and how it
+    was configured.
+
+    | system                        | location of system log |
+    |-------------------------------|------------------------|
+    | Debian, Ubuntu, Raspian       | `/var/log/syslog`      |
+    | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    |
+    | MacOS                         | `/var/log/syslog`      |
+    
     In a terminal window, use `tail` to watch the system log, combined
     with `tee` to save what you see to a separate file:
 
@@ -119,7 +122,7 @@ This section shows how to create a log report that you can give to others, for e
 
        sudo journalctl -u weewx -f | tee /var/tmp/mylog
 
-5. Start `weewxd` and watch the log
+5. Start WeeWX and watch the log
 
     In a _different_ terminal, start `weewxd` as you watch the log
     output in the first terminal.
@@ -130,7 +133,7 @@ This section shows how to create a log report that you can give to others, for e
     | sysV        | `sudo /etc/init.d/weewx start`                                      |
     | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
  
-6. Let `weewxd` run through at least the first reporting cycle (usually 5-10 minutes).
+6. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
  
 7. Attach the created file (`/var/tmp/mylog`) to your post to weewx-user, or put
    it on a cloud service like [pastebin.com](http://pastebin.com/) and include a
