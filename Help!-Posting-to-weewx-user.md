@@ -73,68 +73,8 @@ Too often, we see either nothing from the log, or a tiny sliver of text with no 
 
 _**Do not send a screenshot!**_
 
-A screenshot is hard to read, includes only a couple dozen lines, cannot be searched nor
-translated, and waste a lot of space. _Send only text!_
+A screenshot is hard to read, includes only a couple dozen lines, and cannot be 
+searched nor translated.  _Send only plain text!_
 
 The wiki article [*How to view the log*](view-logs) explains where to find the log on
-your system and how to view it.
-
-## How to get a good, useful log
-
-It is helpful to have debug enabled before you run WeeWX, as that results in more
-verbosity in the log messages.  This is how to enable debug and get the contents
-of the log.
-
-1. Figure out where the log is located
-
-    | system                        | location of system log |
-    |-------------------------------|------------------------|
-    | Debian, Ubuntu, Raspian       | `/var/log/syslog`      |
-    | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    |
-    | MacOS                         | `/var/log/syslog`      |
-    
-2. Stop `weewxd`
-
-    | init system | how to stop weewxd                                                    |
-    |-------------|-----------------------------------------------------------------------|
-    | systemd     | `sudo systemctl stop weewx`                                           |
-    | sysV        | `sudo /etc/init.d/weewx stop`                                         |
-    | launchd     | `sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist` |
- 
-3. Set `debug=1` in the configuration file (typically `weewx.conf`). Setting `debug=2`
-   will give you even more information, which can be helpful when debugging
-   RESTful uploads and FTP. However, it will generate a lot of log entries.
- 
-4. View and save the system log
-
-    In a terminal window, use `tail` to watch the system log, combined
-    with `tee` to save what you see to a separate file:
-
-       sudo tail -f /var/log/syslog | tee /var/tmp/mylog
-
-   This will allow you to see the log, while saving a copy to the file
-   `/var/tmp/mylog`. The `sudo` is usually necessary on recent operating systems.
- 
-   On some systems that use systemd, the file `/var/log/syslog` no longer exists,
-   because systemd-journald intercepts all of the system logging.  If that is
-   the case on your system, you will have to use the `journalctl` command to
-   view the log.
-
-       sudo journalctl -u weewx -f | tee /var/tmp/mylog
-
-5. Start `weewxd` and watch the log
-
-    In a _different_ terminal, start `weewxd` as you watch the log
-    output in the first terminal.
-
-    | init system | how to start weewxd                                                 |
-    |-------------|---------------------------------------------------------------------|
-    | systemd     | `sudo systemctl start weewx`                                        |
-    | sysV        | `sudo /etc/init.d/weewx start`                                      |
-    | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
- 
-6. Let `weewxd` run through at least the first reporting cycle (usually 5-10 minutes).
- 
-7. Attach the created file (`/var/tmp/mylog`) to your post to weewx-user, or put
-   it on a cloud service like [pastebin.com](http://pastebin.com/) and include a
-   link.
+your system, how to view it, and how to create a copy that you can post.
