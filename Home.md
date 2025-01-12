@@ -9,7 +9,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 ### General
 * [Answers to frequently-asked questions (FAQ)](WeeWX-Frequently-Asked-Questions)
 * [Posting to weewx-user](Help!-Posting-to-weewx-user)
-* [How to view the log](view-logs)
+* [How to view and report the log](view-logs)
 * [Informationen auf Deutsch](https://www.woellsdorf-wetter.de/software/weewx.html)
 * [WeeWX Overview](WeeWX-overview)
 * [WeeWX Problem Reporting Questionnaire](WeeWX-Problem-Reporting-Questionnaire)
