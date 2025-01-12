@@ -25,19 +25,20 @@ Cross-posting almost ensures that your request will be ignored.
 
 ## Write a good bug report
 
-A good bug report includes:
+If you think you found a bug, or if something is not working as you think it should,
+then report it!  A good report includes:
 * what are you trying to do
 * what did you expect to see (or happen)
 * what did you actually see (or what happened)
 * what is the configuration of your system
 * what did you change (if anything)
 
-### A bad bug report
+***Example: A bad bug report***
 ```
 I tried to install WeeWX and it doesn't work.  Will somebody help me ?
 ```
 
-### A good bug report
+***Example: A better bug report***
 ```
 I'm trying to enable realtime updates to my Belchertown skin and it is 
 not updating in realtime.  I keep getting 'waiting for data'.  I am 
@@ -71,9 +72,7 @@ But without the log, no one else can help you.
 
 Too often, we see either nothing from the log, or a tiny sliver of text with no context. 
 
-_**Do not send a screenshot!**_
-
-A screenshot is hard to read, includes only a couple dozen lines, and cannot be 
+_**Do not send a screenshot!**_  A screenshot is hard to read, includes only a couple dozen lines, and cannot be 
 searched nor translated.  _Send only plain text!_
 
 The wiki article [*How to view the log*](view-logs) explains where to find the log on
