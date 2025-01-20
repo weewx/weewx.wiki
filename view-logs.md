@@ -14,7 +14,7 @@ The system logging facility has different *log levels*.  For example, a message 
 
 When you enable *debug* in the WeeWX configuration file, this enables **many** more messages, but at the *DEBUG* level.  These messages can help you diagnose problems with hardware, report generation, and network issues.
 
-In a default, functional WeeWX installation, all of the log messages will be at the *INFO* level.  So if you do not see messages from WeeWX in your system logs, be sure that your system is recording all log levels.
+In a default, functional WeeWX installation, the WeeWX log level is *INFO*, meaning that WeeWX will emit *INFO*, *WARNING*, and *ERROR* messages.  So if you do not see messages from WeeWX in your system logs, be sure that your *operating system* is recording at least log level *INFO*.
 
 Most Linux systems are configured to record all of the log levels.  BSD systems such as FreeBSD and OpenBSD are configured to record only *error* messages.  The article about [*How to customize logging*](logging#make-syslog-on-freebsd-save-all-log-levels) explains how to change a BSD logging configuration.
 
