@@ -46,7 +46,7 @@ On most modern Linux systems, the `sudo` is required, since the system logs are 
 
 ## journalctl
 
-On systems that use `systemd`, there is a program called `systemd-journald` that manages some (or all) of the system logging.  On some systems that use `systemd`, there is no `syslog` file &mdash; they use `systemd-journald` exclusively.  Others include both `syslog` and `systemd-journald`.  On systems with `systemd-journald`, you might be able to use the `journalctl` tool to view messages from WeeWX.
+On systems that use `systemd`, there is a program called `systemd-journald` that manages some (or all) of the system logging.  On some systems that use `systemd`, there is no `syslog` &mdash; they use `systemd-journald` exclusively.  Others include both `syslog` and `systemd-journald`.  On systems with `systemd-journald`, you might be able to use the `journalctl` tool to view messages from WeeWX.
 
 Here are some examples of using `journalctl`:
 ```
