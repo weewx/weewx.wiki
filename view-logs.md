@@ -100,7 +100,7 @@ This section shows how to create a log report that you can give to others, for e
 
     In a terminal window, use `tail` or `journalctl` to watch the system log, combined
     with `tee` to save what you see to a separate file.  This will allow you to see the 
-    log in real time, while saving a copy to the file `/var/tmp/mylog`.
+    log in real time, while saving a copy to the file `/tmp/mylog`.
 
     | logger   | location of system log | command                                            | operating system                |
     |----------|------------------------|----------------------------------------------------|---------------------------------|
