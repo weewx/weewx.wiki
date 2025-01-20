@@ -1,14 +1,10 @@
-This is a guide to viewing WeeWX log messages.
+This is a guide to viewing WeeWX log messages.  It describes some of the configurations you might encounter when you use the system logging facility, as well as the steps for [producing a log report](#how-to-produce-a-useful-log-report) suitable for posting to `weewx-user`
+
+If you want to change the logging configuration, see the Wiki article about [*How to customize logging*](logging)
 
 In its default configuration, WeeWX sends log messages to the system logging facility.  This means that the system is responsible for things such as ensuring that running multiple instances of `weewxd` do not corrupt the log, and for rotating log files so that they do not fill up the disks.
 
 There are many different system loggers available.  For example, linux systems have `syslog`, `rsyslog`, `syslog-ng`, and/or `systemd-journald`, BSD systems typically have `syslog` and `newsyslog`. Most of these save the log messages to a file, and the system takes care of rotating the files so that they do not fill up the local storage. Some can be configured to send the logs to a remote logging server, which can make managing multiple machines much easier, and provides security benefits as well.
-
-This document describes some of the configurations you might encounter when you use the system logging facility.
-
-It also includes the steps for [producing a log report](#how-to-produce-a-useful-log-report) suitable for posting to `weewx-user`
-
-If you want to change the logging configuration, see the Wiki article about [*How to customize logging*](logging)
 
 ## Log levels
 
