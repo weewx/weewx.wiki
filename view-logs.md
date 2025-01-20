@@ -102,11 +102,11 @@ This section shows how to create a log report that you can give to others, for e
     with `tee` to save what you see to a separate file.  This will allow you to see the 
     log in real time, while saving a copy to the file `/var/tmp/mylog`.
 
-    | logger     | system                        | location of system log | command                                             |
+    | logger     | operating system              | location of system log | command                                             |
     |------------|-------------------------------|------------------------|-----------------------------------------------------|
     | syslog     |                               |                        |                                                     |
-    |            | Debian, Ubuntu, Raspian       | `/var/log/syslog`      | sudo tail -f /var/log/syslog | tee /var/tmp/mylog   |
     |            | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    | sudo tail -f /var/log/messages | tee /var/tmp/mylog |
+    |            | Debian, Ubuntu, Raspian       | `/var/log/syslog`      | sudo tail -f /var/log/syslog | tee /var/tmp/mylog   |
     |            | MacOS                         | `/var/log/syslog`      | sudo tail -f /var/log/syslog | tee /var/tmp/mylog   |
     | journald   |                               |                        |                                                     |
     |            | Debian, Redhat, SUSE          |                        | sudo journalctl -u weewx -f | tee /var/tmp/mylog    |
