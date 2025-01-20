@@ -98,33 +98,20 @@ This section shows how to create a log report that you can give to others, for e
  
 3. View and save the log
 
-4. Figure out where the log is located
+    In a terminal window, use `tail` or `journalctl` to watch the system log, combined
+    with `tee` to save what you see to a separate file.  This will allow you to see the 
+    log in real time, while saving a copy to the file `/var/tmp/mylog`.
 
-    The log location depends on the operating system and how it
-    was configured.
+    | logger     | system                        | location of system log | command                                             |
+    |------------|-------------------------------|------------------------|-----------------------------------------------------|
+    | syslog     |                               |                        |                                                     |
+    |            | Debian, Ubuntu, Raspian       | `/var/log/syslog`      | sudo tail -f /var/log/syslog | tee /var/tmp/mylog   |
+    |            | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    | sudo tail -f /var/log/messages | tee /var/tmp/mylog |
+    |            | MacOS                         | `/var/log/syslog`      | sudo tail -f /var/log/syslog | tee /var/tmp/mylog   |
+    | journald   |                               |                        |                                                     |
+    |            | Debian, Redhat, SUSE          |                        | sudo journalctl -u weewx -f | tee /var/tmp/mylog    |
 
-    | system                        | location of system log |
-    |-------------------------------|------------------------|
-    | Debian, Ubuntu, Raspian       | `/var/log/syslog`      |
-    | Redhat, Fedora, CentOS, Rocky | `/var/log/messages`    |
-    | MacOS                         | `/var/log/syslog`      |
-    
-    In a terminal window, use `tail` to watch the system log, combined
-    with `tee` to save what you see to a separate file:
-
-       sudo tail -f /var/log/syslog | tee /var/tmp/mylog
-
-   This will allow you to see the log, while saving a copy to the file
-   `/var/tmp/mylog`. The `sudo` is usually necessary on recent operating systems.
- 
-   On some systems that use systemd, the file `/var/log/syslog` no longer exists,
-   because systemd-journald intercepts all of the system logging.  If that is
-   the case on your system, you will have to use the `journalctl` command to
-   view the log.
-
-       sudo journalctl -u weewx -f | tee /var/tmp/mylog
-
-5. Start WeeWX and watch the log
+4. Start WeeWX and watch the log
 
     In a _different_ terminal, start `weewxd` as you watch the log
     output in the first terminal.
@@ -135,8 +122,7 @@ This section shows how to create a log report that you can give to others, for e
     | sysV        | `sudo /etc/init.d/weewx start`                                      |
     | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
  
-6. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
+5. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
  
-7. Attach the created file (`/var/tmp/mylog`) to your post to weewx-user, or put
-   it on a cloud service like [pastebin.com](http://pastebin.com/) and include a
-   link.
+6. Attach the created file (`/var/tmp/mylog`) to your post to weewx-user, or put
+   it on a cloud service like [pastebin.com](http://pastebin.com/) and include a link.
