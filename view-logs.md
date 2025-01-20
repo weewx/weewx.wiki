@@ -102,11 +102,11 @@ This section shows how to create a log report that you can give to others, for e
     with `tee` to save what you see to a separate file.  This will allow you to see the 
     log in real time, while saving a copy to the file `/var/tmp/mylog`.
 
-    | logger   | location of system log | command                                               | operating system                |
-    |----------|------------------------|-------------------------------------------------------|---------------------------------|
-    | syslog   | `/var/log/messages`    | `sudo tail -f /var/log/messages \| tee /var/tmp/mylog` | Redhat, Fedora, CentOS, Rocky   | 
-    | syslog   | `/var/log/syslog`      | `sudo tail -f /var/log/syslog \| tee /var/tmp/mylog`   | Debian, Ubuntu, Raspian, MacOS  |
-    | journald |                        | `sudo journalctl -u weewx -f \| tee /var/tmp/mylog`    | Redhat, SUSE, Debian            | 
+    | logger   | location of system log | command                                            | operating system                |
+    |----------|------------------------|----------------------------------------------------|---------------------------------|
+    | syslog   | `/var/log/messages`    | `sudo tail -f /var/log/messages \| tee /tmp/mylog` | Redhat, Fedora, CentOS, Rocky   | 
+    | syslog   | `/var/log/syslog`      | `sudo tail -f /var/log/syslog \| tee /tmp/mylog`   | Debian, Ubuntu, Raspian, MacOS  |
+    | journald |                        | `sudo journalctl -u weewx -f \| tee /tmp/mylog`    | Redhat, SUSE, Debian            | 
 
 4. Start WeeWX and watch the log
 
@@ -121,5 +121,5 @@ This section shows how to create a log report that you can give to others, for e
  
 5. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
  
-6. Attach the created file (`/var/tmp/mylog`) to your post to weewx-user, or put
+6. Attach the created file (`/tmp/mylog`) to your post to weewx-user, or put
    it on a cloud service like [pastebin.com](http://pastebin.com/) and include a link.
