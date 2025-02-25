@@ -1,4 +1,8 @@
-This is a guide to viewing WeeWX log messages.  It describes some of the configurations you might encounter when you use the system logging facility, as well as the steps for [producing a log report](#how-to-produce-a-useful-log-report) suitable for posting to `weewx-user`
+This is a guide to viewing and posting WeeWX log messages.  It describes some of
+the configurations you might encounter when you use the system logging facility,
+as well as the steps for [producing a log
+report](#how-to-produce-a-useful-log-report) suitable for posting to
+`weewx-user`
 
 If you want to change the logging configuration, see the Wiki article about [*How to customize logging*](logging)
 
