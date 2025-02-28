@@ -37,18 +37,35 @@ Depending on what version of Raspbian your RPi is running, there will be one of 
 $ sudo apt-get purge fake-hwclock
 ~~~~~
 
-If that doesn't work, then try this:
-
-~~~~~
-$ sudo systemctl stop systemd-timesyncd
-$ sudo systemctl disable systemd-timesyncd
-~~~~~
 
 #### C. Make weewxd depend on a valid system time
 
 The article [How can I delay the startup of systemd services until the datetime is set (no RTC on the Raspberry Pi)
 ](https://raspberrypi.stackexchange.com/questions/94635/how-can-i-delay-the-startup-of-systemd-services-until-the-datetime-is-set-no-rt) has some very useful hints on a more elegant solution.
 
+For this to work, add targets `time-sync.target` and
+`systemd-time-wait-sync.service` to your systemd unit file. When you're done,
+the `[Unit]` section will look something like this:
+
+~~~
+[Unit]
+Description=WeeWX weather system
+Documentation=https://weewx.com/docs
+Wants=network-online.target
+After=network-online.target
+
+# Don't start until after the time sync process has started
+Requires=time-sync.target
+After=time-sync.target
+
+# Don't start until after time has actually been synchronized
+After=systemd-time-wait-sync.service
+Wants=systemd-time-wait-sync.service
+~~~
+
+Note that the target `systemd-time-wait-sync.service` was added in systemd v239
+in 2018. This means all modern Debian versions since Buster (Debian 10) include
+it.
 
 ### Use a high-quality SD card
 
