@@ -1,6 +1,15 @@
-# Meta
+# What is the difference between `illuminance`, `luminous flux`, and `solar radiation`?
 
-Authored by user Greg Troxel, from an [email exchange](https://groups.google.com/d/msg/weewx-user/vPkAixmKba8/-HJnGPxHGgAJ).  Edited over time, likely also by others.
+Some stations include sensors that measure light, but not all of these sensors measure the same thing.  Some measure *solar radiation*, while others measure *illuminance*, and some provide a measure of *ultra-violet radiation*.  These are not the same thing!  For example, here are the observations and their corresponding units:
+
+| observation         | units                                          |
+|---|---|
+| illuminance         | lumens per square meter (lux)                  |
+| luminous flux       | lumens                                         |
+| luminance           | candelas per square meter                      |
+| luminous intensity  | candelas                                       |
+| solar radiation     | watts per square meter                         |
+| uv                  | typically an integer index, but scaling varies |
 
 # Irradiance and Illuminance are not the same thing
 
@@ -52,7 +61,11 @@ experiment.
 
 # References
 
-  - [https://en.wikipedia.org/wiki/Photometry_(optics)](https://en.wikipedia.org/wiki/Photometry_(optics))
-  - https://help.ambientweather.net/help/why-is-the-lux-to-w-m-2-conversion-factor-126-7/
-  - https://cumulus.hosiene.co.uk/viewtopic.php?t=3979
-  - [A conversion guide: solar irradiance and lux illuminance (journal article)](https://www.extrica.com/article/21667/pdf)
+- [https://en.wikipedia.org/wiki/Photometry_(optics)](https://en.wikipedia.org/wiki/Photometry_(optics))
+- https://help.ambientweather.net/help/why-is-the-lux-to-w-m-2-conversion-factor-126-7/
+- https://cumulus.hosiene.co.uk/viewtopic.php?t=3979
+- [A conversion guide: solar irradiance and lux illuminance (journal article)](https://www.extrica.com/article/21667/pdf)
+
+# Meta
+
+Authored by user Greg Troxel, from an [email exchange](https://groups.google.com/d/msg/weewx-user/vPkAixmKba8/-HJnGPxHGgAJ).  Edited over time, likely also by others.
