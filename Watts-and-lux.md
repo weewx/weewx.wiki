@@ -1,4 +1,4 @@
-# What is the difference between `illuminance`, `luminous flux`, and `solar radiation`?
+# What is the difference between `irradiance` and `illuminance`?
 
 Some stations include sensors that measure light, but not all of these sensors measure the same thing.  Some measure *solar radiation*, while others measure *illuminance*, and some provide a measure of *ultra-violet radiation*.  These are not the same thing!  For example, here are the observations and their corresponding units:
 
@@ -8,8 +8,10 @@ Some stations include sensors that measure light, but not all of these sensors m
 | luminous flux       | lumens                                         |
 | luminance           | candelas per square meter                      |
 | luminous intensity  | candelas                                       |
-| solar radiation     | watts per square meter                         |
+| irradiance          | watts per square meter                         |
 | uv                  | typically an integer index, but scaling varies |
+
+The `wview_extended` schema includes `radiation` (*illuminance*) and `UV` (*ultra-violet radiation index*).  As of WeeWX 5.2, it also includes `illuminance`.
 
 # Irradiance and Illuminance are not the same thing
 
