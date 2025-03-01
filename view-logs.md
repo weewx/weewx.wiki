@@ -1,14 +1,70 @@
-This is a guide to viewing and posting WeeWX log messages.  It describes some of
-the configurations you might encounter when you use the system logging facility,
-as well as the steps for [producing a log
-report](#how-to-produce-a-useful-log-report) suitable for posting to
-`weewx-user`
+This is a guide to viewing and posting WeeWX log messages.  It describes
 
-If you want to change the logging configuration, see the Wiki article about [*How to customize logging*](logging)
+- [How to produce a useful log report](#how-to-produce-a-useful-log-report)
+- [Log levels](#log-levels)
+- [syslog/rsyslog](#syslogrsyslog)
+- [journalctl](#journalctl)
+- [How to test your system logger](#how-to-test-your-system-logger)
 
-In its default configuration, WeeWX sends log messages to the system logging facility.  This means that the system is responsible for things such as ensuring that running multiple instances of `weewxd` do not corrupt the log, and for rotating log files so that they do not fill up the disks.
+In its default configuration, WeeWX sends log messages to the system logging
+facility.  This means that the system is responsible for things such as ensuring
+that running multiple instances of `weewxd` do not corrupt the log, and for
+rotating log files so that they do not fill up the disks.
 
-There are many different system loggers available.  For example, linux systems have `syslog`, `rsyslog`, `syslog-ng`, and/or `systemd-journald`, BSD systems typically have `syslog` and `newsyslog`. Most of these save the log messages to a file, and the system takes care of rotating the files so that they do not fill up the local storage. Some can be configured to send the logs to a remote logging server, which can make managing multiple machines much easier, and provides security benefits as well.
+If you want to change the logging configuration, see the Wiki article about
+[*How to customize logging*](logging). 
+
+There are many different system loggers available.  For example, linux systems
+have `syslog`, `rsyslog`, `syslog-ng`, and/or `systemd-journald`, BSD systems
+typically have `syslog` and `newsyslog`. Most of the se save the log messages to
+a file, and the system takes care of rotating the files so that they do not fill
+up the local storage. Some can be configured to send the logs to a remote
+logging server, which can make managing multiple machines much easier, and
+provides security benefits as well.
+
+## How to produce a useful log report
+
+This section shows how to create a log report that you can give to others, for example, when you need to include the log in a posting to the user group.
+
+1. Stop WeeWX
+
+    | init system | how to stop weewxd                                                    |
+    |-------------|-----------------------------------------------------------------------|
+    | systemd     | `sudo systemctl stop weewx`                                           |
+    | sysV        | `sudo /etc/init.d/weewx stop`                                         |
+    | launchd     | `sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist` |
+ 
+2. Enable debug.  Set `debug=1` in the configuration file (typically `weewx.conf`). 
+   Setting `debug=2` will give you even more information, which can be helpful when 
+   debugging RESTful uploads and FTP. However, it will generate a lot of log entries.
+ 
+3. View and save the log
+
+    In a terminal window, use `tail` or `journalctl` to watch the system log, combined
+    with `tee` to save what you see to a separate file.  This will allow you to see the 
+    log in real time, while saving a copy to the file `/tmp/mylog`.
+
+    | logger   | location of system log | command                                            | operating system                |
+    |----------|------------------------|----------------------------------------------------|---------------------------------|
+    | syslog   | `/var/log/messages`    | `sudo tail -f /var/log/messages \| tee /tmp/mylog` | Redhat, Fedora, CentOS, Rocky   | 
+    | syslog   | `/var/log/syslog`      | `sudo tail -f /var/log/syslog \| tee /tmp/mylog`   | Debian, Ubuntu, Raspian, MacOS  |
+    | journald |                        | `sudo journalctl -u weewx -f \| tee /tmp/mylog`    | Redhat, SUSE, Debian            | 
+
+4. Start WeeWX and watch the log
+
+    In a _different_ terminal, start `weewxd` as you watch the log
+    output in the first terminal.
+
+    | init system | how to start weewxd                                                 |
+    |-------------|---------------------------------------------------------------------|
+    | systemd     | `sudo systemctl start weewx`                                        |
+    | sysV        | `sudo /etc/init.d/weewx start`                                      |
+    | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
+ 
+5. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
+ 
+6. Attach the created file (`/tmp/mylog`) to your post to weewx-user, or put
+   it on a cloud service like [pastebin.com](http://pastebin.com/) and include a link.
 
 ## Log levels
 
@@ -80,46 +136,3 @@ man logger
 logger -p info "this is my first message"
 ```
 
-## How to produce a useful log report
-
-This section shows how to create a log report that you can give to others, for example, when you need to include the log in a posting to the user group.
-
-1. Stop WeeWX
-
-    | init system | how to stop weewxd                                                    |
-    |-------------|-----------------------------------------------------------------------|
-    | systemd     | `sudo systemctl stop weewx`                                           |
-    | sysV        | `sudo /etc/init.d/weewx stop`                                         |
-    | launchd     | `sudo launchctl unload /Library/LaunchDaemons/com.weewx.weewxd.plist` |
- 
-2. Enable debug.  Set `debug=1` in the configuration file (typically `weewx.conf`). 
-   Setting `debug=2` will give you even more information, which can be helpful when 
-   debugging RESTful uploads and FTP. However, it will generate a lot of log entries.
- 
-3. View and save the log
-
-    In a terminal window, use `tail` or `journalctl` to watch the system log, combined
-    with `tee` to save what you see to a separate file.  This will allow you to see the 
-    log in real time, while saving a copy to the file `/tmp/mylog`.
-
-    | logger   | location of system log | command                                            | operating system                |
-    |----------|------------------------|----------------------------------------------------|---------------------------------|
-    | syslog   | `/var/log/messages`    | `sudo tail -f /var/log/messages \| tee /tmp/mylog` | Redhat, Fedora, CentOS, Rocky   | 
-    | syslog   | `/var/log/syslog`      | `sudo tail -f /var/log/syslog \| tee /tmp/mylog`   | Debian, Ubuntu, Raspian, MacOS  |
-    | journald |                        | `sudo journalctl -u weewx -f \| tee /tmp/mylog`    | Redhat, SUSE, Debian            | 
-
-4. Start WeeWX and watch the log
-
-    In a _different_ terminal, start `weewxd` as you watch the log
-    output in the first terminal.
-
-    | init system | how to start weewxd                                                 |
-    |-------------|---------------------------------------------------------------------|
-    | systemd     | `sudo systemctl start weewx`                                        |
-    | sysV        | `sudo /etc/init.d/weewx start`                                      |
-    | launchd     | `sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist` |
- 
-5. Let WeeWX run through at least the first reporting cycle (usually 5-10 minutes).
- 
-6. Attach the created file (`/tmp/mylog`) to your post to weewx-user, or put
-   it on a cloud service like [pastebin.com](http://pastebin.com/) and include a link.
