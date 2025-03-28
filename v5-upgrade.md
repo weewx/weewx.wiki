@@ -90,7 +90,7 @@ continuing to use the old station data in `/home/weewx`.
  
     ```shell
     # macOS
-    sudo cp /Users/Shared/weewxutil/launchd/com.weewx.weewxd.plist /Library/LaunchDaemons
+    sudo cp /Users/Shared/weewx/util/launchd/com.weewx.weewxd.plist /Library/LaunchDaemons
     sudo launchctl load /Library/LaunchDaemons/com.weewx.weewxd.plist
     ```
 
