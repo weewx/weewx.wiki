@@ -86,7 +86,7 @@ Currently, most modern Unix/Linux-like systems use the systemd subsystem to hand
 
 It is also possible to *optionally* install a syslog daemon on a systemd-based operating system in order to provide more legacy logging to text files.  To run a new-style operating system in legacy syslog mode, this requires installing an optional package such as `rsyslog`, copying a config file into place, and restarting the logging daemon.  WeeWX ships with config files that can be used to configure several commonly used legacy logging systems.  See the *util* directory in your weewx installation for these files.
 
-By default currently, you can 'usually' assume systemd/journalctl is used for logging on almost any legacy Unix/Linux-like operating system.  MacOS of course does things the MacOS way. For more details see the Wiki article about [*monitoring*](Monitoring).
+By default currently, you can 'usually' assume systemd/journalctl is used for logging on almost any legacy Unix/Linux-like operating system.  MacOS of course does things the MacOS way. For more details see the Wiki article about [*How to customize logging*](logging). 
 
 Details for each main logging variant follow...
 
