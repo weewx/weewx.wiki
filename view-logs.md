@@ -16,7 +16,7 @@ If you want to change the logging configuration, see the Wiki article about
 
 There are many different system loggers available.  For example, linux systems
 have `syslog`, `rsyslog`, `syslog-ng`, and/or `systemd-journald`, BSD systems
-typically have `syslog` and `newsyslog`. Most of the se save the log messages to
+typically have `syslog` and `newsyslog`. Most of these save the log messages to
 a file, and the system takes care of rotating the files so that they do not fill
 up the local storage. Some can be configured to send the logs to a remote
 logging server, which can make managing multiple machines much easier, and
@@ -76,7 +76,44 @@ In a default, functional WeeWX installation, the WeeWX log level is *INFO*, mean
 
 Most Linux systems are configured to record all of the log levels.  BSD systems such as FreeBSD and OpenBSD are configured to record only *error* messages.  The article about [*How to customize logging*](logging#make-syslog-on-freebsd-save-all-log-levels) explains how to change a BSD logging configuration.
 
-## syslog/rsyslog
+## Accessing WeeWX Logs
+
+### what logging mechanism does my operating system use ?
+
+Unfortunately for system logging, one size does not fit all.  There are multiple ways an operating system might handle logging, so users need to be aware of how their chosen operating system does so.  There are two main variants.
+
+Currently, most modern Unix/Linux-like systems use the systemd subsystem to handle logging, meaning the `journalctl` program is needed to access your logs.  Much older legacy operating systems tend to use the traditional syslog facility which saves text logfiles that are viewable more easily via utilities such as `less` and `more`.
+
+It is also possible to *optionally* install a syslog daemon on a systemd-based operating system in order to provide more legacy logging to text files.  To run a new-style operating system in legacy syslog mode, this requires installing an optional package such as `rsyslog`, copying a config file into place, and restarting the logging daemon.  WeeWX ships with config files that can be used to configure several commonly used legacy logging systems.  See the *util* directory in your weewx installation for these files.
+
+By default currently, you can 'usually' assume systemd/journalctl is used for logging on almost any legacy Unix/Linux-like operating system.  MacOS of course does things the MacOS way. For more details see the Wiki article about [*monitoring*](Monitoring).
+
+Details for each main logging variant follow...
+
+### journalctl
+
+On systems that use `systemd`, there is a program called `systemd-journald` that manages some (or all) of the system logging.  On some systems that use `systemd`, there is no `syslog` &mdash; they use `systemd-journald` exclusively.  Others include both `syslog` and `systemd-journald`.  On systems with `systemd-journald`, you might be able to use the `journalctl` tool to view messages from WeeWX.
+
+Here are some examples of using `journalctl`:
+```
+# look at the messages only from the weewx service
+sudo journalctl -u weewx
+
+# view all of the message contents, not just the first few words of each line
+sudo journalctl -u weewx | more
+
+# view the messages from the weectl utility
+sudo journalctl -t weectl
+
+# view messages from both weewxd and weectl
+sudo journalctl -t weewxd -t weectl
+
+# view messages from every WeeWX process as they arrive and save to file
+sudo journalctl -f -t weewxd -t weectl | tee ~/weewx.log
+
+```
+
+### syslog/rsyslog
 
 On systems that use `syslog`, when `weewxd` or any service or extension emits a log message, that message goes to the system's logger.  The logger then saves the log messages to a file.  Some operating systems save to file `/var/log/syslog` (Debian, Ubuntu, MacOS), while others use `/var/log/messages` (Redhat, Fedora, CentOS, Rocky, FreeBSD, OpenBSD).  In some configurations, you might see messages from WeeWX in both `/var/log/syslog` and `/var/log/messages`.
 
@@ -101,28 +138,6 @@ sudo tail -f /var/log/syslog | grep wee | tee ~/weewx.log
 ```
 
 On most modern Linux systems, the `sudo` is required, since the system logs are visible only to the system administration accounts.
-
-## journalctl
-
-On systems that use `systemd`, there is a program called `systemd-journald` that manages some (or all) of the system logging.  On some systems that use `systemd`, there is no `syslog` &mdash; they use `systemd-journald` exclusively.  Others include both `syslog` and `systemd-journald`.  On systems with `systemd-journald`, you might be able to use the `journalctl` tool to view messages from WeeWX.
-
-Here are some examples of using `journalctl`:
-```
-# look at the messages only from the weewx service
-sudo journalctl -u weewx
-
-# view all of the message contents, not just the first few words of each line
-sudo journalctl -u weewx | more
-
-# view the messages from the weectl utility
-sudo journalctl -t weectl
-
-# view messages from both weewxd and weectl
-sudo journalctl -t weewxd -t weectl
-
-# view messages from every WeeWX process as they arrive and save to file
-sudo journalctl -f -t weewxd -t weectl | tee ~/weewx.log
-```
 
 ## How to test your system logger
 
