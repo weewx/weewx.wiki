@@ -296,9 +296,13 @@ sudo weewxd
 
 Whether you run it directly or in the background, `weewxd` emits log messages to indicate what it is doing.  These messages go to the *system logger*, which you can then view using tools that come with your operating system.
 
-On Linux systems, the system logger saves messages in either `/var/log/syslog` (Debian, Ubuntu, etc) or `/var/log/messages` (Redhat, Fedora, etc).  On MacOS and most BSD systems, the system logger saves messages in `/var/log/syslog`.
+On almost all modern Unix/Linux-like operating systems, system logs are accessed by the `journalctl` command.
 
-To view the log messages, use the tools that come with your system.  On most systems, you can use `head` or `tail` to look at the first or last messages, respectively. On some systems, use `journalctl` to view the log messages. You might have to preface the commands with `sudo`, since many systems make the log readable only by admin users.
+Older (pre-2022 or so) systems may still use the legacy traditional syslog mechanism, in which the system logger saves messages in either `/var/log/syslog` (Debian, Ubuntu, etc) or `/var/log/messages` (Redhat, Fedora, etc).
+
+To view the log messages, use the tools that come with your system.  On most systems, you can use `head` or `tail` to look at the first or last messages, respectively.  See your operating system's man pages and help for details.
+
+You might have to preface the commands with `sudo`, since many systems make the log readable only by admin users.
 
 For more details and examples, see the guide about [logging](view-logs)
 
