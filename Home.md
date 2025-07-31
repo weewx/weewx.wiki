@@ -172,6 +172,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder :heavy_check_mark:
 * [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
 * [nmea-xdr](https://github.com/tkeffer/weewx-nmea-xdr) - Augment data from a source of NMEA 0183 XDR sentences :heavy_check_mark: 
+* [OpenWeather API](https://github.com/inguy24/weewx-openweather_API) - Extension to add openweathermap.org API (free version) data to your WeeWX database (current observations and AQI). 
 * [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
 * [owfs](owfss) - Augment station data with data from one-wire sensors :heavy_check_mark:
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins :heavy_check_mark:
