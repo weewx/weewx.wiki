@@ -169,6 +169,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Healthchecks](https://github.com/bellrichm/weewx-healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
 * [knx](knx) - Send EIBnet/IP packets with weather information
 * [luxtronik](https://github.com/tsoodla/weewx-luxtronik) - Augment station data with data from Luxtronik heatpump controller :heavy_check_mark:
+* [Marine Data](https://github.com/inguy24/weewx-noaa_marine_API) - Real-time marine data such as tides, ocean temp and waves, for your WeeWX weather station from NOAA's official data sources
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder :heavy_check_mark:
 * [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
 * [nmea-xdr](https://github.com/tkeffer/weewx-nmea-xdr) - Augment data from a source of NMEA 0183 XDR sentences :heavy_check_mark: 
