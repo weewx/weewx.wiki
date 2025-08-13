@@ -138,9 +138,11 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
 * [wanet](https://sourceforge.net/projects/wariome11) - Collect data from Wanet Wario ME11/12 meteo station
 * [weatherflow](https://github.com/captain-coredump/weatherflow-udp) - Collect data from WeatherFlow hardware
+* [WeatherLink Console](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data 
 * [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API :heavy_check_mark:
 * [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
 * [WeatherLink Live UDP](https://github.com/grebleem/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live (with 2.5s UDP updates) :heavy_check_mark:
+* [WeatherLink LiveUDP and Airlink](https://github.com/WernerKr/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live with support for 2 Stations (Vantage and/or Vue and also Airlink 
 * [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost :heavy_check_mark:
 * [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 * [weewxMQTT](https://github.com/morrowwm/weewxMQTT) - Collect data by subscribing to MQTT topics :heavy_check_mark: 
