@@ -20,3 +20,5 @@ Activate your python virtual environment first...
 
 * for $PATH details, see the wiki page [Understanding paths](Understanding-paths)
 * for where things are located, see the [User's Guide](https://weewx.com/docs/usersguide.htm#Where_to_find_things)
+
+Debian does not install python modules using pip. Making all of the above invalid (for most users of debian-derivative installs).
