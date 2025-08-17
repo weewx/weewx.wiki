@@ -257,3 +257,34 @@ Mar 17 16:40:03 sailing weewx[25608]: vantage: LOOP max tries (4) exceeded.
 Mar 17 16:40:03 sailing weewx[25608]: engine: Caught WeeWxIOError: Max tries exceeded while getting LOOP data.
 Mar 17 16:40:03 sailing weewx[25608]:     ****  Waiting 60 seconds then retrying...
 ```
+
+## Changing the ISS channel using `weectl device`
+<a id="iss-channel-workaround"></a>
+
+If you have a nearby neighbor who also has a Davis Vantage, you may want to
+change the channel of your ISS to something other than the default channel 1.
+Normally, this is how you would do it, using channel 5 as an example target
+channel.
+
+```bash
+# Shut off the old ISS channel:
+weectl device --set-transmitter-type=1,10
+# Set to a new channel, say channel 5:
+weectl device --set-transmitter-type=5,0
+```
+
+Unfortunately, there seems to be a bug in the Vantage firmware that prevents
+this. See Issue [#1004](https://github.com/weewx/weewx/issues/1004).
+Fortunately, there is a simple workaround: temporarily enable another channel,
+then try again. The sequence looks like this:
+
+```bash
+# Temporarily enable a temperature sensor on channel 3:
+weectl device --set-transmitter-type=3,1,2
+# Now shut off the old ISS channel:
+weectl device --set-transmitter-type=1,10
+# Set to the new channel 5:
+weectl device --set-transmitter-type=5,0
+# Disable the temporary temperature channel:
+weectl device --set-transmitter-type=3,10
+```
