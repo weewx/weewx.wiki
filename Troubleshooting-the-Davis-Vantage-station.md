@@ -262,9 +262,9 @@ Mar 17 16:40:03 sailing weewx[25608]:     ****  Waiting 60 seconds then retrying
 <a id="iss-channel-workaround"></a>
 
 If you have a nearby neighbor who also has a Davis Vantage, you may want to
-change the channel of your ISS to something other than the default channel 1.
-Normally, this is how you would do it, using channel 5 as an example target
-channel.
+change the channel of your ISS to something other than the default channel 1, so
+as to avoid interference with their station. Normally, this is how you would do
+it, using channel 5 as an example target channel.
 
 ```bash
 # Shut off the old ISS channel:
