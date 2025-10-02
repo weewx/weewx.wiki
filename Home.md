@@ -118,6 +118,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [mate](https://github.com/matthewwall/weewx-mate) - Collect data from Outback MATE3 solar/battery controller
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder :heavy_check_mark:
 * [meteostick](https://github.com/matthewwall/weewx-meteostick) - Collect data from Meteostick :heavy_check_mark:
+* [ModbusTCP](https://github.com/FColinet/WeeWX-ModbusTCP-driver) - Collect data from modbus TCP gateway
 * [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) - Collect data from JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
 * [netatmo](https://github.com/matthewwall/weewx-netatmo) - Collect data from netatmo
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
