@@ -185,6 +185,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set :heavy_check_mark:
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
 * [Pushover](https://github.com/bellrichm/weewx-pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
+* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) :heavy_check_mark: 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS) :heavy_check_mark:
 * [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor :heavy_check_mark: 
