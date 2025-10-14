@@ -195,7 +195,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [WXgraphic](https://github.com/glennmckechnie/weewx-WXgraphic) - Weather Graphic: A php driven generator to create a weather graphic image via your web server :heavy_check_mark:
 * [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries :heavy_check_mark:
 * [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
-* [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving :heavy_check_mark: = Tested with weewx5.1 and python3.11
+* [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   :heavy_check_mark: Tested with weewx5.1 and python3.11
 
 
 #### Skins
