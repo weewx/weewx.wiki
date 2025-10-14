@@ -20,8 +20,8 @@ The config files may be named whatever you wish; however, keep in mind that the 
 
 For DEB/RPM package installs: 
 ```
-sudo cp /etc/weewx/weewx.conf /etc/weewx/house.conf
-sudo cp /etc/weewx/weewx.conf /etc/weewx/paddock.conf
+cp /etc/weewx/weewx.conf /etc/weewx/house.conf
+cp /etc/weewx/weewx.conf /etc/weewx/paddock.conf
 ```
 For pip installs:
 ```
