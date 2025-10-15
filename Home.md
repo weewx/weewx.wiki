@@ -105,6 +105,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [cm1](https://github.com/matthewwall/weewx-cm1) - Collect data from Dyacon CM1 weather station interface
 * [columbia_ms](https://github.com/bburton/weewx-columbia-ms) - Collect data from Columbia Weather MicroServer supported sensors :heavy_check_mark:
 * [ecowittcustom](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin) - Collect data from all Ecowitt stations/gateways via the customized function
+* [ecowitt_http](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin/tree/main/ecowitt_http) - Collect data from all Ecowitt gateways/displays which support the http api. Can also import data from SCCard (GW3000, WS6210) or from the Ecowitt Cloud
 * [envoy](https://github.com/matthewwall/weewx-envoy) - Collect data from Enphase Envoy solar controller
 * [Gill MetConnect](https://github.com/Cosmospacedog/Gill-WeeWX) - Collect data from the Gill MetConnect series of devices
 * [gw1000](https://github.com/Millardiang/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000 :heavy_check_mark:
