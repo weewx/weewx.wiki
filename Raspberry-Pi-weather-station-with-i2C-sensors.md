@@ -1,5 +1,6 @@
 # Overview #
 
+Latest info 25Oct25 I will have to rebuild my system so links to my current station will not have forecasts and other data correct.
 Severe storms (24th Dec 2023) have caused large scale damage in my local area including destroying my outdoor sensors, will be awhile before I am operational again.
 I am again almost fully operational after a lot of work
 The following will describe a weather station utilising i2C sensors for (temperature, humidity, pressure, UV and solar radiation, rain data by a one-wire Rainwise bucket and the wind direction and strength from a Davis mast head unit. I also now collect my aircon data and import this into weewx. 
