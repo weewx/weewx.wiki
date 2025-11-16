@@ -193,6 +193,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
 * [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention :heavy_check_mark:
+* [wundergroundLike](https://github.com/vinceskahan/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
 * [WXgraphic](https://github.com/glennmckechnie/weewx-WXgraphic) - Weather Graphic: A php driven generator to create a weather graphic image via your web server :heavy_check_mark:
 * [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries :heavy_check_mark:
 * [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
