@@ -2,7 +2,7 @@
 
 https://stations.meteo-services.com
 
-More than 25 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
+More than 30 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
 
 In our independent data processing service center we run and calculate weather forecast models 4 (6) times a day. On base of the actual measurement values with more than 40.000 measurement stations worldwide our optimized numerical weather models (NMMB-Europe, NMMB-D, WRF-Europe, WRF-D, ETA-Europe, WW3) provide regional and local weather predictions worldwide. 
 
@@ -13,7 +13,7 @@ Meteo-Services provides weather forecasts and all relevant weather-data at a gla
 
 Actual more then 2000 (Q4/2024) stations are working with our special-build receiver based on a raspberry pi or orange pi receiving DAVIS Station signals directly. We also built solar powered stations with GSM and GPS receiving DAVIS Station data building an agriculture network and also a network for sailors here. Actual we are going with LORA / LORAWLAN networks. 
 
-The MeteoServices extension for weeWX will send data to our network. This extension allows weeWX to send data to the MeteoServices network. 
+The MeteoServices extension mainly driven with weeWX-software (weewx.com) will send data to our network. This extension allows weeWX to send data to the MeteoServices network. 
 
 The service is free. We use your weather data for model-control, development and climate-analyses / climate-predictions.  
 
