@@ -4,26 +4,23 @@ https://stations.meteo-services.com
 
 More than 30 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
 
-In our independent data processing service center we run and calculate weather forecast models 4 (6) times a day. On base of the actual measurement values with more than 40.000 measurement stations worldwide our optimized numerical weather models (NMMB-Europe, NMMB-D, WRF-Europe, WRF-D, ETA-Europe, WW3) provide regional and local weather predictions worldwide. 
+In our independent data processing service center we run and calculate weather forecast models 4-, since Sep 2025 some local models 8- times a day. On base of the actual measurement values with more than 40.000 measurement stations worldwide our optimized numerical weather models (NMMB-EU, ICON-MS-DE, ICON-MS-EU, WRF-Europe, WRF-DE, ETA-EU, ETA-DE, WW3) provide regional and local weather predictions worldwide. 
 
 If  you are planning a trip, a tour, a sailing trip or other activities - detailed weather-forecasts will influence your planning.
 
 Do you want to be sure of your plans so that your equipment and your choice are suitable to the weather?
 Meteo-Services provides weather forecasts and all relevant weather-data at a glance – sun, clouds, rain, snow, wind speed, wave forecasts and much more.
 
-Actual more then 2000 (Q4/2024) stations are working with our special-build receiver based on a raspberry pi or orange pi receiving DAVIS Station signals directly. We also built solar powered stations with GSM and GPS receiving DAVIS Station data building an agriculture network and also a network for sailors here. Actual we are going with LORA / LORAWLAN networks. 
+Actual more then 9000 (Q1/2025) stations are working / 1000 with our special-build receiver-module based on a raspberry-pi, orange-pi or other small embedded systems receiving weather stations signals like DAVIS Station signals directly. We also built own solar powered stations with GSM and GPS receiving DAVIS Station data building an agriculture network and also a network for sailors here. 
+Our LTE /5G SOLAR-powered-systems are now able to measure in every location - you only need some mobile network sending and sharing your data, 
 
-The MeteoServices extension mainly driven with weeWX-software (weewx.com) will send data to our network. This extension allows weeWX to send data to the MeteoServices network. 
+The MeteoServices extension mainly driven with weeWX-software (weewx.com). We created a small meteoservice WEEWX-extension. This extension allows weeWX to send data to the MeteoServices network. 
 
 The service is free. We use your weather data for model-control, development and climate-analyses / climate-predictions.  
-
-**We give each registered station owner access to our professional network - PROFESSIONAL account at meteo-services.com where we run and show our own forecast models.**
-**How to get the PROFESSIONAL account? Please register your weatherstation and start sharing your data with us. Note your stationid. Sign up / Create a new account on meteo-services.com . Send us email (info@meteo-services.com) with your username and your stationid.**
-**We will check and set you´re new account to PROFESSIONAL for free when sharing your data with us.**
-
 The extension is available at:
 ```
-* latest update 2024-12-12-- version 3.3 (small fixes with variables ) 
+* latest update 2025-11-21 - version 3.4 (added leaf - parameters receiving leaf-parameters from soil station . 
+* latest update 2024-12-12 - version 3.3 (small fixes with variables ) 
 * Minor Update 2022-01-21 - version 3.2 ( fixed variable and made changes for special winter service stations - 
   If you need more information about winter-service stations and partners please fell free and contact us. 
 * Update 2021-04-09 - new version 3.1 (new parameters - t005m - Groundtemperature named as Temperature1) 
@@ -44,7 +41,12 @@ Existing stations - LOGIN ( still working on this part - not ready yet )
 [https://stations.meteo-services.com/login/login.php](https://stations.meteo-services.com/login/login.php)
 
 --
-**HOW TO INSTALL - on WEEWX Versions > 5.0  **
+**HOW TO INSTALL - on WEEWX Versions > 5.1  ** 
+
+// ---   INFO for meteostick-useres and Version 5.2
+ATTENTION Version 5.2 update may break your system shortly when using meteostick-driver -> Also fixing the 5.2 problem with our meteostick-driver you need the following file. -> see discussion her and check Tom Keffers answer - this is solving the problem 
+https://groups.google.com/g/weewx-user/c/yhh0nAsNJZc/m/72he8hQSBQAJ?utm_medium=email&utm_source=footer
+// ---- 
 
 **Install Meteo-Services - -uploader**
 
@@ -66,7 +68,7 @@ ex. install for Linux/raspberry systems stretch / buster
 
 1. Fetch the Uploader ( using Terminal Window )
 
-`wget https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.3.zip`
+`wget https://stations.meteo-services.com/wxupdates/Downloads/meteoservices-3.4.zip`
 
 2. Install the update
 
@@ -105,6 +107,8 @@ or do it with one command
 * STATION: Neufahrn / Freising - near Munich Airport (Germany/Bavaria)  German and English Bulletin is available 
 * https://stations.meteo-services.com/wetterstation/index.php?station_id=1   
 
+* Nov/2025 - new meteoservices extension supporting leaf-parameters 
+* Feb/2025 - more then 9000 stations registered
 * Dec/2024 - small fixes with variables , optimized some code
 * Jan/2022 - operative winter-service stations with road predictions, based on customized DAVIS stations and own sensors
 * Nov/2021 - special stations - winter services with road predictions
