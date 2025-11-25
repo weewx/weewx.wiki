@@ -234,9 +234,9 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [weewx-phenology](http://lacusveris.com/Phenology) - Growing Degree-Days development models for various insect pests, showing when to apply control strategies to minimize crop damage :heavy_check_mark:
 
 #### Almanac extensions
-* [Using the modern Skyfield module to calculate more and hopefully better almanac data](https://github.com/roe-dl/weewx-skyfield-almanac) :heavy_check_mark:
-* [Creating a sky map, a picture of the moon phase including moon tilt, and an analemma](https://github.com/roe-dl/weewx-skymap-almanac) :heavy_check_mark:
-* [Calculate Easter date as an example how to write almanac extensions](https://github.com/roe-dl/weewx-easter-almanac-example)
+* [weewx-skyfield-almanac](https://github.com/roe-dl/weewx-skyfield-almanac) - Using the modern Skyfield module to calculate more and hopefully better almanac data :heavy_check_mark:
+* [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and an analemma :heavy_check_mark:
+* [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
 
 #### Generators
 * [sftp](https://github.com/matthewwall/weewx-sftp) - Upload data using SFTP (not FTPS) :heavy_check_mark:
