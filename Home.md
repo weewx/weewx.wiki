@@ -233,6 +233,11 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [weewx-GTS](https://github.com/roe-dl/weewx-GTS) - Provides "Grünlandtemperatursumme" (GTS), a kind of growing degree days, the date, when it exceeds the magic value of 200, the total solar energy received during some arbitrary timespan, dayET and ET24 as opposite to dayRain and rain24, absolute humidity, (saturation) vapor pressure, mixing ratio, (potential) equivalent temperature :heavy_check_mark:
 * [weewx-phenology](http://lacusveris.com/Phenology) - Growing Degree-Days development models for various insect pests, showing when to apply control strategies to minimize crop damage :heavy_check_mark:
 
+#### Almanac extensions
+* [Using the modern Skyfield module to calculate more and hopefully better almanac data](https://github.com/roe-dl/weewx-skyfield-almanac) :heavy_check_mark:
+* [Creating a sky map, a picture of the moon phase including moon tilt, and an analemma](https://github.com/roe-dl/weewx-skymap-almanac) :heavy_check_mark:
+* [Calculate Easter date as an example how to write almanac extensions](https://github.com/roe-dl/weewx-easter-almanac-example)
+
 #### Generators
 * [sftp](https://github.com/matthewwall/weewx-sftp) - Upload data using SFTP (not FTPS) :heavy_check_mark:
 * [SQL](https://github.com/roe-dl/weewx-sqlupload/tree/master) - Upload data using SQL for uninterrupted availability of the weather website :heavy_check_mark:
