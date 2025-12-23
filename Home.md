@@ -274,6 +274,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy) :heavy_check_mark:
 
 ### Development notes
+* [Roadmap](Roadmap)
 * [Accumulators](Accumulators)
 * [Benchmarks of file and image generation](Benchmarks-of-file-and-image-generation)
 * [Character encodings](Character-encodings)
