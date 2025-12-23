@@ -141,7 +141,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [vedirect](https://github.com/matthewwall/weewx-vedirect) - Collect data from Victron MPPT solar/battery controller
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
 * [wanet](https://sourceforge.net/projects/wariome11) - Collect data from Wanet Wario ME11/12 meteo station
-* [weatherflow](https://github.com/captain-coredump/weatherflow-udp) - Collect data from WeatherFlow hardware
+* [weatherflowUDP](https://github.com/captain-coredump/weatherflow-udp) - Collect data from WeatherFlow hardware
 * [WeatherLink Console](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data :heavy_check_mark:
 * [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API :heavy_check_mark:
 * [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
