@@ -279,7 +279,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Benchmarks of file and image generation](Benchmarks-of-file-and-image-generation)
 * [Character encodings](Character-encodings)
 * [Development and testing infrastructure](devtest-infrastructure)
-* [Development recipes](https://raw.githubusercontent.com/weewx/weewx/master/DEV_NOTES.txt)
+* [Recipes for packaging and releasing](https://raw.githubusercontent.com/weewx/weewx/development/PACKAGING.txt)
 * [Implement a multi-threaded service](multi-threaded-service)
 * [Proposal for logging (V4 or later)](WeeWX-v4-and-logging)
 * [Proposal for user-defined types (xtypes)](xtypes)
