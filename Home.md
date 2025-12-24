@@ -120,7 +120,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder :heavy_check_mark:
 * [meteostick](https://github.com/matthewwall/weewx-meteostick) - Collect data from Meteostick :heavy_check_mark:
 * [ModbusTCP](https://github.com/FColinet/WeeWX-ModbusTCP-driver) - Collect data from modbus TCP gateway
-* [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) - Collect data from JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
+* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Collect data from JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
 * [netatmo](https://github.com/matthewwall/weewx-netatmo) - Collect data from netatmo
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
 * [observerip](https://github.com/dkmcode/weewx-observerip) - Collect data from ObserverIP (Fine Offset HP1000)
@@ -172,12 +172,12 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [DWD](https://github.com/roe-dl/weewx-DWD) - forecast and warnings data for WeeWX and Belchertown skin, augment WeeWX data by readings from governmental weather stations (possible data sources: OpenWeather, DWD Germany, ZAMG Austria, KNMI Netherlands, VAISALA Xweather, and by the Open-Meteo API MeteoFrance, MSC Canada, NOAA U.S.A., ECMWF E.U., MET Norway, JMA Japan), process DWD radar data and create animated GIFs
 * [filepile](https://github.com/tkeffer/filepile) - Add additional types to a WeeWX data stream via a file :heavy_check_mark:
 * [forecasting](forecasting) - Download, generate, and display forecasts and tides
-* [Healthchecks](https://github.com/bellrichm/weewx-healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
+* [Healthchecks](https://github.com/weewx-extensions/healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
 * [knx](knx) - Send EIBnet/IP packets with weather information
 * [luxtronik](https://github.com/tsoodla/weewx-luxtronik) - Augment station data with data from Luxtronik heatpump controller :heavy_check_mark:
 * [Marine Data](https://github.com/inguy24/weewx-noaa_marine_API) - Real-time marine data such as tides, ocean temp and waves, for your WeeWX weather station from NOAA's official data sources
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder :heavy_check_mark:
-* [MQTTSubscribe](https://github.com/bellrichm/WeeWX-MQTTSubscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
+* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages :heavy_check_mark:
 * [nmea-xdr](https://github.com/tkeffer/weewx-nmea-xdr) - Augment data from a source of NMEA 0183 XDR sentences :heavy_check_mark: 
 * [OpenWeather API](https://github.com/inguy24/weewx-openweather_API) - Extension to add openweathermap.org API (free version) data to your WeeWX database (current observations and AQI). 
 * [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
@@ -185,7 +185,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins :heavy_check_mark:
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set :heavy_check_mark:
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
-* [Pushover](https://github.com/bellrichm/weewx-pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
+* [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) :heavy_check_mark: 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS) :heavy_check_mark:
@@ -209,7 +209,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [exfoliation](exfoliation)
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
 * [French Standard skin](weewx-french-standard-skin)
-* [jas](https://github.com/bellrichm/weewx-jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates :heavy_check_mark:
+* [jas](https://github.com/weewx-extensions/jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates :heavy_check_mark:
 * [JSON](https://github.com/teeks99/weewx-json) - add json output to an existing skin :heavy_check_mark:
 * [MesoWX](https://github.com/glennmckechnie/weewx-mesowx) - live weather feed :heavy_check_mark:
 * [NeoWX](https://neoground.com/projects/neowx) :heavy_check_mark:
@@ -228,7 +228,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template :heavy_check_mark: 
 
 #### XType extensions
-* [weewx-aqi-xtype](https://github.com/bellrichm/weewx-aqi-xtype) - Calculate the AQI for a given air pollutant value.
+* [weewx-aqi-xtype](https://github.com/weewx-extensions/aqi-xtype) - Calculate the AQI for a given air pollutant value.
 * [weewx-xaggs](https://github.com/tkeffer/weewx-xaggs) - A grab-bag of new aggregation types, such as the historical highs or lows for a date. :heavy_check_mark:
 * [weewx-GTS](https://github.com/roe-dl/weewx-GTS) - Provides "Grünlandtemperatursumme" (GTS), a kind of growing degree days, the date, when it exceeds the magic value of 200, the total solar energy received during some arbitrary timespan, dayET and ET24 as opposite to dayRain and rain24, absolute humidity, (saturation) vapor pressure, mixing ratio, (potential) equivalent temperature :heavy_check_mark:
 * [weewx-phenology](http://lacusveris.com/Phenology) - Growing Degree-Days development models for various insect pests, showing when to apply control strategies to minimize crop damage :heavy_check_mark:
