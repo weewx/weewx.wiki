@@ -12,7 +12,7 @@ There are two general classes of users in a Unix environment: (1) privileged and
 
 * [Privilege escalation: sudo vs su](#sudo-vs-su)
 * [The WeeWX user](#the-weewx-user)
-* [Which groups can do what](#more-details-about-which-groups-can-do-what)
+* [Which groups can do what](#Which-groups-can-do-what)
 
 For each file and directory, there is a set of permissions that define who can read and write that file or directory.  The permissions are defined by `owner`, `group`, and `world`.  This lets you say "only bill can write to file X, but anyone can read it", or "anyone in the `weewx` group can write to this directory, and no one else can even read it".
 
@@ -82,9 +82,9 @@ If somehow you were not added to the `weewx` group, you can add yourself.  Note 
 sudo usermod -a -G weewx $USER
 ```
 
-### More details about which groups can do what
+### Which groups can do what
 
-It is not always self-evident which groups the weewx user needs to be in and the answer might vary slightly among the possible operating systems and versions. Depending on your hardware configuration and connected devices, you might need to provide the weewx user membership in one or more of the following groups:
+It is not always obvious which groups the `weewx` user needs to be in to access devices. Depending on your operating system, hardware configuration, and connected devices, you might need to provide the `weewx` user membership in one or more of the following groups:
 
 * adm: allows use of the command journalctl to read systemd log files as well being able to access log files under /var/log
 
