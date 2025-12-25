@@ -26,164 +26,6 @@ The following sections explain how permissions affect different parts of WeeWX.
 * [ownership of the files and directories for reports](#writing-reports)
 * [access to the log files](#viewing-the-log)
 
-### sudo vs su
-
-How does an unprivileged user get permission to do system administration things?  There are two approaches: 
-
-1. temporary escalation using `sudo`, or 
-2. extended escalation by becoming `root`.  
-
-For temporary escalation, prefix a command with `sudo`.  For example, instead of `nano /etc/weewx/weewx.conf` you would do `sudo nano /etc/weewx/weewx.conf`.  For extended escalation, you login as the `root` user.  For example, you can become root by doing `su` or `su --login`.
-
-Which approach is better?  It depends.  See the [Debian article about sudo](https://wiki.debian.org/sudo/) for pros and cons of each approach.
-
-Beware that `sudo` may not be on your system, depending on how you installed/configured the operating system.  If there is no `sudo`, use your system's package manager to install it.
-
-Note that BSD systems have the command `doas` as well as or instead of `sudo`, depending on how you installed/configured the operating system.
-
-Privilege escalation usually affects you when you need to view or modify a file.  It will also affect you when you try to start and stop certain processes.
-
-System files and directories are usually protected, so that only users with administrative privileges can modify them.  In some cases, administrative privileges are necessary even to *view* them.
-
-Files and directories in your `HOME` directory do not have these restrictions.
-
-Here are some situations where permissions matter when you are using WeeWX.
-
-
-### The WeeWX user
-
-Before V5, WeeWX ran as the user `root`.  When WeeWX runs as the `root` user, runtime permissions are not an issue &mdash; `root` has permission to do anything.  However, any user other than `root` would have to become `root` in order to make changes to the configuration.
-
-Starting with V5, WeeWX runs as a non-root user, either the dedicated `weewx` user (DEB/RPM installs), or the user who installed WeeWX (pip installs).  Running as a non-root user is considered best practice &mdash; it minimizes the damage to the system should something go awry, and it is more secure against nefarious attacks.  However, it requires that permissions are configured for reading data from the weather station (typically USB or serial devices, or perhaps network interfaces), saving data to the database, and saving data to the files and directories that constitute the reports.
-
-You can see who is running the `weewxd` process using `ps`.  In this example, the `weewxd` process is running as the user `root`.
-```
-$ ps aux | grep weewxd
-root      3670  8.5  3.6  62528 34728 ?        Sl    2023 5738:19 /usr/bin/python /opt/weewx/bin/weewxd --daemon --log-label weewx-gem --pidfile=/var/run/weewx-gem.pid /etc/weewx/gem.conf
-```
-
-On Linux systems with `systemd`, the WeeWX unit file determines which user runs `weewxd`.  You can check it like this:
-```
-# for a DEB/RPM installation
-grep User /usr/lib/systemd/system/weewx.service
-# for a pip installation
-grep User /etc/systemd/system/weewx.service
-```
-
-For DEB/RPM installations, the WeeWX configuration files and skins are owned by the `weewx` user, and the `weewxd` application runs as the `weewx` user.  The files are also in a group called `weewx`, so anyone in the `weewx` group will also have permission to modify the files.  For DEB/RPM installations, the installer puts you into the `weewx` group.  When you are in the `weewx` group, you do not have to `sudo` to modify the WeeWX files in `/etc/weewx`, but you do need `sudo` to start/stop the `weewxd` daemon.
-
-Verify that you are in the `weewx` group using the `groups` command:
-```
-groups
-```
-
-If somehow you were not added to the `weewx` group, you can add yourself.  Note that you must create a new shell/terminal to see the group change.  Or you can log out then log back in.
-```
-sudo usermod -a -G weewx $USER
-```
-
-### Which groups can do what
-
-It is not always obvious which groups the `weewx` user needs to be in to access devices. Depending on your operating system, hardware configuration, and connected devices, you might need to provide the `weewx` user membership in one or more of the following groups:
-
-* adm: allows use of the command journalctl to read systemd log files as well being able to access log files under /var/log
-
-* dialout: allows access to serial/usb devices, for example a Davis Datalogger connected via USB or serial interface
-
-* plugdev: allows access to 'pluggable' external storage devices, such as external USB disks
-
-* gpio: allows access to pi-specific GPIO pin type interfaces
-
-* i2c: similarly for the I2C bus on a pi
-
-* spi: similarly for the SPI bus on a pi
-
-Just as a point of reference, the default 'pi' user is a member of the following groups in a recent raspi os:
-
-* pi **adm** **dialout** cdrom sudo audio video **plugdev** games users input render netdev **gpio** **i2c** **spi**
-
-
-### Modifying a configuration file or skin
-
-If you installed WeeWX using `pip`, then all of the station settings and skins should be owned by you, so you can simply edit them:
-```
-nano ~/weewx-data/weewx.conf
-```
-If you installed WeeWX from a DEB/RPM package, then the station settings and skins are owned by the `weewx` user.  As long as you are in the `weewx` group, you can modify them:
-```
-nano /etc/weewx/weewx.conf
-```
-
-### Installing an extension
-
-You must have read/write permissions on the WeeWX "user" directory in order to install or remove extensions.  If you installed using `pip`, then you should be the owner of the `weewx-data` directory, so you can just invoke `weectl extension` and everything should work. 
-```
-$ weectl extension install /var/tmp/gw1000-0.3.1.tar.gz
-Request to install '/var/tmp/gw1000-0.3.1.tar.gz'
-Extracting from tar archive /var/tmp/gw1000-0.3.1.tar.gz
-Saving installer file to /home/jackhandy/weewx-data/bin/user/installer/GW1000
-Saved configuration dictionary. Backup copy at /home/jackhandy/weewx-data/weewx.conf.20210426101025
-Finished installing extension '/var/tmp/gw1000-0.3.1.tar.gz'
-```
-
-If you installed using a DEB or RPM package, then the `user` directory will be owned by `weewx`.  The installer *should* have put you into the `weewx` group, so you can just install the extension.
-
-If somehow you are not in the `weewx` group, or the permissions are set incorrectly, you will see permission failure:
-```
-$ weectl extension install /var/tmp/gw1000-0.3.1.tar.gz
-Request to install '/var/tmp/gw1000-0.3.1.tar.gz'
-Extracting from tar archive /var/tmp/gw1000-0.3.1.tar.gz
-Traceback (most recent call last):
-   [...]
-PermissionError: [Errno 13] Permission denied: '/etc/weewx/bin/user/gw1000.py'
-```
-
-
-### Reading/writing to a database
-
-In a default configuration, the WeeWX database is world-readable, but writable
-only by the owner.  So you should be able to read the WeeWX database no matter
-how you installed WeeWX. Depending on how you installed WeeWX, try to access the
-database using one of these methods:
-
-```
-# pip install
-sqlite3 ~/weewx-data/archive/weewx.sdb
-
-# deb/rpm install
-sqlite3 /var/lib/weewx/weewx.sdb
-```
-
-If you see messages about "database locked", then the problem is probably not
-because of permissions or ownership. More likely it is because another process
-is competing for access to the database.
-
-
-### Writing reports
-
-The WeeWX process must have write permission on the report directory, `HTML_ROOT`.  If you put `HTML_ROOT` in a location other than the default, you must ensure that the user running WeeWX has write permission to that location.  If you run a web server on the same machine that WeeWX saves reports, then the contents of `HTML_ROOT` must be readable to the web server process.
-
-For DEB/RPM installations, the default `HTML_ROOT` directory is `/var/www/html/weewx`.  This directory will be created with correct permissions when you install WeeWX.  The files and directories should be owned by `weewx:weewx` and should be read/write for owner and group, and read-only for world.
-
-For `pip` installations, the `HTML_ROOT` directory is typically `weewx-data/public_html` in the home directory of the user running WeeWX.
-
-If you see "no permission" messages in the log when WeeWX is generating reports, check the directory and file permissions.  If the user running WeeWX is not the owner and not in a file/directory group with write permissions, then it will not be able to write reports.
-```
-ls -la /var/www/html/weewx
-```
-
-
-### Viewing the log
-
-Most systems require administrative privileges to view the system log, so you must use `sudo` or become root before you can view the log messages.
-```
-# systems that use syslog
-sudo tail /var/log/syslog
-sudo tail /var/log/messages
-
-# systems that use systemd-journald
-sudo journalctl -u weewx
-```
 
 
 ### How to fix file permissions
@@ -348,3 +190,163 @@ https://superuser.com/questions/710253/allow-non-root-process-to-bind-to-port-80
 Serverfault shows how to do the iptables redirect:
 
 https://serverfault.com/questions/112795/how-to-run-a-server-on-port-80-as-a-normal-user-on-linux
+
+
+### sudo vs su
+
+How does an unprivileged user get permission to do system administration things?  There are two approaches: 
+
+1. temporary escalation using `sudo`, or 
+2. extended escalation by becoming `root`.  
+
+For temporary escalation, prefix a command with `sudo`.  For example, instead of `nano /etc/weewx/weewx.conf` you would do `sudo nano /etc/weewx/weewx.conf`.  For extended escalation, you login as the `root` user.  For example, you can become root by doing `su` or `su --login`.
+
+Which approach is better?  It depends.  See the [Debian article about sudo](https://wiki.debian.org/sudo/) for pros and cons of each approach.
+
+Beware that `sudo` may not be on your system, depending on how you installed/configured the operating system.  If there is no `sudo`, use your system's package manager to install it.
+
+Note that BSD systems have the command `doas` as well as or instead of `sudo`, depending on how you installed/configured the operating system.
+
+Privilege escalation usually affects you when you need to view or modify a file.  It will also affect you when you try to start and stop certain processes.
+
+System files and directories are usually protected, so that only users with administrative privileges can modify them.  In some cases, administrative privileges are necessary even to *view* them.
+
+Files and directories in your `HOME` directory do not have these restrictions.
+
+Here are some situations where permissions matter when you are using WeeWX.
+
+
+### The WeeWX user
+
+Before V5, WeeWX ran as the user `root`.  When WeeWX runs as the `root` user, runtime permissions are not an issue &mdash; `root` has permission to do anything.  However, any user other than `root` would have to become `root` in order to make changes to the configuration.
+
+Starting with V5, WeeWX runs as a non-root user, either the dedicated `weewx` user (DEB/RPM installs), or the user who installed WeeWX (pip installs).  Running as a non-root user is considered best practice &mdash; it minimizes the damage to the system should something go awry, and it is more secure against nefarious attacks.  However, it requires that permissions are configured for reading data from the weather station (typically USB or serial devices, or perhaps network interfaces), saving data to the database, and saving data to the files and directories that constitute the reports.
+
+You can see who is running the `weewxd` process using `ps`.  In this example, the `weewxd` process is running as the user `root`.
+```
+$ ps aux | grep weewxd
+root      3670  8.5  3.6  62528 34728 ?        Sl    2023 5738:19 /usr/bin/python /opt/weewx/bin/weewxd --daemon --log-label weewx-gem --pidfile=/var/run/weewx-gem.pid /etc/weewx/gem.conf
+```
+
+On Linux systems with `systemd`, the WeeWX unit file determines which user runs `weewxd`.  You can check it like this:
+```
+# for a DEB/RPM installation
+grep User /usr/lib/systemd/system/weewx.service
+# for a pip installation
+grep User /etc/systemd/system/weewx.service
+```
+
+For DEB/RPM installations, the WeeWX configuration files and skins are owned by the `weewx` user, and the `weewxd` application runs as the `weewx` user.  The files are also in a group called `weewx`, so anyone in the `weewx` group will also have permission to modify the files.  For DEB/RPM installations, the installer puts you into the `weewx` group.  When you are in the `weewx` group, you do not have to `sudo` to modify the WeeWX files in `/etc/weewx`, but you do need `sudo` to start/stop the `weewxd` daemon.
+
+Verify that you are in the `weewx` group using the `groups` command:
+```
+groups
+```
+
+If somehow you were not added to the `weewx` group, you can add yourself.  Note that you must create a new shell/terminal to see the group change.  Or you can log out then log back in.
+```
+sudo usermod -a -G weewx $USER
+```
+
+### Which groups can do what
+
+It is not always obvious which groups the `weewx` user needs to be in to access devices. Depending on your operating system, hardware configuration, and connected devices, you might need to provide the `weewx` user membership in one or more of the following groups:
+
+* adm: allows use of the command journalctl to read systemd log files as well being able to access log files under /var/log
+
+* dialout: allows access to serial/usb devices, for example a Davis Datalogger connected via USB or serial interface
+
+* plugdev: allows access to 'pluggable' external storage devices, such as external USB disks
+
+* gpio: allows access to pi-specific GPIO pin type interfaces
+
+* i2c: similarly for the I2C bus on a pi
+
+* spi: similarly for the SPI bus on a pi
+
+Just as a point of reference, the default 'pi' user is a member of the following groups in a recent raspi os:
+
+* pi **adm** **dialout** cdrom sudo audio video **plugdev** games users input render netdev **gpio** **i2c** **spi**
+
+
+### Modifying a configuration file or skin
+
+If you installed WeeWX using `pip`, then all of the station settings and skins should be owned by you, so you can simply edit them:
+```
+nano ~/weewx-data/weewx.conf
+```
+If you installed WeeWX from a DEB/RPM package, then the station settings and skins are owned by the `weewx` user.  As long as you are in the `weewx` group, you can modify them:
+```
+nano /etc/weewx/weewx.conf
+```
+
+### Installing an extension
+
+You must have read/write permissions on the WeeWX "user" directory in order to install or remove extensions.  If you installed using `pip`, then you should be the owner of the `weewx-data` directory, so you can just invoke `weectl extension` and everything should work. 
+```
+$ weectl extension install /var/tmp/gw1000-0.3.1.tar.gz
+Request to install '/var/tmp/gw1000-0.3.1.tar.gz'
+Extracting from tar archive /var/tmp/gw1000-0.3.1.tar.gz
+Saving installer file to /home/jackhandy/weewx-data/bin/user/installer/GW1000
+Saved configuration dictionary. Backup copy at /home/jackhandy/weewx-data/weewx.conf.20210426101025
+Finished installing extension '/var/tmp/gw1000-0.3.1.tar.gz'
+```
+
+If you installed using a DEB or RPM package, then the `user` directory will be owned by `weewx`.  The installer *should* have put you into the `weewx` group, so you can just install the extension.
+
+If somehow you are not in the `weewx` group, or the permissions are set incorrectly, you will see permission failure:
+```
+$ weectl extension install /var/tmp/gw1000-0.3.1.tar.gz
+Request to install '/var/tmp/gw1000-0.3.1.tar.gz'
+Extracting from tar archive /var/tmp/gw1000-0.3.1.tar.gz
+Traceback (most recent call last):
+   [...]
+PermissionError: [Errno 13] Permission denied: '/etc/weewx/bin/user/gw1000.py'
+```
+
+
+### Reading/writing to a database
+
+In a default configuration, the WeeWX database is world-readable, but writable
+only by the owner.  So you should be able to read the WeeWX database no matter
+how you installed WeeWX. Depending on how you installed WeeWX, try to access the
+database using one of these methods:
+
+```
+# pip install
+sqlite3 ~/weewx-data/archive/weewx.sdb
+
+# deb/rpm install
+sqlite3 /var/lib/weewx/weewx.sdb
+```
+
+If you see messages about "database locked", then the problem is probably not
+because of permissions or ownership. More likely it is because another process
+is competing for access to the database.
+
+
+### Writing reports
+
+The WeeWX process must have write permission on the report directory, `HTML_ROOT`.  If you put `HTML_ROOT` in a location other than the default, you must ensure that the user running WeeWX has write permission to that location.  If you run a web server on the same machine that WeeWX saves reports, then the contents of `HTML_ROOT` must be readable to the web server process.
+
+For DEB/RPM installations, the default `HTML_ROOT` directory is `/var/www/html/weewx`.  This directory will be created with correct permissions when you install WeeWX.  The files and directories should be owned by `weewx:weewx` and should be read/write for owner and group, and read-only for world.
+
+For `pip` installations, the `HTML_ROOT` directory is typically `weewx-data/public_html` in the home directory of the user running WeeWX.
+
+If you see "no permission" messages in the log when WeeWX is generating reports, check the directory and file permissions.  If the user running WeeWX is not the owner and not in a file/directory group with write permissions, then it will not be able to write reports.
+```
+ls -la /var/www/html/weewx
+```
+
+
+### Viewing the log
+
+Most systems require administrative privileges to view the system log, so you must use `sudo` or become root before you can view the log messages.
+```
+# systems that use syslog
+sudo tail /var/log/syslog
+sudo tail /var/log/messages
+
+# systems that use systemd-journald
+sudo journalctl -u weewx
+```
