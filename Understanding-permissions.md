@@ -248,6 +248,13 @@ If somehow you were not added to the `weewx` group, you can add yourself.  Note 
 sudo usermod -a -G weewx $USER
 ```
 
+Sometimes it is useful to become the `weewx` user for testing or diagnosing problems.  You might try `su weewx`, but that will not work. The `weewx` user is typically created as a *system* account, which sets the `weewx` shell to `nologin`.  This means that no one can login as the `weewx` user, either locally or remotely.  This is intentional - if there is a user account on a system that can login remotely, then that is a possible security vulnerability for the system.  So what do you do?  Escalate privileges and specify the login shell, like this:
+```
+sudo -u weewx bash
+```
+This will give you a shell in which you are the `weewx` user, so you can test environment variables, `rsync` settings, and anything else as the `weewx` user.
+
+
 ### Which groups can do what
 
 It is not always obvious which groups the `weewx` user needs to be in to access devices. Depending on your operating system, hardware configuration, and connected devices, you might need to provide the `weewx` user membership in one or more of the following groups:
