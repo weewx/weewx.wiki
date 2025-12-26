@@ -96,7 +96,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 
 #### Drivers
 * [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
-* [forked airlink](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
+* [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
 * [airmar](https://github.com/fullergalway/weewx-airmar-150wx-driver) - Collect data from Airmar 150WX
 * [ambientweatherapi-json](https://github.com/themoosman/weewx-ambientweatherapi-json) - Collect data from the Ambient Weather API without the need for any additional hardware
 * [atmocom](https://github.com/captain-coredump/weewx-atmocom-udp/) - Collect data from Atmocom station
