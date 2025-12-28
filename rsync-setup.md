@@ -176,7 +176,7 @@ Use the remote server name or ip you specified above in your ssh config file,
 and set the path you want to upload to.  The user is probably not needed due to
 the ssh config settings in step (5), but add it here for completeness.
 
-The long commentary in the default [[RSYNC]] section has been deleted below
+The long commentary in the default `[[RSYNC]]` section has been deleted below
 for brevity, and the optional `log_success` and `log_failure` items have
 been added.
 
