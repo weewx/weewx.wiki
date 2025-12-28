@@ -48,6 +48,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Distinguish between USB devices using `udev` rules](udevrules)
 * [Run WeeWX in Docker](docker)
 * [Configure WeeWX to run under systemd](systemd)
+* [Set up the RSYNC uploader](rsync-setup)
 
 #### Data management
 * [SQLite vs MySQL](SQLite-vs-MySQL)
