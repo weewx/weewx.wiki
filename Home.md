@@ -129,7 +129,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [owfs](owfs) - Collect data from one-wire sensors :heavy_check_mark:
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor :heavy_check_mark:
 * [rmyro](https://github.com/doubleohwhatever/weewx-rmyro) - Collect data from RM Young ResponseOne (92000 only)
-* [rtldavis](https://github.com/lheijst/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations :heavy_check_mark:
+* [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations :heavy_check_mark:
 * [sdr](https://github.com/matthewwall/weewx-sdr) - Collect data from software-defined radio (SDR) receiver :heavy_check_mark:
 * [sds011](https://github.com/matthewwall/weewx-sds011) - Collect data from SDS011 particulate sensor
 * [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
