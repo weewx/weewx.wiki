@@ -166,6 +166,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [aqi](https://github.com/jonathankoren/weewx-aqi) - Calculate Air Quality Index
 * [as3935](as3935) - Augment station data with lightning strike data from AS3935 attached to RPi
 * [bme280wx](https://gitlab.com/wjcarpenter/bme280wx) - Use temp/pressure/humidity data from a BME280 attached to a Raspberry Pi
+* [broadcastWeatherFlowUDP](https://github.com/weewx-contrib/broadcastWeatherFlowUDP) - broadcast sensor readings to match WeatherFlow UDP API JSON format
 * [cmon](cmon) - Monitor CPU, Memory, Disk, and Network on the computer running weewx
 * [crt](crt) - Emit a Cumulus realtime.txt file whenever sensor readings change :heavy_check_mark: 
 * [csv](https://github.com/matthewwall/weewx-csv) - Emit loop or archive data to a file in CSV format
