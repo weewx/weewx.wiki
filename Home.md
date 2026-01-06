@@ -292,6 +292,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Storing text in the database](Storing-text-in-the-database)
 * [Supporting Python 3](Python-3-strategy)
 * [Tags for series (V4.5 or later)](Tags-for-series)
+* [Notes on testing](Testing)
 * [v5 design notes](Version-5)
 * [WeeWX driver development tips](Weewx-Driver-Development-Tips)
 
