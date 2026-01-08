@@ -19,4 +19,4 @@ These are _potential_ projects. Nothing has been set in stone.
 to the various RESTful services offered by restx, using user's configuration.  Would include options for specific time ranges to support backfill, for example push data to influx database after an outage.
 
 ## Update the fousb driver
-- ensure compatibility with python 12
+- ensure compatibility with python 3.12
