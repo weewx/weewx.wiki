@@ -241,7 +241,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 
 #### Almanac extensions
 * [weewx-skyfield-almanac](https://github.com/roe-dl/weewx-skyfield-almanac) - Using the modern Skyfield module to calculate more and hopefully better almanac data :heavy_check_mark:
-* [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and an analemma :heavy_check_mark:
+* [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and other diagrams :heavy_check_mark:
 * [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
 
 #### Generators
