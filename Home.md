@@ -194,7 +194,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) :heavy_check_mark: 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS) :heavy_check_mark:
-* [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
+* [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers :heavy_check_mark:
 * [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor :heavy_check_mark: 
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
 * [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
@@ -212,7 +212,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Belchertown](https://github.com/poblabs/weewx-belchertown) - live weather feed :heavy_check_mark:
 * [bootstrap](Bootstrap) - live weather feed :heavy_check_mark:
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
-* [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
+* [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset :heavy_check_mark:
 * [exfoliation](exfoliation)
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
 * [French Standard skin](weewx-french-standard-skin)
