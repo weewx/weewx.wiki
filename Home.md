@@ -257,9 +257,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [SQL](https://github.com/roe-dl/weewx-sqlupload/tree/master) - Upload data using SQL for uninterrupted availability of the weather website :heavy_check_mark:
 * [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) - Create thumbnail images, weather mini-pics, and webcam images with weather data by converting WeeWX-created SVG files to PNG :heavy_check_mark:
 
-#### WordPress Extensions
-* [WPWeeWX](https://github.com/open-astro/wp-weewx) - Integrates with [weewx-conditions](https://github.com/open-astro/weewx-conditions) and [weewx-sqm](https://github.com/open-astro/weewx-sqm) to show multiple data points of Weather and Sky Quality Meter
-
 #### Uploaders
 * <img src="http://weewx.com/consumers/emoncms.png" width='16'/> [emoncms](emoncms) :heavy_check_mark:
 * <img src="http://graphite.readthedocs.org/favicon.ico" width='16'/> [graphite](https://github.com/ampledata/weewx_graphite)
@@ -291,6 +288,11 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru) :heavy_check_mark:
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy) :heavy_check_mark:
 
+
+### Miscellaneous
+
+#### WordPress Extensions
+* [WPWeeWX](https://github.com/open-astro/wp-weewx) - Integrates with [weewx-conditions](https://github.com/open-astro/weewx-conditions) and [weewx-sqm](https://github.com/open-astro/weewx-sqm) to show multiple data points of Weather and Sky Quality Meter
 
 
 ### Development notes
