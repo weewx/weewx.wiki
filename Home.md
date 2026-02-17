@@ -267,6 +267,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="https://meteo-services.com/images/weather365-logo-new.png" width='16'/> [Meteo-Services](Meteo-Services) :heavy_check_mark:
 * <img src="http://meteotemplate.com/web/logoBlack.png" width='16'/> [meteotemplate](https://github.com/matthewwall/weewx-meteotemplate) :heavy_check_mark:
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](mqtt) :heavy_check_mark:
+* <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublish](https://github.com/weewx-mqtt/publish) (tested with weewx 5)
 * <img src="https://curl.se/favicon.ico" width='16'/> [notifier](https://github.com/teeks99/weewx-notify) :heavy_check_mark:
 * <img src="https://www.openastro.net/wp-content/uploads/2022/07/cropped-oa512.png" width='16'/> [OpenAstro](https://github.com/open-astro/)
 * <img src="https://opensensemap.org/images/a86afe07.favicon.svg" width='16'> [OpenSenseMap](https://github.com/sbsrouteur/weewx-opensensemap) :heavy_check_mark:
