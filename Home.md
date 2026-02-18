@@ -4,8 +4,6 @@ This is the place to go for information about the many extensions available for 
 
 Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com/articles/github-flavored-markdown/) syntax, not HTML.  To add a new page, reference it within brackets, e.g.: [SamplePage].
 
-This page points to extensions from many places.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
-
 ### General
 * [Answers to frequently-asked questions (FAQ)](WeeWX-Frequently-Asked-Questions)
 * [Posting to weewx-user](Help!-Posting-to-weewx-user)
@@ -92,8 +90,7 @@ This page points to extensions from many places.  Extensions are expected to wor
 
 ### Extensions to WeeWX
 
-Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, services collect and emit data, skins contain the templates for generating reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders transfer data to online services.
-
+Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, services collect and emit data, skins contain the templates for generating reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders transfer data to online services.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
 
 #### Drivers
 * [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
