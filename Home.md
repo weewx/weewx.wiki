@@ -89,7 +89,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 ### Extensions to WeeWX
 
-Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, services collect and emit data, skins contain the templates for generating reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders transfer data to online services.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
+Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond weewx.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
 
 #### Drivers
 * [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
@@ -156,37 +156,30 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [ws6in1](https://github.com/bobatchley/weewx-ws6in1) - Collect data WS 6 in 1 weather stations with PC console
 * [wxt5x0](https://github.com/matthewwall/weewx-wxt5x0) - Collect data from Vaisala WXT5x0 stations
 
-#### Services
+#### Services (mostly Data)
+Generally these augment archive records with data from secondary data sources.   Some do other things and likely should be sorted differently.
+
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
 * [AirVisual](https://github.com/inguy24/weewx-airvisual) - Connect to IQ Air Air Visual API and add AQI data to your WeeWX database. 
-* [aprs](/cavedon/weewx-aprs) - Generate APRS-compliant weather packets
 * [aqi](https://github.com/jonathankoren/weewx-aqi) - Calculate Air Quality Index
 * [as3935](as3935) - Augment station data with lightning strike data from AS3935 attached to RPi
 * [bme280wx](https://gitlab.com/wjcarpenter/bme280wx) - Use temp/pressure/humidity data from a BME280 attached to a Raspberry Pi
-* [broadcastWeatherFlowUDP](https://github.com/weewx-contrib/broadcastWeatherFlowUDP) - broadcast sensor readings to match WeatherFlow UDP API JSON format
 * [cmon](cmon) - Monitor CPU, Memory, Disk, and Network on the computer running weewx
-* [crt](crt) - Emit a Cumulus realtime.txt file whenever sensor readings change 
 * [csv](https://github.com/matthewwall/weewx-csv) - Emit loop or archive data to a file in CSV format
-* [cwxn](cwxn) - Emit a Cumulus wxnow.txt file whenever sensor readings change
 * [davishealthapi](https://github.com/uajqq/weewx-davishealthapi) - Record and display Davis sensor health telemetry from the online API (signal strength, battery, etc.)
 * [DWD](https://github.com/roe-dl/weewx-DWD) - forecast and warnings data for WeeWX and Belchertown skin, augment WeeWX data by readings from governmental weather stations (possible data sources: OpenWeather, DWD Germany, ZAMG Austria, KNMI Netherlands, VAISALA Xweather, and by the Open-Meteo API MeteoFrance, MSC Canada, NOAA U.S.A., ECMWF E.U., MET Norway, JMA Japan), process DWD radar data and create animated GIFs
 * [filepile](https://github.com/tkeffer/filepile) - Add additional types to a WeeWX data stream via a file
 * [forecasting](forecasting) - Download, generate, and display forecasts and tides
-* [Healthchecks](https://github.com/weewx-extensions/healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
-* [knx](knx) - Send EIBnet/IP packets with weather information
-* [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 * [luxtronik](https://github.com/tsoodla/weewx-luxtronik) - Augment station data with data from Luxtronik heatpump controller
 * [Marine Data](https://github.com/inguy24/weewx-noaa_marine_API) - Real-time marine data such as tides, ocean temp and waves, for your WeeWX weather station from NOAA's official data sources
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder
 * [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages
 * [nmea-xdr](https://github.com/tkeffer/weewx-nmea-xdr) - Augment data from a source of NMEA 0183 XDR sentences 
 * [OpenWeather API](https://github.com/inguy24/weewx-openweather_API) - Extension to add openweathermap.org API (free version) data to your WeeWX database (current observations and AQI). 
-* [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
 * [owfs](owfss) - Augment station data with data from one-wire sensors
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
-* [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
@@ -195,11 +188,11 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
 * [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
-* [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
-* [WXgraphic](https://github.com/glennmckechnie/weewx-WXgraphic) - Weather Graphic: A php driven generator to create a weather graphic image via your web server
-* [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries
-* [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with weewx5.1 and python3.11
+
+#### Data Processing Services
+
+* [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 
 #### Skins
 * [alltimeSeasons](https://github.com/glennmckechnie/alltimeSeasons) - An addition to the Seasons skin that outputs some NOAA data as html (From Bootstrap via gedger) 
@@ -254,24 +247,34 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 #### Generators
 * [sftp](https://github.com/matthewwall/weewx-sftp) - Upload data using SFTP (not FTPS)
 * [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) - Create thumbnail images, weather mini-pics, and webcam images with weather data by converting WeeWX-created SVG files to PNG
+* [WXgraphic](https://github.com/glennmckechnie/weewx-WXgraphic) - Weather Graphic: A php driven generator to create a weather graphic image via your web server
+* [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries
 
 #### Uploaders
+These are services configured in `restful_services`, mostly -- but read each extension's docs.  Some are about regularly sending data, and some are about alerting.
+
+* [aprs](/cavedon/weewx-aprs) - Generate APRS-compliant weather packets
+* [broadcastWeatherFlowUDP](https://github.com/weewx-contrib/broadcastWeatherFlowUDP) - broadcast sensor readings to match WeatherFlow UDP API JSON format
+* [crt](crt) - Emit a Cumulus realtime.txt file whenever sensor readings change 
+* [cwxn](cwxn) - Emit a Cumulus wxnow.txt file whenever sensor readings change
 * <img src="http://weewx.com/consumers/emoncms.png" width='16'/> [emoncms](emoncms)
 * <img src="http://graphite.readthedocs.org/favicon.ico" width='16'/> [graphite](https://github.com/ampledata/weewx_graphite)
 * <img src="https://www.idokep.hu/images/icon/idokep_tab.png" width='16'/> [idokep](https://github.com/lorantkurthy/weewx-idokep/)
 * <img src="http://weewx.com/consumers/influx-logo.png" width='16'/> [influxdb](https://github.com/matthewwall/weewx-influx)
+* [Healthchecks](https://github.com/weewx-extensions/healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
+* [knx](knx) - Send EIBnet/IP packets with weather information
 * <img src="http://mastodon.help/favicon.ico" width='16'/> [mastodon](https://github.com/glennmckechnie/weewx-mastodon)
 * <img src="https://meteo-services.com/images/weather365-logo-new.png" width='16'/> [Meteo-Services](Meteo-Services)
 * <img src="http://meteotemplate.com/web/logoBlack.png" width='16'/> [meteotemplate](https://github.com/matthewwall/weewx-meteotemplate)
-* <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](https://github.com/matthewwall/weewx-mqtt)
-* <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublish](https://github.com/weewx-mqtt/publish) (tested with weewx 5)
 * <img src="https://curl.se/favicon.ico" width='16'/> [notifier](https://github.com/teeks99/weewx-notify)
 * <img src="https://www.openastro.net/wp-content/uploads/2022/07/cropped-oa512.png" width='16'/> [OpenAstro](https://github.com/open-astro/)
 * <img src="https://opensensemap.org/images/a86afe07.favicon.svg" width='16'> [OpenSenseMap](https://github.com/sbsrouteur/weewx-opensensemap)
 * <img src="http://openweathermap.org/favicon.ico" width='16'/> [openweathermap](openweathermap)
+* [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
 * <img src="http://services.previmeteo.com/fr/assets/img/previmeteo/favicon-previmeteo.jpg" width='16'/> [previmeteo](https://github.com/previmeteo/weewx-previmeteo)
 * <img src="https://prometheus.io/assets/favicons/favicon.ico" width='16'/> [prometheus](https://github.com/sulrich/weewx-prompush)
 * <img src="https://avatars3.githubusercontent.com/u/739550?v=3&s=200" width='16'/> [pusher](https://github.com/raymondelooff/weewx-pusher)
+* [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
 * <img src="https://rainmachine.com/favicon.ico" width='16'/> [RainMachine](RainMachine)
 * <img src="http://www.regionalwetter-sa.de/favicon.ico" width=16 /> [Regionalwetter Sachsen-Anhalt](https://github.com/roe-dl/weewx-rwsa)
 * <img src="https://www.infoclimat.fr/images/footer_IClogo.png" width='16'/> [Réseau Static de www.infoclimat.fr](https://github.com/AssociationInfoclimat/StatIC-WeeWX)
@@ -284,6 +287,14 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="http://www.zschorlau-wetter.de/pics/favicon.ico" width=16 /> [Wetternetz Sachsen](https://github.com/roe-dl/weewx-wns)
 * <img src="http://windfinder.com/favicon.ico" width='16'/> [windfinder](windfinder)
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru)
+* [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
+* [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
+
+##### MQTT
+* <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](https://github.com/matthewwall/weewx-mqtt)
+* <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublish](https://github.com/weewx-mqtt/publish) (tested with weewx 5)
+
+##### Windy
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy)
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/Jterrettaz/weewx-windy) - using Windy API v2
 
