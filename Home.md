@@ -92,8 +92,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond weewx.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
 
 #### Drivers
-* [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
-* [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
 * [airmar](https://github.com/fullergalway/weewx-airmar-150wx-driver) - Collect data from Airmar 150WX
 * [ambientweatherapi-json](https://github.com/themoosman/weewx-ambientweatherapi-json) - Collect data from the Ambient Weather API without the need for any additional hardware
 * [atmocom](https://github.com/captain-coredump/weewx-atmocom-udp/) - Collect data from Atmocom station
@@ -102,11 +100,8 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [byows_rpi](https://github.com/jardiamj/BYOWS_RPi) - Collect data from the Build Your Own Weather Station - Raspberry Pi
 * [cm1](https://github.com/matthewwall/weewx-cm1) - Collect data from Dyacon CM1 weather station interface
 * [columbia_ms](https://github.com/bburton/weewx-columbia-ms) - Collect data from Columbia Weather MicroServer supported sensors
-* [ecowittcustom](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin) - Collect data from all Ecowitt stations/gateways via the customized function
-* [ecowitt_http](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin/tree/main/ecowitt_http) - Collect data from all Ecowitt gateways/displays which support the http api. Can also import data from SDCard (GW3000, WS6210) or from the Ecowitt Cloud
 * [envoy](https://github.com/matthewwall/weewx-envoy) - Collect data from Enphase Envoy solar controller
 * [Gill MetConnect](https://github.com/Cosmospacedog/Gill-WeeWX) - Collect data from the Gill MetConnect series of devices
-* [gw1000](https://github.com/Millardiang/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000
 * [hackulink](http://geekfun.com/hackulink/) - Collect data from AcuLink Internet Bridge via OpenWRT
 * [Hp1000](https://github.com/AussieSusan/HP1000) - collect data from HP1000, (WS1001, XC0422 etc.) via WiFi connection
 * [id5001](https://github.com/n2ee/weewx-id5001) - Collect data from Heathkit ID5001 with serial port option
@@ -118,10 +113,8 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder
 * [meteostick](https://github.com/matthewwall/weewx-meteostick) - Collect data from Meteostick
 * [ModbusTCP](https://github.com/FColinet/WeeWX-ModbusTCP-driver) - Collect data from modbus TCP gateway
-* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Collect data from JSON, keyword, or individual topic MQTT messages
 * [netatmo](https://github.com/matthewwall/weewx-netatmo) - Collect data from netatmo
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
-* [observerip](https://github.com/dkmcode/weewx-observerip) - Collect data from ObserverIP (Fine Offset HP1000)
 * [owfs](owfs) - Collect data from one-wire sensors
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
 * [rmyro](https://github.com/doubleohwhatever/weewx-rmyro) - Collect data from RM Young ResponseOne (92000 only)
@@ -129,7 +122,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [sdr](https://github.com/matthewwall/weewx-sdr) - Collect data from software-defined radio (SDR) receiver
 * [sds011](https://github.com/matthewwall/weewx-sds011) - Collect data from SDS011 particulate sensor
 * [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
-* [socketlogger](http://obrienlabs.net/redirecting-weather-station-data-from-observerip/) - Collect data from ObserverIP (Fine Offset HP1000) by intercepting traffic
 * [swb](https://github.com/matthewwall/weewx-swb) - Collect data from SMA Sunny WebBox
 * [tempestWS](https://github.com/livysdad27/tempestWS) - Collect data from the Weatherflow Tempest Websocket API
 * [tfrc](https://github.com/matthewwall/weewx-tfrc) - Collect data from software-defined radio using tfrec
@@ -140,14 +132,7 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
 * [wanet](https://sourceforge.net/projects/wariome11) - Collect data from Wanet Wario ME11/12 meteo station
 * [weatherflowUDP](https://github.com/captain-coredump/weatherflow-udp) - Collect data from WeatherFlow hardware
-* [WeatherLink Console](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
-* [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API
-* [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
-* [WeatherLink Live UDP](https://github.com/grebleem/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live (with 2.5s UDP updates)
-* [WeatherLink LiveUDP and Airlink](https://github.com/WernerKr/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live with support for 2 Stations (Vantage and/or Vue and also Airlink
-* [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost
-* [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
-* [weewxMQTT](https://github.com/morrowwm/weewxMQTT) - Collect data by subscribing to MQTT topics 
+* [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
 * [wh23xx](https://github.com/matthewwall/weewx-wh23xx) - Collect data from Fine Offset WH23xx (Tycon TP2700)
 * [wlink](wlink) - Collect data from weatherlink.com
 * [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
@@ -155,6 +140,39 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [wmr89](https://github.com/tkeffer/weewx-wmr89) - Collect data from the Oregon Scientific WMR89
 * [ws6in1](https://github.com/bobatchley/weewx-ws6in1) - Collect data WS 6 in 1 weather stations with PC console
 * [wxt5x0](https://github.com/matthewwall/weewx-wxt5x0) - Collect data from Vaisala WXT5x0 stations
+
+##### Airlink
+
+* [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
+* [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
+
+##### Ecowitt
+
+* [ecowittcustom](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin) - Collect data from all Ecowitt stations/gateways via the customized function
+* [ecowitt_http](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin/tree/main/ecowitt_http) - Collect data from all Ecowitt gateways/displays which support the http api. Can also import data from SDCard (GW3000, WS6210) or from the Ecowitt Cloud
+* [gw1000](https://github.com/Millardiang/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000
+
+##### MQTT
+
+* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Collect data from JSON, keyword, or individual topic MQTT messages
+* [weewxMQTT](https://github.com/morrowwm/weewxMQTT) - Collect data by subscribing to MQTT topics 
+
+##### ObserverIP
+
+* [observerip](https://github.com/dkmcode/weewx-observerip) - Collect data from ObserverIP (Fine Offset HP1000)
+* [socketlogger](http://obrienlabs.net/redirecting-weather-station-data-from-observerip/) - Collect data from ObserverIP (Fine Offset HP1000) by intercepting traffic
+
+##### Weatherlink
+
+The weewx community has accumulated a rather large number of drivers for the Davis Weatherlink Live.
+
+* [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API
+* [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
+* [WeatherLink Live UDP](https://github.com/grebleem/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live (with 2.5s UDP updates)
+* [WeatherLink Live UDP and Airlink](https://github.com/WernerKr/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live with support for 2 Stations (Vantage and/or Vue and also Airlink
+* [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost
+* [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
+
 
 #### Services (mostly Data)
 Generally these augment archive records with data from secondary data sources.   Some do other things and likely should be sorted differently.
