@@ -87,7 +87,6 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Building a Pi based PWS](https://github.com/David-Enst/WeeWX-BCRobotics)
 * [Measure water/snow level using Maxbotix ultrasonic sensor](maxbotix-recipe)
 
-
 ### Extensions to WeeWX
 
 Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, services collect and emit data, skins contain the templates for generating reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders transfer data to online services.  Extensions are expected to work with all python versions supported by weewx, currently >= 3.7, or to document exceptions in their README.
@@ -202,7 +201,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with weewx5.1 and python3.11
 
-
 #### Skins
 * [alltimeSeasons](https://github.com/glennmckechnie/alltimeSeasons) - An addition to the Seasons skin that outputs some NOAA data as html (From Bootstrap via gedger) 
 * [amphibian](amphibian)
@@ -233,7 +231,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
 
 ##### Hybrid Skin/Uploader
-
 * [SQL](https://github.com/roe-dl/weewx-sqlupload) - Upload data using SQL for uninterrupted availability of the weather website
 
 #### XType extensions
@@ -290,12 +287,10 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy)
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/Jterrettaz/weewx-windy) - using Windy API v2
 
-
 ### Miscellaneous
 
 #### WordPress Extensions
 * [WPWeeWX](https://github.com/open-astro/wp-weewx) - Integrates with [weewx-conditions](https://github.com/open-astro/weewx-conditions) and [weewx-sqm](https://github.com/open-astro/weewx-sqm) to show multiple data points of Weather and Sky Quality Meter
-
 
 ### Development notes
 * [Roadmap](Roadmap)
@@ -314,5 +309,3 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Notes on testing](Testing)
 * [v5 design notes](Version-5)
 * [WeeWX driver development tips](Weewx-Driver-Development-Tips)
-
-
