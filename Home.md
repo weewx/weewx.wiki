@@ -215,7 +215,6 @@ Generally these augment archive records with data from secondary data sources.  
 #### Skins
 * [alltimeSeasons](https://github.com/glennmckechnie/alltimeSeasons) - An addition to the Seasons skin that outputs some NOAA data as html (From Bootstrap via gedger) 
 * [amphibian](amphibian)
-* [Belchertown](https://github.com/poblabs/weewx-belchertown) - live weather feed
 * [bootstrap](Bootstrap) - live weather feed
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
@@ -240,6 +239,13 @@ Generally these augment archive records with data from secondary data sources.  
 * [WeeWX-WD](weewx-wd)
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
 * [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
+
+##### Belchertown
+
+This is a very popular skin that enables data to be sent via MQTT from weewx to browsers that have loaded the skin's web page, so that the view updates in real time.
+
+* [Belchertown (original, last commit 2024-06)](https://github.com/poblabs/weewx-belchertown)
+* [Belchertown (continuation fork)](https://github.com/uajqq/weewx-belchertown-new) 
 
 ##### Hybrid Skin/Uploader
 * [SQL](https://github.com/roe-dl/weewx-sqlupload) - Upload data using SQL for uninterrupted availability of the weather website
