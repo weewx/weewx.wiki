@@ -174,8 +174,11 @@ The weewx community has accumulated a rather large number of drivers for the Dav
 * [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
 
-#### Services (mostly Data)
-Generally these augment archive records with data from secondary data sources.   Some do other things and likely should be sorted differently.
+#### Other Services
+* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
+
+#### Data Services (mostly Data)
+Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
 
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
 * [AirVisual](https://github.com/inguy24/weewx-airvisual) - Connect to IQ Air Air Visual API and add AQI data to your WeeWX database. 
@@ -198,7 +201,6 @@ Generally these augment archive records with data from secondary data sources.  
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
-* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
 * [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
@@ -207,10 +209,6 @@ Generally these augment archive records with data from secondary data sources.  
 * [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with weewx5.1 and python3.11
-
-#### Data Processing Services
-
-* [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 
 #### Skins
 * [alltimeSeasons](https://github.com/glennmckechnie/alltimeSeasons) - An addition to the Seasons skin that outputs some NOAA data as html (From Bootstrap via gedger) 
@@ -258,6 +256,7 @@ This is a very popular skin that enables data to be sent via MQTT from weewx to 
 * [weewx-phenology](http://lacusveris.com/Phenology) - Growing Degree-Days development models for various insect pests, showing when to apply control strategies to minimize crop damage
 
 #### Search list extensions
+* [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 * [weewx-climate](https://github.com/tkeffer/weewx-climate) - Climate-related tags such as "Low High", or "Max rainfall". Data is downloaded from the NOAA ACIS database.
 
 #### Almanac extensions
