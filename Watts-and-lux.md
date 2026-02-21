@@ -1,6 +1,6 @@
 # What is the difference between `irradiance` and `illuminance`?
 
-Some stations include sensors that measure light, but not all of these sensors measure the same thing.  Some measure *solar radiation*, while others measure *illuminance*, and some provide a measure of *ultra-violet radiation*.  These are not the same thing!  For example, here are the observations and their corresponding units:
+Some stations include sensors that measure light, but not all of these sensors measure the same thing.  Some measure *solar radiation* (*irradiance*), while others measure *illuminance*, and some provide a measure of *ultra-violet radiation*.  These are not the same thing!  For example, here are the observations and their corresponding units:
 
 | observation         | units                                          |
 |---|---|
@@ -10,6 +10,12 @@ Some stations include sensors that measure light, but not all of these sensors m
 | luminous intensity  | candelas                                       |
 | irradiance          | watts per square meter                         |
 | uv                  | typically an integer index, but scaling varies |
+
+Note that luminous flux and luminous intensity are properties of a
+light source and cannot reasonably be measured by a sensor.   Luminous
+intensity is almost never measured by weather-type sensors.
+
+Thus, in weewx will will encounter illuminance, irradiance, and UV.
 
 The `wview_extended` schema includes `radiation` (*illuminance*) and `UV` (*ultra-violet radiation index*).  As of WeeWX 5.2, it also includes `illuminance`.
 
@@ -39,7 +45,7 @@ I have read about but do have not experience with):
 
 # Attempting to convert
 
-t simply does not make technical sense to convert a sensor value in W/m&sup2;
+It simply does not make technical sense to convert a sensor value in W/m&sup2;
 to lux (which is lm/m&sup2;, lm being lumen).  They are incompatible
 units measuring different things.
 
