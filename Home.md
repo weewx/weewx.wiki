@@ -135,7 +135,6 @@ Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeW
 * [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
 * [wh23xx](https://github.com/matthewwall/weewx-wh23xx) - Collect data from Fine Offset WH23xx (Tycon TP2700)
 * [wlink](wlink) - Collect data from weatherlink.com
-* [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
 * [wmII](https://github.com/jardiamj/wmII) - Collect data from Davis Weather Monitor II, Wizzard, Perception
 * [wmr89](https://github.com/tkeffer/weewx-wmr89) - Collect data from the Oregon Scientific WMR89
 * [ws6in1](https://github.com/bobatchley/weewx-ws6in1) - Collect data WS 6 in 1 weather stations with PC console
@@ -306,6 +305,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://www.zschorlau-wetter.de/pics/favicon.ico" width=16 /> [Wetternetz Sachsen](https://github.com/roe-dl/weewx-wns)
 * <img src="http://windfinder.com/favicon.ico" width='16'/> [windfinder](windfinder)
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru)
+* [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
 * [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
 
 ##### APRS
