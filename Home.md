@@ -206,7 +206,6 @@ Generally, these augment archive records with data from secondary data sources. 
 * [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
 * [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor 
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
-* [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with weewx5.1 and python3.11
 
@@ -275,9 +274,8 @@ This is a very popular skin that enables data to be sent via MQTT from weewx to 
 * [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries
 
 #### Uploaders
-These are services configured in `restful_services`, mostly -- but read each extension's docs.  Some are about regularly sending data, and some are about alerting.
+These are services configured in `restful_services`, mostly -- but read each extension's docs.  This section contains uploaders that regularly send data.
 
-* [aprs](/cavedon/weewx-aprs) - Generate APRS-compliant weather packets
 * [broadcastWeatherFlowUDP](https://github.com/weewx-contrib/broadcastWeatherFlowUDP) - broadcast sensor readings to match WeatherFlow UDP API JSON format
 * [crt](crt) - Emit a Cumulus realtime.txt file whenever sensor readings change 
 * [cwxn](cwxn) - Emit a Cumulus wxnow.txt file whenever sensor readings change
@@ -285,7 +283,6 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://graphite.readthedocs.org/favicon.ico" width='16'/> [graphite](https://github.com/ampledata/weewx_graphite)
 * <img src="https://www.idokep.hu/images/icon/idokep_tab.png" width='16'/> [idokep](https://github.com/lorantkurthy/weewx-idokep/)
 * <img src="http://weewx.com/consumers/influx-logo.png" width='16'/> [influxdb](https://github.com/matthewwall/weewx-influx)
-* [Healthchecks](https://github.com/weewx-extensions/healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
 * [knx](knx) - Send EIBnet/IP packets with weather information
 * <img src="http://mastodon.help/favicon.ico" width='16'/> [mastodon](https://github.com/glennmckechnie/weewx-mastodon)
 * <img src="https://meteo-services.com/images/weather365-logo-new.png" width='16'/> [Meteo-Services](Meteo-Services)
@@ -294,11 +291,9 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="https://www.openastro.net/wp-content/uploads/2022/07/cropped-oa512.png" width='16'/> [OpenAstro](https://github.com/open-astro/)
 * <img src="https://opensensemap.org/images/a86afe07.favicon.svg" width='16'> [OpenSenseMap](https://github.com/sbsrouteur/weewx-opensensemap)
 * <img src="http://openweathermap.org/favicon.ico" width='16'/> [openweathermap](openweathermap)
-* [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
 * <img src="http://services.previmeteo.com/fr/assets/img/previmeteo/favicon-previmeteo.jpg" width='16'/> [previmeteo](https://github.com/previmeteo/weewx-previmeteo)
 * <img src="https://prometheus.io/assets/favicons/favicon.ico" width='16'/> [prometheus](https://github.com/sulrich/weewx-prompush)
 * <img src="https://avatars3.githubusercontent.com/u/739550?v=3&s=200" width='16'/> [pusher](https://github.com/raymondelooff/weewx-pusher)
-* [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
 * <img src="https://rainmachine.com/favicon.ico" width='16'/> [RainMachine](RainMachine)
 * <img src="http://www.regionalwetter-sa.de/favicon.ico" width=16 /> [Regionalwetter Sachsen-Anhalt](https://github.com/roe-dl/weewx-rwsa)
 * <img src="https://www.infoclimat.fr/images/footer_IClogo.png" width='16'/> [Réseau Static de www.infoclimat.fr](https://github.com/AssociationInfoclimat/StatIC-WeeWX)
@@ -312,7 +307,11 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://windfinder.com/favicon.ico" width='16'/> [windfinder](windfinder)
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru)
 * [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
-* [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
+
+##### APRS
+
+* [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
+* [aprs](/cavedon/weewx-aprs) - Generate APRS-compliant weather packets
 
 ##### MQTT
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](https://github.com/matthewwall/weewx-mqtt)
@@ -321,6 +320,15 @@ These are services configured in `restful_services`, mostly -- but read each ext
 ##### Windy
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy)
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/Jterrettaz/weewx-windy) - using Windy API v2
+
+#### Uploaders (Alerting)
+
+Architecturally these are uploaders, but the point is to send alerts from weewx rather than regularly upload data.
+
+* [Healthchecks](https://github.com/weewx-extensions/healthchecks) - Use [Healthchecks.io](https://healthchecks.io/) to monitor WeeWX
+* [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
+* [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
+* [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
 
 ### Miscellaneous
 
