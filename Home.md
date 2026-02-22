@@ -177,7 +177,7 @@ The weewx community has accumulated a rather large number of drivers for the Dav
 #### Other Services
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the weewx process name to a user specified value
 
-#### Data Services (mostly Data)
+#### Data Services
 Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
 
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
