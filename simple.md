@@ -1,4 +1,4 @@
-Simple is a single page of weather data.  A live example of this skin is here:
+Simple is a single page of weather data. A live example of this skin is here:
 
 http://sailing.mit.edu/weather/simple
 
@@ -6,24 +6,24 @@ It also includes options for a light-on-dark variation:
 
 http://sailing.mit.edu/weather/darkness
 
-### Download
-
-wget -O weewx-simple.zip https://github.com/matthewwall/weewx-simple/archive/master.zip
-
 ### Installation
 
-1.  Run the extension installer:
+1. Run the extension installer:
 
 ```
-weectl extension install weewx-simple.zip
+weectl extension install https://github.com/matthewwall/weewx-simple/archive/master.zip
 ```
 
-2.  Restart weewx
+2. Restart weewx
 
 ```
 sudo systemctl stop weewx
 sudo systemctl start weewx
 ```
+
+### Source code
+
+https://github.com/matthewwall/weewx-simple/
 
 ### Screenshots
 
