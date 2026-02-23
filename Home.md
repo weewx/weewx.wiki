@@ -200,8 +200,6 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value
 
-___
-
 ### Data Services
 
 Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
@@ -234,8 +232,6 @@ Generally, these augment archive records with data from secondary data sources. 
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with WeeWX 5.1 and Python 3.11
-
-___
 
 ### Skins
 
@@ -280,8 +276,6 @@ This is a very popular skin that enables data to be sent via MQTT from WeeWX to 
 
 * [SQL](https://github.com/roe-dl/weewx-sqlupload) - Upload data using SQL for uninterrupted availability of the weather website
 
-___
-
 ### XType extensions
 
 XType extensions add new derived observation types and new aggregation types.
@@ -291,16 +285,12 @@ XType extensions add new derived observation types and new aggregation types.
 * [weewx-GTS](https://github.com/roe-dl/weewx-GTS) - Provides "Grünlandtemperatursumme" (GTS), a kind of growing degree days, the date, when it exceeds the magic value of 200, the total solar energy received during some arbitrary timespan, dayET and ET24 as opposite to dayRain and rain24, absolute humidity, (saturation) vapor pressure, mixing ratio, (potential) equivalent temperature
 * [weewx-phenology](http://lacusveris.com/Phenology) - Growing Degree-Days development models for various insect pests, showing when to apply control strategies to minimize crop damage
 
-___
-
 ### Search list extensions
 
 These add new tags to text-based reports. 
 
 * [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 * [weewx-climate](https://github.com/tkeffer/weewx-climate) - Climate-related tags such as "Low High", or "Max rainfall". Data is downloaded from the NOAA ACIS database.
-
-___
 
 ### Almanac extensions
 
@@ -310,14 +300,10 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 * [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and other diagrams
 * [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
 
-___
-
 ### Database extensions
 
 * [weewx-postgresql](https://github.com/tkeffer/weewx-postgresql) - Adds PostgreSQL support to WeeWX
 * [import-wlk](https://github.com/tkeffer/import-wlk) - Import Davis WLK files into WeeWX by using a pseudo-driver
-
-___
 
 ### Generators
 
@@ -327,8 +313,6 @@ Generators are Python routines that create the elements of a WeeWX report. They 
 * [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) - Create thumbnail images, weather mini-pics, and webcam images with weather data by converting WeeWX-created SVG files to PNG
 * [WXgraphic](https://github.com/glennmckechnie/weewx-WXgraphic) - Weather Graphic: A php driven generator to create a weather graphic image via your web server
 * [wxobs](https://github.com/glennmckechnie/weewx-wxobs) - Provides a php driven report page to extract archival data as Daily Summaries
-
-___
 
 ### Uploaders
 
@@ -387,8 +371,6 @@ MQTT can be used to send weather data to other devices.
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/matthewwall/weewx-windy)
 * <img src="http://weewx.com/consumers/windy.png" width='16'/> [windy](https://github.com/Jterrettaz/weewx-windy) - using Windy API v2
 
-___
-
 ### Uploaders (Alerting)
 
 Architecturally these are uploaders, but the point is to send alerts from weewx rather than regularly upload data.
@@ -402,8 +384,6 @@ Architecturally these are uploaders, but the point is to send alerts from weewx 
 
 ### WordPress Extensions
 * [WPWeeWX](https://github.com/open-astro/wp-weewx) - Integrates with [weewx-conditions](https://github.com/open-astro/weewx-conditions) and [weewx-sqm](https://github.com/open-astro/weewx-sqm) to show multiple data points of Weather and Sky Quality Meter
-
-___
 
 ## Development notes
 
