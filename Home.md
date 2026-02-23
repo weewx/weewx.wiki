@@ -194,8 +194,6 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 * [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
 
----
-
 ### Other Services
 
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value
