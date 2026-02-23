@@ -1,9 +1,9 @@
 WeeWX V4.x offers a new schema `wview_extended`, with many new types. You may
-find many of these types useful and want to switch to it. Before explaining how
+find many of these types useful and may want to switch to it. Before explaining how
 to do this, it's worth noting:
 
-1. In WeeWX, the schemas found in `schemas/wview.py` and
-   `schemas/wview_extended.py` are used _only when the database is created_.
+1. In WeeWX, the schemas found in `weewx/schemas/wview.py` and
+   `weewx/schemas/wview_extended.py` are used _only when the database is created_.
    Thereafter, the schema is read from the database itself, and the Python
    versions are not used again.
 
