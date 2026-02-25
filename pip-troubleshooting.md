@@ -73,6 +73,7 @@ Make sure you have a suitable development environment installed.
 
 On Debian:
 
+    sudo apt update
     sudo apt install python3-dev build-essential
 
 On RHEL derivatives:
