@@ -129,7 +129,6 @@ Drivers typically collect weather data from your hardware.
 * [netatmo](https://github.com/matthewwall/weewx-netatmo) - Collect data from netatmo
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
 * [owfs](owfs) - Collect data from one-wire sensors
-* [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
 * [rmyro](https://github.com/doubleohwhatever/weewx-rmyro) - Collect data from RM Young ResponseOne (92000 only)
 * [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations
 * [sdr](https://github.com/matthewwall/weewx-sdr) - Collect data from software-defined radio (SDR) receiver
@@ -223,6 +222,7 @@ Generally, these augment archive records with data from secondary data sources. 
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
+* [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
 * [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
