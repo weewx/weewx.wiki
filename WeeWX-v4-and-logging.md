@@ -152,19 +152,20 @@ Simply add this to your `weewx.conf` file:
    for the actual implementation. 
 
 5. The option `filename` specifies the path to the rotating file. The variable 
-   `{process_name}` can be used, in which case the name of the process (usually
-   `weewxd`) will be used. So, in this example, for the main program `weewxd`, logs
-   will be sent to `/var/tmp/weewxd.log`. In WeeWX V5, `filename` can be a relative
-   path, in which case it will be relative to `WEEWX_ROOT`. For example, specifying
+   `{process_name}` is replaced with the name of the process. So in this example,
+   logs from the main program `weewxd` will be sent to `/var/tmp/weewxd.log`, while
+   logs from the utility `weectl` will go to `/var/tmp/weectl.log`. In WeeWX V5,
+   `filename` can be a relative path, in which case it will be relative to
+   `WEEWX_ROOT`. For example, specifying
 
         filename = log/{process_name}.log
  
    in Version 5 will cause the `weewxd` log to go to 
    `~/weewx-data/log/weewxd.log`. 
 
-7. Do the rotation at midnight.
+6. Do the rotation at midnight.
 
-8. Save seven (7) backup files, that is, a week's worth.
+7. Save seven (7) backup files, that is, a week's worth.
 
 
 ## Customizing what gets logged
