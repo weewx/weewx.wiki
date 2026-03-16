@@ -236,13 +236,13 @@ Generally, these augment archive records with data from secondary data sources. 
 These control the "look and feel" of a WeeWX report. 
 
 * [alltimeSeasons](https://github.com/glennmckechnie/alltimeSeasons) - An addition to the Seasons skin that outputs some NOAA data as html (From Bootstrap via gedger) 
-* [almanac page for the Standard skin](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Standard) - a supplement to the Standard skin to display extended almanac data and diagrams
+* [almanac page for the Standard skin](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Standard) - a supplement to the built-in Standard skin to display extended almanac data and diagrams
 * [amphibian](amphibian)
 * [bootstrap](Bootstrap) - live weather feed
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
 * [exfoliation](exfoliation)
-* [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons)
+* [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
 * [French Standard skin](weewx-french-standard-skin)
 * [jas](https://github.com/weewx-extensions/jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates
