@@ -270,7 +270,7 @@ This is a very popular skin that enables data to be sent via MQTT from WeeWX to 
 
 * [Belchertown (original, last commit 2024-06)](https://github.com/poblabs/weewx-belchertown)
 * [Belchertown (continuation fork)](https://github.com/uajqq/weewx-belchertown-new) 
-* [Comprehensive HOWTO for setup)(https://github.com/vinceskahan/belchertown-from-scratch)
+* [Comprehensive HOWTO for setup](https://github.com/vinceskahan/belchertown-from-scratch)
 
 #### Hybrid Skin/Uploader
 
