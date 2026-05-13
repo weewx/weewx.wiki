@@ -94,6 +94,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Get data from Acurite Atlas on a RPi](https://github.com/ChrisM510/AtlasWeeWX/wiki/Acurite-Atlas-on-WeeWX-RTL-SDR-RTL_433-RPi-(Page-1))
 * [Building a Pi based PWS](https://github.com/David-Enst/WeeWX-BCRobotics)
 * [Measure water/snow level using Maxbotix ultrasonic sensor](maxbotix-recipe)
+* [Get data from Davis Envoy8x](Envoy8x)
 
 ## Extensions to WeeWX
 
