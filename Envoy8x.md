@@ -26,5 +26,4 @@ Envoy8x sends the data in the LOOP2 packet format.
 
 **Hardware type is 18**  
 
-If someone plans/started developing a driver that can handle the eight channels please share here or in 
-[Issue 1090](https://github.com/weewx/weewx/issues/1090)
+If someone plans/started developing a driver that can handle the eight channels please share details here.
