@@ -292,6 +292,8 @@ These add new tags to text-based reports.
 
 * [lastrain](https://github.com/weewx-contrib/lastrain-extension) - calculate last rain and time since last rain
 * [weewx-climate](https://github.com/tkeffer/weewx-climate) - Climate-related tags such as "Low High", or "Max rainfall". Data is downloaded from the NOAA ACIS database.
+* [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) - Instead of every extension calculating aggregation values, this extension can do it and then the values can be used by all other extensions
+* [Since Last Arhive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator script to track the amount of rain and ET since the last archive record, useful if showing updates from MQTT packets
 
 ### Almanac extensions
 
