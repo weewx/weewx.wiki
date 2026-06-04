@@ -226,7 +226,7 @@ Generally, these augment archive records with data from secondary data sources. 
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
-* [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator script to track the amount of rain and ET since the last archive record, useful if showing updates from MQTT packets
+* [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator extension to track the amount of rain and ET since the last archive record, useful if showing updates from MQTT packets
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
 * [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
 * [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor 
