@@ -305,6 +305,8 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 
 ### Database extensions
 
+#### NOTE: Database extensions should convert all database exceptions to weedb exceptions or WeeWX will exit instead of trying to reconnect
+
 * [weewx-postgresql](https://github.com/tkeffer/weewx-postgresql) - Adds PostgreSQL support to WeeWX
 * [import-wlk](https://github.com/tkeffer/import-wlk) - Import Davis WLK files into WeeWX by using a pseudo-driver
 
