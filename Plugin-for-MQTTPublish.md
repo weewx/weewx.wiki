@@ -370,6 +370,7 @@ MQTT can be used to send weather data to other devices.
 
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](https://github.com/matthewwall/weewx-mqtt)
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublish](https://github.com/weewx-mqtt/publish) (tested with WeeWX 5)
+  * [MQTTHomeAssistantConfig](https://weewx-mqtt.github.io/publish/plugins/homeassistantconfig): A plugin to [MQTTPublish](https://github.com/weewx-mqtt/publish) that supports Home Assistant Device Discovery
 
 #### Windy
 
