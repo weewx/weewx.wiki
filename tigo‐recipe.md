@@ -63,6 +63,11 @@ First install `rust`.  The following command will install `rust` in your home di
 curl https://sh.rustup.rs -sSf | sh
 ```
 
+The `taptap` tool needs the `udev` development libraries.
+```
+sudo apt install libudev-dev
+```
+
 Then download and install `taptap`
 ```
 git clone https://github.com/willglynn/taptap
