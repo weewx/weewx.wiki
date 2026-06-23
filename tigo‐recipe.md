@@ -56,20 +56,17 @@ This is the wiring diagram from `taptap`:
 
 ## Recipes
 
-### Install pre-requisites for building taptap
-```
-```
-
 ### Install taptap
 
-First install `rust`
+First install `rust`.  The following command will install `rust` in your home directory, and does not require administrative privileges.
 ```
-sudo apt install rustc cargo
+curl https://sh.rustup.rs -sSf | sh
 ```
 
 Then download and install `taptap`
 ```
 git clone https://github.com/willglynn/taptap
+cargo install --root /opt/taptap-v0.1.1 --path .
 ```
 
 ### Install weeWX
