@@ -105,8 +105,7 @@ sudo apt-get install weewx
 sudo systemctl stop weewx
 
 # install weewx-tigo extension and enable the driver
-git clone https://github.com/matthewwall/weewx-tigo.git
-weectl extension install weewx-tigo
+weectl extension install https://github.com/matthewwall/weewx-tigo.git
 weectl station reconfigure
 ```
 
