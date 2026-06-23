@@ -10,11 +10,15 @@ This configuration requires a physical, wired, RS485 tap between the Tigo Access
 
 ## What does it look like?
 
+<p>
 <img src="tigo-recipe/tigo-ts4ao.png" width="200">
 <img src="tigo-recipe/tigo-cca.png" width="200">
 <img src="tigo-recipe/tigo-tap.png" width="200">
+</p>
+<p>
 <img src="tigo-recipe/block-diagram.png" width="200">
 <img src="tigo-recipe/wiring-diagram.png" width="200">
+</p>
 
 ## Recipes
 
