@@ -71,7 +71,21 @@ sudo apt install libudev-dev
 Then download and install `taptap`
 ```
 git clone https://github.com/willglynn/taptap
-cargo install --root /opt/taptap-v0.1.1 --path .
+cargo install --root /opt/taptap --path .
+```
+
+Verify that `taptap` works
+```
+/opt/taptap/bin/taptap list-serial-ports
+```
+
+Collect data by specifying the serial port listed in the previous command:
+```
+/opt/taptap/bin/taptap observe --serial /dev/ttyUSB0
+```
+This should result in JSON-formatted data:
+```
+{"gateway":{"id":4610},"node":{"id":37},"timestamp":"2025-10-08T10:38:01.942422696-04:00","voltage_in":31.7,"voltage_out":31.4,"current":0.645,"dc_dc_duty_cycle":1.0,"temperature":15.3,"rssi":126}
 ```
 
 ### Install weeWX
@@ -96,6 +110,38 @@ weectl station reconfigure
 ```
 
 ### Configure
+
+The driver supports up to 50 solar panels.  If you have more than 50 panels connected to the TIGO, modify MAX_PANELS in tigo.py before the database is created, which happens the first time you run weewx with the tigo schema.
+
+Each solar panel is identified by a combination of gateway and node IDs.  These
+must be mapped to the generic field names of p1, p2, p3, ... in the database.
+The panel_map section of the configuration file defines this mapping.
+
+To find the identifiers, run the driver directly with the list-identifiers action:
+```
+tigo.py --action list-identifiers
+```
+Using the resulting list, create the panel_map section in the TIGO section of
+the weewx configuration file.
+
+For example,
+```
+PYTHONPATH=$WEEWX_BINDIR python3 $WEEWX_USRDIR/tigo.py --action list-identifiers
+listening for 30 seconds
+found 3 unique identifiers
+  4609.10
+  4609.11
+  4609.12
+```
+In the weeWX configuration file this becomes:
+```
+[TIGO]
+  driver = user.tigo
+  [[panel_map]]
+    p1 = 4609.10
+    p2 = 4609.11
+    p3 = 4609.12
+```
 
 ### Start weewx
 
