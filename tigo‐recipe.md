@@ -15,10 +15,30 @@ This configuration requires a physical, wired, RS485 tap between the Tigo Access
 <img src="tigo-recipe/tigo-cca.png" width="200">
 <img src="tigo-recipe/tigo-tap.png" width="200">
 </p>
-<p>
-<img src="tigo-recipe/block-diagram.png" width="200">
-<img src="tigo-recipe/wiring-diagram.png" width="200">
-</p>
+
+This is the wiring diagram from `taptap`:
+```
+┌─────────────────────────────────────┐      ┌────────────────────────────┐
+│                 CCA                 │      │            TAP             │
+│                                     │      │                            │
+│ AUX  RS485-1  GATEWAY  RS485-2 POWER│      │                    ┌~┐     │
+│┌─┬─┐ ┌─┬─┬─┐ ┌─┬─┬─┬─┐ ┌─┬─┬─┐ ┌─┬─┐│      │   ┌─┬─┬─┬─┐   ┌─┬─┬│┬│┐    │
+││/│_│ │-│B│A│ │-│+│B│A│ │-│B│A│ │-│+││      │   │-│+│B│A│   │-│+│B│A│    │
+│└─┴─┘ └─┴─┴─┘ └│┴│┴│┴│┘ └─┴─┴─┘ └─┴─┘│      │   └│┴│┴│┴│┘   └─┴─┴─┴─┘    │
+└───────────────│─│─│─│───────────────┘      └────│─│─│─│─────────────────┘
+                │ │ │ │                           │ │ │ │
+                │ │ │ ┃───────────────────────────│─│─│─┘
+                │ │ ┃─┃───────────────────────────│─│─┘
+                │ └─┃─┃───────────────────────────│─┘
+                ┃───┃─┃───────────────────────────┘
+                ┗━┓ ┃ ┃
+              ┌───┃─┃─┃───┐
+              │  ┌┃┬┃┬┃┐  │
+              │  │-│B│A│  │
+              │  └─┴─┴─┘  │
+              │  Monitor  │
+              └───────────┘
+```
 
 ## Recipes
 
@@ -28,6 +48,7 @@ This configuration requires a physical, wired, RS485 tap between the Tigo Access
 
 ### Install taptap
 ```
+git clone https://github.com/willglynn/taptap
 ```
 
 ### Install weeWX
