@@ -61,6 +61,13 @@ This is the wiring diagram from `taptap`:
 ```
 
 ### Install taptap
+
+First install `rust`
+```
+sudo apt install rustc cargo
+```
+
+Then download and install `taptap`
 ```
 git clone https://github.com/willglynn/taptap
 ```
