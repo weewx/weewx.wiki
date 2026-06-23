@@ -32,6 +32,8 @@ This configuration requires a physical, wired, RS485 tap between the Tigo Access
 
 ### Install weeWX
 
+Do a standard weeWX installation.  The recipe here is for a Debian-based operating system, but other installation methods such as `rpm` and `pip` work the same.
+
 When you install weeWX, select `Simulator` when prompted for the station type.  You will change it later to `Tigo` when you run the `weectl station reconfigure` command.
 ```
 # install weeWX
