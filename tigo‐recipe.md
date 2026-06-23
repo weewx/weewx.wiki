@@ -71,6 +71,7 @@ sudo apt install libudev-dev
 Then download and install `taptap`
 ```
 git clone https://github.com/willglynn/taptap
+cd taptap
 cargo install --root /opt/taptap --path .
 ```
 
