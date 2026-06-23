@@ -4,12 +4,15 @@ This is a guide to collect per-panel solar data using Tigo hardware.
 
 ## How it works
 
-Each solar panel has a TS4 optimizer that monitors and controls voltage, current, and other panel characteristics.  Each optimizer sends data wirelessly to a Tigo Access Point (TAP).  The TAP sends data to the Cloud Connect Advanced (CCA) via an RS485 wired connection.  The CCA then sends data to the Tigo cloud services via Wifi or Ethernet connection.
+A TS4 optimizer attached to each panel monitors and controls voltage, current, and other panel characteristics.  Each optimizer sends data wirelessly to a Tigo Access Point (TAP).  The TAP sends data to the Cloud Connect Advanced (CCA) via an RS485 wired connection.  The CCA then sends data to the Tigo cloud services via Wifi or Ethernet connection.
 
 This configuration requires the following:
 * A physical tap between the Tigo Access Point and the Cloud Connect Advanced.  The tap can be a USB-RS485 adapter, or a TCP/IP-RS485 transceiver.
 * The `taptap` software that decodes the communications between TAP and CCA.
+
 The `weewx-tigo` driver uses `taptap` to decode data, then maps the data into the database fields and structures used by weeWX, where they can be displayed, uploaded, and handled like any other data within weeWX.
+
+The `taptap` [protocols](https://github.com/willglynn/taptap/blob/main/docs/protocol.md) page has more detail about the data pathways.
 
 ## What does it look like?
 
