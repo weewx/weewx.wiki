@@ -66,6 +66,10 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Importing data from Weatherlink](Importing-data-from-Weatherlink)
 * [Migrating from wview](Moving-the-wview-database)
 
+### Publishing and Subscribing
+
+* [Using MQTT](howto-mqtt)
+
 ### Troubleshooting
 
 * [Troubleshooting Davis stations](Troubleshooting-the-Davis-Vantage-station)
