@@ -8,6 +8,43 @@ by gdt.
 
 It focuses, for now, more on weewx as a publisher.
 
+This page discusses complicated details, and it will not make sense to
+those new to MQTT.  It should likely be read after reading the
+documentation for whatever MQTT weewx extension you are using, and
+after reading the documentation for the other software you are using
+with MQTT for weeex data.  Probably, skimming this page will orient
+the reader to the existence of difficult questions, and after
+attempting setup, rereading may be helpful.
+
+# Concept of Operations
+
+Consider someone with weewx and Home Assistant.  They would like their
+outside temperature to also appear in Home Assistant.  Ignoring
+software details, one approach (there are multiple approaches and many
+choices within each -- this is an example) might be:
+
+  - Assume/Ensure that there is an MQTT broker set up, with users,
+    authentication, permissions, etc.
+  - At every archive interval, weewx publishes a message with the
+    temperature as a number in Celsius to the topic
+    `weather/outTemp_C`.  Assume this is every 5 minutes.
+  - In Home Assistant, configure an MQTT sensor
+    `sensor.outside_temperature` that reads from the MQTT topic
+    `weather/outTemp_C`, has units of degrees C, state class
+    `measurement`, device class `temperature`, and `expire_after` set
+    to 330s, so that it becomes `unavailable` if weewx does not post
+    an update at the expected interval.  Set `force_update` to true so
+    that each temperature report is saved to the database, even if it
+    is the same as the previous.
+	
+Then, there's an HA entity which can be displayed in dashboards,
+graphed, used in automations, etc.
+
+This sketch left out a lot; it intentionally does not duplicate the
+documentation for various extensions, an MQTT broker, or Home
+Assistant.  It does not cover other situations, like use with the
+Belchertown skin.
+
 # Protocol Basics
 
 MQTT is a protocol that allows publishing "payloads" to "topics", and
@@ -156,21 +193,33 @@ Most MQTT publishers can either publish individual data items to their
 own topics, or can publish a json dictionary with multiple items to an
 aggregate topic, often ending in "loop".
 
-When publishing json, it is important that data items be either always
-included or never included in a json dictionary sent to a particular
-topic.   A missing entry is viewed as unavailable.
+When publishing json, it is important to understand how the receiver
+processes dictionaries.  Some, like Home Assistant, might treat the
+arrival of a message on the topic reserved for the dictionary as a
+complete representation.  If some dictionary key is missing, it's as
+if that sensor is offline/unavailable.  Others might split the
+dictionary and treat the message as having the same semantics as posts
+to individual topics.
 
-There are three possible strategies:
+When publishing json to a receiver that sees a missing key as
+unavailable data, it is important that each data item be either always
+included or never included, for publishes to a given topic.  There are
+three possible strategies for such receivers:
 
   - Don't use json topics.
 
-  - Only group items that are updated together in a json topic.   For
-    publishing archive records, this is natural.
+  - Only group items that are updated together in a json topic.  For
+    publishing archive records, this is natural as everything is
+    updated together by definition.
 	
   - Keep the last value of each item, and form a dictionary with some
     new and some slightly old data each time.  Figure out how to have
     timeouts for the kept data, so there is no representation of very
     old data as current.  One might consider up to 30s old as OK.
+
+For receivers with "as if individual topics" semantics, partial
+dictionaries are fine.  The point is that one should understand the
+rules for the intended receiver.
 
 ## Configuration Topics
 
