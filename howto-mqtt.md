@@ -233,17 +233,24 @@ to read it on boot.
 
 This section should be reviewed and revised, but a plan is:
   - Do not use retain on configuration.
-  - Perhaps, send configuration every 24h, just for good measure.
+  - Perhaps, send configuration every 24h, just for good measure, as a
+    fallback for things not going right -- but this should not be necessary.
   - Publishers subscribe to an HA online topic, and transmit
     configuration when that goes from offline to online.
 	
 The point of the third step is that HA rapidly gets configuration with
 booting.
 
-The alternative plan of publishing with retain mostly works, but if
+The alternative plan of publishing config with retain mostly works, but if
 one decommissions a published entity, one needs to reboot the broker
 and possibly clear retained data stored on disk, if the broker does
 that.
+
+There is an assumption that if one changes the configuration of what
+is being published, weewx must be restarted.  That's probably true
+already.  If weewx had a "reload config without restarting", that
+would have to be hooked to trigger a new configuration publish if
+there are any changes.
 
 # Future Issues
 
@@ -260,14 +267,18 @@ of this is theoretical.
 
 ## Home Assistant
 
-For Home Assistant:
+For Home Assistant, configure Home Assistant:
+  - Publish an online topic, with a LWT to set it offline.
+
+For Home Assistant, configure weewx:
   - Use an online topic with a LWT to set it to offline, using retain.
   - Do not use retain with data topics.
   - Do not use json topics unless for any topic, every published
     dictionary has the same set of keys (unless a sensor is truly
     offline).
-  - Send configuration without retain, and also triggered by HA
-    transition to online.
+  - Send configuration data without retain at weewx start.
+  - Have weewx subscribe to Home Assistant's online topic, and on a
+    transition to online, resend the configuration data.
 
 ## Belchertown Skin
 
