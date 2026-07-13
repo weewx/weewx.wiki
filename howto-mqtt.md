@@ -74,7 +74,8 @@ supports "availability topics", where a configured entity is
 considered unavailable if the value of the availability topic is
 "offline".  This can result in faster transition to unavailable if
 e.g. the broker's ack to the publisher gets a network error and the
-connection is shut down.
+connection is shut down, or the broker doesn't get a keepalive that is
+supposed to come once a minute.
 
 ## Retain
 
@@ -128,7 +129,7 @@ Expiration does not play well with using retain.
 ### Home Assistant
 
 Home Assistant has a facility when configuring entities from MQTT
-subscriptions `expire_after.  The point is that when the plan is to
+subscriptions `expire_after`.  The point is that when the plan is to
 report temperature every 5 minutes, if there as been no report for 16
 minutes, then we really don't know the temperature any more and the
 value should change to "unavailable".  One can of course argue about
