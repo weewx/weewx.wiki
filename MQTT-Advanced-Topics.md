@@ -1,18 +1,21 @@
-# Using MQTT
+# MQTT Advanced Topics
 
-This page is not about configuring any particular service or
-extension.  It is about the general principles of using MQTT that are
-relevant to weewx use.  It attempts to be almost entirely accurate
-without being too pedantic.  It is opinionated, so far written mostly
-by gdt.
+This wiki page covers advanced topics in MQTT that arise as problems during at least some weewx MQTT configuration.   It is not a general HOWTO, and is not intended to be the first thing anyone reads.   Rather, it contains discussion of the harder points of MQTT usage, which are typically necessary to get right to have a fully satisfactory setup, and which are not well covered elsewhere.
 
-It focuses, for now, more on weewx as a publisher.
+It attempts to be a general discussion, avoiding how to configure any particular service or extension.
+It attempts to be almost entirely accurate without being too pedantic.  It is opinionated, so far written mostly by gdt.
 
-This page discusses complicated details, and it will not make sense to
-those new to MQTT.  It should likely be read after reading the
+Broadly, people use MQTT with weewx for:
+  - ingesting data into weewx
+  - publishing data from weewx to other systems (e.g. to Home Assistant, via one of several publishing extensions)
+  - publishing data for live viewing by web pages (e.g. Belchertown Skin)
+
+This page focuses, for now, more on weewx as a publisher.
+
+This page should be read after gaining a general understanding of MQTT, after reading the
 documentation for whatever MQTT weewx extension you are using, and
 after reading the documentation for the other software you are using
-with MQTT for weeex data.  Probably, skimming this page will orient
+as a publisher or scubscriber.  Probably, skimming this page will orient
 the reader to the existence of difficult questions, and after
 attempting setup, rereading may be helpful.
 
