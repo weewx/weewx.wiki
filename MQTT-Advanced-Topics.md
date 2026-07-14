@@ -15,7 +15,7 @@ This page focuses, for now, more on weewx as a publisher.
 This page should be read after gaining a general understanding of MQTT, after reading the
 documentation for whatever MQTT weewx extension you are using, and
 after reading the documentation for the other software you are using
-as a publisher or scubscriber.  Probably, skimming this page will orient
+as a publisher or subscriber.  Probably, skimming this page will orient
 the reader to the existence of difficult questions, and after
 attempting setup, rereading may be helpful.
 
