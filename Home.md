@@ -68,7 +68,8 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 ### Publishing and Subscribing
 
-* [Using MQTT](howto-mqtt)
+* [MQTT Howto](MQTT-Howto)
+* [MQTT Advanced Topics](MQTT-Advanced-Topics)
 
 ### Troubleshooting
 
