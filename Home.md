@@ -375,7 +375,7 @@ MQTT can be used to send weather data to other devices.
 
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [mqtt](https://github.com/matthewwall/weewx-mqtt)
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublish](https://github.com/weewx-mqtt/publish) (tested with WeeWX 5)
-  * [MQTTConfigHA](https://weewx-mqtt.github.io/publish/plugins/homeassistantconfig): A plugin to [MQTTPublish](https://github.com/weewx-mqtt/publish) that supports Home Assistant Device Discovery
+  * [MQTTConfigHA](https://weewx-mqtt.github.io/publish/plugins/configha/): A plugin to [MQTTPublish](https://github.com/weewx-mqtt/publish) that supports Home Assistant Device Discovery
 * <img src="http://mqtt.org/favicon.ico" width='16'/> [MQTTPublishV2](https://github.com/evilbunny2008/MQTTPublishV2)
   * A forked version of MQTTPublish that aims to reduce the amount of repeated configurations for day/month/last_month/year/last_year/alltime
   * Requires the [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) extension to be installed.
