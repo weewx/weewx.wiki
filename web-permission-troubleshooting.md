@@ -1,4 +1,4 @@
-# ## Web Permission Problem Troubleshooting
+## Web Permission Problem Troubleshooting
 
 WeeWX itself does not come with a webserver, so the user is responsible for installing the webserver of their choice 'and' properly integrating the two together so they work together seamlessly.  Greater than zero work is generally required, but there are so many possible webserver configurations that it can be difficult to find how to do so.
 
