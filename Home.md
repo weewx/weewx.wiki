@@ -209,6 +209,7 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
 
 * [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) - Instead of every extension calculating aggregation values, this extension can do it and then the values can be used by all other extensions
+* [airgradient](https://github.com/chaunceygardiner/weewx-airgradient) - Read an AirGradient air quality monitor on the local network and insert its readings — particulates, CO2, TVOC, NOx — into every loop packet
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
 * [AirVisual](https://github.com/inguy24/weewx-airvisual) - Connect to IQ Air Air Visual API and add AQI data to your WeeWX database. 
 * [aqi](https://github.com/jonathankoren/weewx-aqi) - Calculate Air Quality Index
