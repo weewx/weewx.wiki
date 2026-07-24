@@ -231,6 +231,7 @@ Generally, these augment archive records with data from secondary data sources. 
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins
 * [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
+* [purple](https://github.com/chaunceygardiner/weewx-purple) - Read a PurpleAir air quality sensor on the local network and insert particulate concentrations, plus US EPA AQI (2024 definition), into every loop packet
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator extension to track the amount of rain and ET since the last archive record, useful when updating webpages/apps from MQTT packets
@@ -239,6 +240,7 @@ Generally, these augment archive records with data from secondary data sources. 
 * [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor 
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
 * [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
+* [xtide](https://github.com/chaunceygardiner/weewx-xtide) - High and low tide predictions from XTide, available as `$xtide.events()` in any report; includes an interactive tide-graph sample report with 2/7/30-day views, night shading, and click-for-exact-level
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with WeeWX 5.1 and Python 3.11
 
 ### Skins
