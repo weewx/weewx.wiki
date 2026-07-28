@@ -201,7 +201,7 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 
 ### Other Services
 
-* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - Make skins come alive: on every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report
+* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value
 
 ### Data Services
@@ -252,7 +252,7 @@ These control the "look and feel" of a WeeWX report.
 * [amphibian](amphibian)
 * [bootstrap](Bootstrap) - live weather feed
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
-* [celestial](https://github.com/chaunceygardiner/weewx-celestial) - Live celestial display: an Earth-centered dial of the sun, moon and planets with real-time distance odometers, updating on every LOOP packet (requires weewx-loopdata; weewx-skyfield strongly recommended)
+* [celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live celestial display: an Earth-centered dial of the sun, moon and planets with real-time distance odometers, updating on every LOOP packet (requires weewx-loopdata; weewx-skyfield strongly recommended)
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
@@ -312,7 +312,7 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 * [weewx-skyfield-almanac](https://github.com/roe-dl/weewx-skyfield-almanac) - Using the modern Skyfield module to calculate more and hopefully better almanac data
 * [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and other diagrams
 * [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
-* [weewx-skyfield](https://github.com/chaunceygardiner/weewx-skyfield) - Drop-in Skyfield replacement for the built-in PyEphem almanac: same `$almanac` tags, plus stars, constellations and eclipses; ships its own ephemeris and star catalog (nothing downloaded at runtime) and includes a planetarium-style "Sky" page whose SVG panels can be embedded in any skin
+* [weewx-skyfield](https://github.com/chaunceygardiner/weewx-skyfield] - [User Manual](https://chaunceygardiner.github.io/weewx-skyfield/) - Drop-in Skyfield replacement for the built-in PyEphem almanac: same `$almanac` tags, plus stars, constellations and eclipses; ships its own ephemeris and star catalog (nothing downloaded at runtime) and includes a planetarium-style "Sky" page whose SVG panels can be embedded in any skin
 
 ### Database extensions
 
