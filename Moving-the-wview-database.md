@@ -13,9 +13,9 @@ cp /var/wview/archive/wview-archive.sdb weewx.sdb
 sudo systemctl start weewx
 ```
 
-where the variable _`SQLITE_ROOT`_ is the directory where your WeeWX SQLite database is located (usually `/home/weewx/archive` or `/var/lib/weewx`).
+where the variable _`SQLITE_ROOT`_ is the directory where your WeeWX SQLite database is located (usually `~/weewx-data/archive` or `/var/lib/weewx`).
 
-Internally, within the `weewx.sdb` database, WeeWX also maintains a "daily summary" of all the statistics. This is done for performance reasons. The daily summary will be built automatically on the first startup. This could take a few minutes if the wview archive contains more than a month or two of data.
+Unlike wview, WeeWX also maintains a "daily summary" within the database. This is done for performance reasons. The daily summary will be built automatically on the first startup. This could take a few minutes if the wview archive contains more than a month or two of data.
 
 On my modest 500 MHz fit-PC Slim with 512 MB of memory it took a little over 4 minutes for a year and a half (25 MB) of data.
 
