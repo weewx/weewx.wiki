@@ -63,6 +63,9 @@ StandardOutput=null
 # To run as a non-root user, uncomment and set username and group here:
 #User=weewx
 #Group=weewx
+#Restart=always
+#RestartSec=3
+
 
 [Install]
 WantedBy=multi-user.target
