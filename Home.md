@@ -201,7 +201,7 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 
 ### Other Services
 
-* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report
+* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value
 
 ### Data Services
