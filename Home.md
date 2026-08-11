@@ -252,7 +252,7 @@ These control the "look and feel" of a WeeWX report.
 * [amphibian](amphibian)
 * [bootstrap](Bootstrap) - live weather feed
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
-* [celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and rise/set timelines, all ticking in real time
+* [celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and sky-event countdowns, all ticking in real time
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
@@ -313,7 +313,7 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 * [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and other diagrams
 * [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
 * [weewx-skyfield](https://github.com/chaunceygardiner/weewx-skyfield) - [User Manual](https://chaunceygardiner.github.io/weewx-skyfield/) - Drop-in Skyfield replacement for the built-in PyEphem almanac: same $almanac tags, plus stars (the complete Hipparcos catalog is bundled), constellations, eclipses, earth satellites with visible-pass predictions, comets, and meteor showers; ships its own ephemeris and star catalog, and includes a planetarium-style "Sky" page whose SVG panels can be embedded in any skin
-* [weewx-celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and rise/set timelines, all ticking in real time
+* [weewx-celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and sky-event countdowns, all ticking in real time
 
 ### Database extensions
 
