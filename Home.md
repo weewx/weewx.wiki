@@ -312,7 +312,7 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 * [weewx-skyfield-almanac](https://github.com/roe-dl/weewx-skyfield-almanac) - Using the modern Skyfield module to calculate more and hopefully better almanac data
 * [weewx-skymap-almanac](https://github.com/roe-dl/weewx-skymap-almanac) - Creating a sky map, a picture of the moon phase including moon tilt, and other diagrams
 * [weewx-easter-almanac-example](https://github.com/roe-dl/weewx-easter-almanac-example) - Calculate Easter date as an example how to write almanac extensions
-* [weewx-skyfield](https://github.com/chaunceygardiner/weewx-skyfield) - [User Manual](https://chaunceygardiner.github.io/weewx-skyfield/) - Drop-in Skyfield replacement for the built-in PyEphem almanac: same `$almanac` tags, plus stars, constellations and eclipses; ships its own ephemeris and star catalog (nothing downloaded at runtime) and includes a planetarium-style "Sky" page whose SVG panels can be embedded in any skin
+* [weewx-skyfield](https://github.com/chaunceygardiner/weewx-skyfield) - [User Manual](https://chaunceygardiner.github.io/weewx-skyfield/) - Drop-in Skyfield replacement for the built-in PyEphem almanac: same $almanac tags, plus stars (the complete Hipparcos catalog is bundled), constellations, eclipses, earth satellites with visible-pass predictions, comets, and meteor showers; ships its own ephemeris and star catalog, and includes a planetarium-style "Sky" page whose SVG panels can be embedded in any skin
 
 ### Database extensions
 
