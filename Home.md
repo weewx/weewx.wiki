@@ -103,7 +103,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 ## Extensions to WeeWX
 
-Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond WeeWX.  
+Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond WeeWX.  Less commonly, some services do not fit standard categories.
 
 Extensions are expected to work with all Python versions supported by WeeWX, currently >= 3.7, or to document exceptions in their README.
 
@@ -200,10 +200,10 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 * [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
 
-### Other Services
+### Services that don't fit standard categories
 
-* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages
-* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value
+* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages (Arguably, this is an uploader service that uploads to the local filesystem.)
+* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value at startup
 
 ### Data Services
 
