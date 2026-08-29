@@ -199,12 +199,6 @@ The WeeWX community has accumulated a rather large number of drivers for the Dav
 * [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost
 * [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
-
-### Services that don't fit standard categories
-
-* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages (Arguably, this is an uploader service that uploads to the local filesystem.)
-* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value at startup
-
 ### Data Services
 
 Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
@@ -369,10 +363,16 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
 * [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
 
+#### Writing Data to Files, for Skin use
+
+Extensions in this category are architecturally uploaders, but upload
+to the local filesystem.
+
+* [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages (Arguably, this is an uploader service that uploads to the local filesystem.)
+
 #### APRS
 
 Automatic Packet Radio System ([APRS](https://how.aprs.works/)) is a radio communication protocol for transmitting weather information.
-
 
 * [weepe](/w4kus/weewx-weepe) - AGWPE APRS packet engine
 * [aprs](/cavedon/weewx-aprs) - Generate APRS-compliant weather packets
@@ -401,6 +401,10 @@ Architecturally these are uploaders, but the point is to send alerts from weewx 
 * [opsgenie](opsgenie) - Send heartbeats and alerts to cloud alerting service OpsGenie
 * [Pushover](https://github.com/weewx-extensions/pushover) - Send alerts via [Pushover](https://pushover.net/) when WeeWX observations are out of a specified range
 * [zabbix](https://github.com/RandomReaper/weewx-zabbix) - Emit loop data to a zabbix server
+
+### Services that don't fit standard categories
+
+* [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value at startup
 
 ## Miscellaneous
 
