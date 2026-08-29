@@ -249,6 +249,7 @@ These control the "look and feel" of a WeeWX report.
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
 * [celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and sky-event countdowns, all ticking in real time, available in nine languages
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
+* [DivumWX](https://github.com/Millardiang/weewx-divumwx/) - Real-time updates and D3-based charts/graphs, in a comprehensive skin
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
@@ -270,7 +271,6 @@ These control the "look and feel" of a WeeWX report.
 * [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
-* [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
 
 #### Belchertown
 
@@ -283,6 +283,10 @@ This is a very popular skin that enables data to be sent via MQTT from WeeWX to 
 #### Hybrid Skin/Uploader
 
 * [SQL](https://github.com/roe-dl/weewx-sqlupload) - Upload data using SQL for uninterrupted availability of the weather website
+
+#### No Longer Maintained
+
+* [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
 
 ### XType extensions
 
