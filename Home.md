@@ -266,7 +266,6 @@ These control the "look and feel" of a WeeWX report.
 * [SteelSeries Weather Gauges](https://github.com/gjr80/weewx-steelseries)
 * [SVG weather symbols and icons](https://github.com/roe-dl/weathericons) - not a complete skin but only the symbols and icons in Scalable Vector Graphics format
 * [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
-* [Washboard](https://gitlab.com/jquagga/Washboard)
 * [WeeRT](https://github.com/tkeffer/weert-js) - experimental live weather feed using Node+React
 * [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
