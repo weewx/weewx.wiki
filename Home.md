@@ -230,6 +230,7 @@ Generally, these augment archive records with data from secondary data sources. 
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
 * [purple](https://github.com/chaunceygardiner/weewx-purple) - Read a PurpleAir air quality sensor on the local network and insert particulate concentrations, plus US EPA AQI (2024 definition), into every loop packet
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
+* [Reservoir](https://github.com/ziti/weewx-reservoir) - Add reservoir and lake-level data to WeeWX observations and reports
 * [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator extension to track the amount of rain and ET since the last archive record, useful when updating webpages/apps from MQTT packets
 * [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
