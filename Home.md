@@ -325,6 +325,7 @@ NOTE: Database extensions should convert all database exceptions to weedb except
 
 Generators are Python routines that create the elements of a WeeWX report. They can also be used for other tasks.
 
+* [RTSP Image](https://github.com/ziti/weewx-rtsp-image) - Capture still images from RTSP/IP cameras using FFmpeg during WeeWX report generation.
 * [sftp (original, last commit 2020-05)](https://github.com/matthewwall/weewx-sftp) - Upload data using SFTP (not FTPS)
 * [sftp (continuation fork)](https://github.com/ziti/weewx-sftp) - Maintained fork with support for current WeeWX versions
 * [weewx-svg2png](https://github.com/roe-dl/weewx-svg2png) - Create thumbnail images, weather mini-pics, and webcam images with weather data by converting WeeWX-created SVG files to PNG
