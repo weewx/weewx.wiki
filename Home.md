@@ -272,6 +272,7 @@ These control the "look and feel" of a WeeWX report.
 * [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
+* [weewx-weatherboard](https://github.com/chaunceygardiner/weewx-weatherboard) - [User Manual](https://chaunceygardiner.github.io/weewx-weatherboard/) - Read the weather from across the room: two full-screen pages for a wall-mounted tablet, powered by weewx-loopdata, updated every couple of seconds, available in nine languages
 
 #### Belchertown
 
