@@ -270,6 +270,7 @@ These control the "look and feel" of a WeeWX report.
 * [SteelSeries Weather Gauges](https://github.com/gjr80/weewx-steelseries)
 * [SVG weather symbols and icons](https://github.com/roe-dl/weathericons) - not a complete skin but only the symbols and icons in Scalable Vector Graphics format
 * [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
+* [weewx-meteoalarm](https://github.com/Millardiang/weewx-meteoalarm) - Weather warnings from [www.meteoalarm.org](https://www.meteoalarm.org/) for your WeeWX station, covering the countries that take part in [EUMETNET](https://www.eumetnet.eu.org/). A standalone skin and/or to make additions to your existing skin. Features an [interactive map](https://millardiang.github.io/weewx-meteoalarm/v1/map/#level=2) to help alongside the native install process. 
 * [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
