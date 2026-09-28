@@ -170,12 +170,12 @@ These are drivers for the Davis AirLink air quality sensor.
 
 These are drivers for the Ecowitt family of weather stations.
 
-* [weewx-ecowittGateway](https://github.com/Millardiang/weewx-ecowittGateway) - A complete replacement for the original "weewx-GW1000" and "weewx-ecowitt_local_http" drivers, both originally coded by Gary Roderick. Native WeeWX prompted install, 75% more compact, hardware sensor mapping, driver and service modes, catchup in both driver and service modes. Also options to output live json data or publish data to an MQTT broker/server.
-* [Weewx_Ecowitt-Gateway-API_Driver](https://repo.w0chp.net/Chipster/Weewx_Ecowitt-Gateway-API_Driver) - *Native* Ecowitt Gateway JSON API Driver. Uses sensor CID's vs. channels for accuracy, and auto-maps sensors to fields. Native weewx install/configure support, lightweight and reliable. Works on all `GWnnnn` gateways.
 * [ecowittcustom](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin) - Collect data from all Ecowitt stations/gateways via the customized function
 * [ecowitt_http](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin/tree/main/ecowitt_http) - Collect data from all Ecowitt gateways/displays which support the http api. Can also import data from SDCard (GW3000, WS6210) or from the Ecowitt Cloud
 * [gw1000](https://github.com/Millardiang/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000
 * [ultimate-push](https://github.com/hilman2/weewx-ultimate-push) - Collect data from Ecowitt consoles and gateways, alongside other stations in the same database
+* [weewx-ecowittGateway](https://github.com/Millardiang/weewx-ecowittGateway) - A complete replacement for the original "weewx-GW1000" and "weewx-ecowitt_local_http" drivers, both originally coded by Gary Roderick. Native WeeWX prompted install, 75% more compact, hardware sensor mapping, driver and service modes, catchup in both driver and service modes. Also options to output live json data or publish data to an MQTT broker/server.
+* [Weewx_Ecowitt-Gateway-API_Driver](https://repo.w0chp.net/Chipster/Weewx_Ecowitt-Gateway-API_Driver) - *Native* Ecowitt Gateway JSON API Driver. Uses sensor CID's vs. channels for accuracy, and auto-maps sensors to fields. Native weewx install/configure support, in-place upgrades, lightweight and reliable. Tested and running on all `GWnnnn` gateways.
 
 #### MQTT
 
