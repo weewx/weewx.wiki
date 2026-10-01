@@ -49,14 +49,14 @@ To transfer a database using `weectl database`, data bindings for both the
 source and destination databases must exist in `weewx.conf`. Because the source
 database most likely will already exist, in most cases, only a binding for the
 destination database will need to be added to `weewx.conf`. To do this, edit
-`weewx.conf`, locate the `[DataBinding]` section, and add a binding for the
+`weewx.conf`, locate the `[DataBindings]` section, and add a binding for the
 destination database similar to the following:
 
     [[dest_binding]]
         database = archive_mysql
         table_name = archive
         manager = weewx.manager.DaySummaryManager
-        schema = schemas.wview_extended.schema
+        schema = weewx.schemas.wview_extended.schema
 
     
 The above settings adds a new database binding `dest_binding`. It will use the database `archive_mysql` in the `[Databases]` section of `weewx.conf`, and the `wview_extended` database schema. If this is not the case (_e.g._, you use a modified schema) you will need to alter one of more of the above settings accordingly.
