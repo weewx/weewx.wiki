@@ -362,6 +362,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://www.regionalwetter-sa.de/favicon.ico" width=16 /> [Regionalwetter Sachsen-Anhalt](https://github.com/roe-dl/weewx-rwsa)
 * <img src="https://www.infoclimat.fr/images/footer_IClogo.png" width='16'/> [Réseau Static de www.infoclimat.fr](https://github.com/AssociationInfoclimat/StatIC-WeeWX)
 * <img src="https://rp5.ru/favicon.ico" width='16'/> [RP5](https://github.com/sapegin-o1eg/weewx-rp5)
+* <img src="https://skyvex.org/favicon.ico" width='16'/> [Skyvex](https://github.com/MichaelStrommer-dreiS/weewx-skyvex) - upload archive records to Skyvex (free personal weather station platform); the built-in Wunderground uploader with `server_url` works too
 * <img src="http://thingspeak.com/favicon.ico" width='16'/> [thingspeak](thingspeak)
 * <img src="http://twitter.com/favicon.ico" width='16'/> [twitter](twitter)
 * <img src="http://weatherbug.com/favicon.ico" width='16'/> [weatherbug](weatherbug)
