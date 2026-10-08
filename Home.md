@@ -250,6 +250,7 @@ These control the "look and feel" of a WeeWX report.
 * [amphibian](amphibian)
 * [bootstrap](Bootstrap) - live weather feed
 * [byteweather](https://byteinsight.co.uk/freebies/weewx-byte-weather-template/)
+* [carbonsteel-series](https://github.com/Millardiang/weewx-carbonsteel-series) - A modernised and customisable set of weather gauges rendered using D3 and updated in real time using .json data
 * [celestial](https://github.com/chaunceygardiner/weewx-celestial) - [User Manual](https://chaunceygardiner.github.io/weewx-celestial/) - Live planetarium page powered by weewx-skyfield and weewx-loopdata: dome sky map with satellites, comets and constellations, pass predictions, an Earth-centered planet dial, and sky-event countdowns, all ticking in real time, available in nine languages
 * [Conditions](https://github.com/open-astro/weewx-conditions) - Adds robust JSON output including a new NOAA-style Dataset
 * [DivumWX](https://github.com/Millardiang/weewx-divumwx/) - Real-time updates and D3-based charts/graphs, in a comprehensive skin
