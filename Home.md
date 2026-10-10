@@ -374,6 +374,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru)
 * [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
 * [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
+* [grid voltage monitoring project uploader](https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/tree/master/weewx-ortsnetz-auslastung)
 
 #### Writing Data to Files, for Skin use
 
