@@ -432,7 +432,6 @@ not a weewx extension.
 
 Technical information about WeeWX development and testing.
 
-* [Roadmap](Roadmap)
 * [Accumulators](Accumulators)
 * [Benchmarks of file and image generation](Benchmarks-of-file-and-image-generation)
 * [Character encodings](Character-encodings)
