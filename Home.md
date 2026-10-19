@@ -143,7 +143,6 @@ Drivers typically collect weather data from your hardware.
 * [tfrc](https://github.com/matthewwall/weewx-tfrc) - Collect data from software-defined radio using tfrec
 * [tracer](https://github.com/matthewwall/weewx-tracer) - Collect data from Tracer solar charge controllers
 * [twi](https://github.com/matthewwall/weewx-twi) - Collect data from Texas Weather Instruments hardware
-* [ultimate-push](https://github.com/hilman2/weewx-ultimate-push) - Collect data from several stations at once: Ecowitt, Wunderground, Ambient, WeatherFlow, Acurite, LaCrosse, rtl_433, and the drivers WeeWX ships with
 * [uradmon](https://github.com/glennmckechnie/weewx-uradmon) - Collect data from a Uradmon Environmental Monitor
 * [vedirect](https://github.com/matthewwall/weewx-vedirect) - Collect data from Victron MPPT solar/battery controller
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
@@ -154,6 +153,10 @@ Drivers typically collect weather data from your hardware.
 * [wmr89](https://github.com/tkeffer/weewx-wmr89) - Collect data from the Oregon Scientific WMR89
 * [ws6in1](https://github.com/bobatchley/weewx-ws6in1) - Collect data WS 6 in 1 weather stations with PC console
 * [wxt5x0](https://github.com/matthewwall/weewx-wxt5x0) - Collect data from Vaisala WXT5x0 stations
+
+#### Combination/aggregation drivers
+
+* [ultimate-push](https://github.com/hilman2/weewx-ultimate-push) - Collect data from several stations at once: Ecowitt, Wunderground, Ambient, WeatherFlow, Acurite, LaCrosse, rtl_433, and the drivers WeeWX ships with
 
 #### Airlink
 
@@ -197,7 +200,6 @@ These are drivers for the Ecowitt family of weather stations.
 * [ecowittcustom](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin) - Collect data from all Ecowitt stations/gateways via the customized function* [ecowitt_http](https://github.com/WernerKr/Ecowitt-or-DAVIS-stations-and-Season-skin/tree/main/ecowitt_http) - Collect data from all Ecowitt gateways/displays which support the http api. Can also import data from SDCard (GW3000, WS6210) or from the Ecowitt Cloud
 * [ecowittGateway](https://github.com/Millardiang/weewx-ecowittGateway) - A complete replacement for the original "weewx-GW1000" and "weewx-ecowitt_local_http" drivers, both originally coded by Gary Roderick. Native WeeWX prompted install, 75% more compact, hardware sensor mapping, driver and service modes, catchup in both driver and service modes. Also options to output live json data or publish data to an MQTT broker/server.
 * [gw1000](https://github.com/Millardiang/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000
-* [ultimate-push](https://github.com/hilman2/weewx-ultimate-push) - Collect data from Ecowitt consoles and gateways, alongside other stations in the same database
 * [Weewx_Ecowitt-Gateway-API_Driver](https://repo.w0chp.net/Chipster/Weewx_Ecowitt-Gateway-API_Driver) - *Native* Ecowitt Gateway JSON API Driver. Uses sensor CID's vs. channels for accuracy, and auto-maps sensors to fields. Native weewx install/configure support, in-place upgrades, lightweight and reliable. Tested and running on all `GWnnnn` gateways.
 
 #### MQTT
