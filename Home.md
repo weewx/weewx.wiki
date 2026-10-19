@@ -258,7 +258,6 @@ These control the "look and feel" of a WeeWX report.
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
-* [French Standard skin](weewx-french-standard-skin)
 * [jas](https://github.com/weewx-extensions/jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates
 * [JSON](https://github.com/teeks99/weewx-json) - add json output to an existing skin
 * [Metrics](https://github.com/Cosmospacedog/weewx-metrics) - a metrics endpoint designed for use with Prometheus and Grafana
@@ -270,7 +269,6 @@ These control the "look and feel" of a WeeWX report.
 * [simple](simple)
 * [SteelSeries Weather Gauges](https://github.com/gjr80/weewx-steelseries)
 * [SVG weather symbols and icons](https://github.com/roe-dl/weathericons) - not a complete skin but only the symbols and icons in Scalable Vector Graphics format
-* [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
 * [weewx-meteoalarm](https://github.com/Millardiang/weewx-meteoalarm) - Weather warnings from [www.meteoalarm.org](https://www.meteoalarm.org/) for your WeeWX station, covering the countries that take part in [EUMETNET](https://www.eumetnet.eu.org/). A standalone skin and/or to make additions to your existing skin. Features an [interactive map](https://millardiang.github.io/weewx-meteoalarm/v1/map/#level=2) to help alongside the native install process. 
 * [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
@@ -295,6 +293,8 @@ This is a very popular skin that enables data to be sent via MQTT from WeeWX to 
 
 #### No Longer Maintained
 
+* [French Standard skin](weewx-french-standard-skin) - ad hoc translation before i18n, and therefore no longer useful
+* [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
 * [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
 
 ### XType extensions
