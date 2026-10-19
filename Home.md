@@ -277,6 +277,10 @@ These control the "look and feel" of a WeeWX report.
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
 * [weewx-weatherboard](https://github.com/chaunceygardiner/weewx-weatherboard) - [User Manual](https://chaunceygardiner.github.io/weewx-weatherboard/) - Read the weather from across the room: two full-screen pages for a wall-mounted tablet, powered by weewx-loopdata, updated every couple of seconds, available in nine languages
 
+#### Console emulations
+
+* [Ecowitt Console Emulator](https://github.com/Millardiang/weewx-ecowitt_console_emulator)
+
 #### Belchertown
 
 This is a very popular skin that enables data to be sent via MQTT from WeeWX to browsers that have loaded the skin's webpage, so that the view updates in real time.
