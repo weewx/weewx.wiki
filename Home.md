@@ -281,8 +281,8 @@ These control the "look and feel" of a WeeWX report.
 
 This is a very popular skin that enables data to be sent via MQTT from WeeWX to browsers that have loaded the skin's webpage, so that the view updates in real time.
 
-* [Belchertown (original, last commit 2024-06)](https://github.com/poblabs/weewx-belchertown)
-* [Belchertown (continuation fork)](https://github.com/uajqq/weewx-belchertown-new) 
+* [Belchertown (original, version 3)](https://github.com/poblabs/weewx-belchertown)
+* [Belchertown (continuation fork, version 2)](https://github.com/uajqq/weewx-belchertown-new) 
 * [Comprehensive HOWTO for setup](https://github.com/vinceskahan/belchertown-from-scratch)
 
 #### Hybrid Skin/Uploader
