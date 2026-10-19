@@ -136,10 +136,8 @@ Drivers typically collect weather data from your hardware.
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
 * [owfs](owfs) - Collect data from one-wire sensors
 * [rmyro](https://github.com/doubleohwhatever/weewx-rmyro) - Collect data from RM Young ResponseOne (92000 only)
-* [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations
 * [sdr](https://github.com/matthewwall/weewx-sdr) - Collect data from software-defined radio (SDR) receiver
 * [sds011](https://github.com/matthewwall/weewx-sds011) - Collect data from SDS011 particulate sensor
-* [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
 * [swb](https://github.com/matthewwall/weewx-swb) - Collect data from SMA Sunny WebBox
 * [tempestWS](https://github.com/livysdad27/tempestWS) - Collect data from the Weatherflow Tempest Websocket API
 * [tfrc](https://github.com/matthewwall/weewx-tfrc) - Collect data from software-defined radio using tfrec
@@ -151,10 +149,8 @@ Drivers typically collect weather data from your hardware.
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
 * [wanet](https://sourceforge.net/projects/wariome11) - Collect data from Wanet Wario ME11/12 meteo station
 * [weatherflowUDP](https://github.com/captain-coredump/weatherflow-udp) - Collect data from WeatherFlow hardware
-* [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
 * [wh23xx](https://github.com/matthewwall/weewx-wh23xx) - Collect data from Fine Offset WH23xx (Tycon TP2700)
 * [wlink](wlink) - Collect data from weatherlink.com
-* [wmII](https://github.com/jardiamj/wmII) - Collect data from Davis Weather Monitor II, Wizzard, Perception
 * [wmr89](https://github.com/tkeffer/weewx-wmr89) - Collect data from the Oregon Scientific WMR89
 * [ws6in1](https://github.com/bobatchley/weewx-ws6in1) - Collect data WS 6 in 1 weather stations with PC console
 * [wxt5x0](https://github.com/matthewwall/weewx-wxt5x0) - Collect data from Vaisala WXT5x0 stations
@@ -165,6 +161,34 @@ These are drivers for the Davis AirLink air quality sensor.
 
 * [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
 * [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
+
+#### Davis
+
+##### Very old stations
+
+* [wmII](https://github.com/jardiamj/wmII) - Collect data from Davis Weather Monitor II, Wizzard, Perception
+
+##### Vantage/Vue
+
+* [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations
+* [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
+
+##### New (color) Vantage Pro2 Consoles
+
+These consoles are cloudy.
+
+* [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
+
+##### WeatherLink Live
+
+The WeeWX community has accumulated a rather large number of drivers.
+
+* [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API
+* [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
+* [WeatherLink Live UDP](https://github.com/grebleem/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live (with 2.5s UDP updates)
+* [WeatherLink Live UDP and Airlink](https://github.com/WernerKr/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live with support for 2 Stations (Vantage and/or Vue and also Airlink
+* [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost
+* [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
 #### Ecowitt
 
@@ -189,17 +213,6 @@ These are drivers for the ObserverIP family of weather stations.
 
 * [observerip](https://github.com/dkmcode/weewx-observerip) - Collect data from ObserverIP (Fine Offset HP1000)
 * [socketlogger](http://obrienlabs.net/redirecting-weather-station-data-from-observerip/) - Collect data from ObserverIP (Fine Offset HP1000) by intercepting traffic
-
-#### Weatherlink
-
-The WeeWX community has accumulated a rather large number of drivers for the Davis Weatherlink Live.
-
-* [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API
-* [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
-* [WeatherLink Live UDP](https://github.com/grebleem/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live (with 2.5s UDP updates)
-* [WeatherLink Live UDP and Airlink](https://github.com/WernerKr/weewx-weatherlinkliveudp) - Collect data from Davis WeatherLink Live with support for 2 Stations (Vantage and/or Vue and also Airlink
-* [WeatherLink Live](https://github.com/Drealine/weatherlinklive-driver-weewx) - Collect data from Davis WeatherLink Live (including Weatherlink.com) when data is lost
-* [WeatherLink Live WLL](https://github.com/jonotaegi/weewx-wll) - Collect data from Davis WeatherLink Live devices
 
 ### Data Services
 
