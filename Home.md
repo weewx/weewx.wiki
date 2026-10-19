@@ -158,18 +158,18 @@ Drivers typically collect weather data from your hardware.
 
 * [ultimate-push](https://github.com/hilman2/weewx-ultimate-push) - Collect data from several stations at once: Ecowitt, Wunderground, Ambient, WeatherFlow, Acurite, LaCrosse, rtl_433, and the drivers WeeWX ships with
 
-#### Airlink
-
-These are drivers for the Davis AirLink air quality sensor.
-
-* [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
-* [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
-
 #### Davis
 
 ##### Very old stations
 
 * [wmII](https://github.com/jardiamj/wmII) - Collect data from Davis Weather Monitor II, Wizzard, Perception
+
+##### Airlink
+
+These are drivers for the Davis AirLink air quality sensor.
+
+* [airlink](https://github.com/chaunceygardiner/weewx-airlink) - Collect data from Davis AirLink air quality sensor
+* [airlink forked](https://github.com/evilbunny2008/weewx-airlink) - Forked driver to collect all the data of all the sensors in the Davis AirLink 7210 and added the ability to disable unnecessary debug logging to stop logs filling up when in production.
 
 ##### Vantage/Vue
 
