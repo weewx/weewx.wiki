@@ -178,7 +178,8 @@ These are drivers for the Davis AirLink air quality sensor.
 
 ##### New (color) Vantage Pro2 Consoles
 
-These consoles are cloudy.
+These consoles seem to require using Davis's cloud, and local access
+is somehwere between awkward and impossible.
 
 * [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
 
