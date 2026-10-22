@@ -399,7 +399,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 #### Writing Data to Files, for Skin use
 
 Extensions in this category are architecturally uploaders, but upload
-to the local filesystem.
+to the local filesystem as well as to a remote machine via rsync.
 
 * [loopdata](https://github.com/chaunceygardiner/weewx-loopdata) - [User Manual](https://chaunceygardiner.github.io/weewx-loopdata/) - Make skins come alive!: On every LOOP packet, writes a JSON file of report tags (current, trends, aggregates, rolling windows, period boundaries, almanac, station), each value formatted exactly as the report would render it, for live-updating web pages; includes a live gauges-and-windrose sample report, available in nine languages
 
