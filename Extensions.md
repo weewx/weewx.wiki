@@ -4,11 +4,23 @@ Note: This page was previously in the main wiki page, and moved on 2026-10-29 be
 
 Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond WeeWX.  Less commonly, some services do not fit standard categories.
 
-Extensions are expected to work with all Python versions supported by WeeWX, currently >= 3.7, or to document exceptions in their README.
+## Expectations for Extensions
+
+Extensions are expected to work with the most recent release of WeeWX and all Python versions supported by WeeWX.  Deviations should be clearly documented.
+
+There are a large number of extensions.  To ease curating the extensions page, extension authors are requested to publish extensions such that they have:
+  - a web page (https) that serves as an index for the extension
+  - a description of what the extension does (what it works with, what it does with the data, etc.)
+  - clarity about what weewx versions and python versions are supported
+  - releases (at least git tags -- specifically not "use master")
+  - if `weewctl extension install` is not the answer, document installation clearly (and say `weectl` is the answer if it is)
+  - a way to report issues
+  - continuing maintenance (nominally a release yearly, with README updated to note support for major weewx versions and minor python versions)
+  - clarity about copyright licensing
 
 ## Drivers
 
-Drivers typically collect weather data from your hardware.
+Drivers typically collect weather data from your hardware.   (Following weewx architecture, they are the main thing and you can only have one.)
 
 * [airmar](https://github.com/fullergalway/weewx-airmar-150wx-driver) - Collect data from Airmar 150WX
 * [ambientweatherapi-json](https://github.com/themoosman/weewx-ambientweatherapi-json) - Collect data from the Ambient Weather API without the need for any additional hardware
