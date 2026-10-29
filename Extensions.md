@@ -50,7 +50,7 @@ Drivers typically collect weather data from your hardware.   (Following weewx ar
 * [nm150](https://github.com/matthewwall/weewx-nm150) - Collect data from New Mountain NM150
 * [owfs](owfs) - Collect data from one-wire sensors
 * [rmyro](https://github.com/doubleohwhatever/weewx-rmyro) - Collect data from RM Young ResponseOne (92000 only)
-* [sdr](https://github.com/matthewwall/weewx-sdr) - Collect data from software-defined radio (SDR) receiver
+* [sdr](https://github.com/weewx-packages/weewx-sdr) - Collect data from software-defined radio (SDR) receiver
 * [sds011](https://github.com/matthewwall/weewx-sds011) - Collect data from SDS011 particulate sensor
 * [swb](https://github.com/matthewwall/weewx-swb) - Collect data from SMA Sunny WebBox
 * [tempestWS](https://github.com/livysdad27/tempestWS) - Collect data from the Weatherflow Tempest Websocket API
