@@ -36,11 +36,13 @@ Note that this can be tricky with some computers, since some computers use USB f
 
 Some users of Raspberry pi (especially the pi zero?) have reported that they need to ensure that the pi operates as the USB host, not a USB device.
 
-Put this in `/boot/config.txt`:
+As a workaround, put this in `/boot/config.txt`:
 ```
 dtoverlay=dwc2
 dr_mode=host
 ```
+
+If you need this workaround, report it upstream to your operating system as a bug.
 
 ## Try different computer hardware
 
