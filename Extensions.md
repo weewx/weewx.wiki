@@ -131,9 +131,9 @@ These are drivers for the ObserverIP family of weather stations.
 
 ## Data Services
 
-Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
+Generally, these augment archive records with data from secondary data sources.
 
-## Services for sensors
+### Services for sensors
 
 * [airgradient](https://github.com/chaunceygardiner/weewx-airgradient) - Read an AirGradient air quality monitor on the local network and insert its readings — particulates, CO2, TVOC, NOx — into every loop packet
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
@@ -239,8 +239,6 @@ This is a very popular skin that enables data to be sent via MQTT from WeeWX to 
 
 ### No Longer Maintained
 
-* [French Standard skin](weewx-french-standard-skin) - ad hoc translation before i18n, and therefore no longer useful
-* [Thème graphique standard de weewx en français](Th%C3%A8me-graphique-standard-de-weewx-en-fran%C3%A7ais-%7Bweewx-french-standard-skin-page-in-french%7D) - standard skin in french
 * [weewx-Weather34](https://github.com/steepleian/weewx-Weather34) - real time weather feed, WeeWX port of the popular Weather34 template 
 
 ## XType extensions
@@ -271,7 +269,7 @@ While WeeWX includes rudimentary almanac functionality, these extensions provide
 
 ## Database extensions
 
-NOTE: Database extensions should convert all database exceptions to weedb exceptions or WeeWX will exit instead of trying to reconnect
+NOTE: Database extensions should convert all database exceptions to weedb exceptions or WeeWX will exit instead of trying to reconnect!
 
 * [weewx-postgresql](https://github.com/tkeffer/weewx-postgresql) - Adds PostgreSQL support to WeeWX
 * [import-wlk](https://github.com/tkeffer/import-wlk) - Import Davis WLK files into WeeWX by using a pseudo-driver
