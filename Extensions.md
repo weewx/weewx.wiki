@@ -4,6 +4,8 @@ Note: This page was previously in the main wiki page, and moved on 2026-10-29 be
 
 Use extensions to add capabilities to a WeeWX installation.  Drivers enable WeeWX to collect data from various sources, data services collect and emit data, skins contain the templates for generating and publishing reports, [XType extensions](xtypes) add new observation and aggregation types, and uploaders (a kind of service) transfer data beyond WeeWX.  Less commonly, some services do not fit standard categories.
 
+The standard approach to installing an extension is to use `weectl extension install`.  (Some extensions may docmuent different methods.)
+
 ## Expectations for Extensions
 
 Extensions are expected to work with the most recent release of WeeWX and all Python versions supported by WeeWX.  Deviations should be clearly documented.
