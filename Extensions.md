@@ -18,6 +18,8 @@ There are a large number of extensions.  To ease curating the extensions page, e
   - continuing maintenance (nominally a release yearly, with README updated to note support for major weewx versions and minor python versions)
   - clarity about copyright licensing
 
+When these extensions are met, there is no need to have a weewx wiki page for the extension; that content belongs on the extension's home page.
+
 ## Drivers
 
 Drivers typically collect weather data from your hardware.   (Following weewx architecture, they are the main thing and you can only have one.)
