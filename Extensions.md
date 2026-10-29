@@ -87,16 +87,15 @@ These are drivers for the Davis AirLink air quality sensor.
 * [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations
 * [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
 
-#### New (color) Vantage Pro2 Consoles
+#### Weatherlink
 
-These consoles seem to require using Davis's cloud, and local access
-is somewhere between awkward and impossible.
+Davis has a cloud "Weatherlink".  New consoles (6313) send data there, and it cannot be extracted locally.  The WeatherLink Live can also send to Weatherlink.   This section is about "getting data from Davis's cloud".
 
-* [Davis Console Model 6313](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
+* [weatherlink - davisconsoleapi](https://github.com/WernerKr/davisconsoleapi) - Fetch Data from Weatherlink.com and has also included the Health data
 
 #### WeatherLink Live
 
-The WeeWX community has accumulated a rather large number of drivers.
+The WeeWX community has accumulated a rather large number of drivers for obtaining data from the WeatherLink Live locally.
 
 * [WeatherLink Live](https://github.com/michael-slx/weewx-weatherlink-live) - Collect data from Davis WeatherLink Live using both polling and UDP broadcast API
 * [WeatherLink Live JSON](https://github.com/vinceskahan/weewx-weatherlinklive-json) - Collect data from Davis WeatherLink Live via periodic polling
@@ -116,7 +115,7 @@ These are drivers for the Ecowitt family of weather stations.
 
 ### MQTT
 
-These are drivers that use the [MQTT](https://mqtt.org/) protocol to injest data into WeeWX.
+These are drivers that use the [MQTT](https://mqtt.org/) protocol to ingest data into WeeWX.
 
 * [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Collect data from JSON, keyword, or individual topic MQTT messages
 * [weewxMQTT](https://github.com/morrowwm/weewxMQTT) - Collect data by subscribing to MQTT topics 
