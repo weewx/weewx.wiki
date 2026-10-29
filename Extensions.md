@@ -40,7 +40,6 @@ Drivers typically collect weather data from your hardware.   (Following weewx ar
 * [ipwx](http://nincehelser.com/ipwx/) - Collect data from AcuLink Internet Bridge via Raspberry Pi
 * [klimalogg](https://github.com/matthewwall/weewx-klimalogg) - Collect data from Klimalogg Pro
 * [mate](https://github.com/matthewwall/weewx-mate) - Collect data from Outback MATE3 solar/battery controller
-* [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder
 * [meteostick](https://github.com/matthewwall/weewx-meteostick) - Collect data from Meteostick
 * [ModbusTCP](https://github.com/FColinet/WeeWX-ModbusTCP-driver) - Collect data from modbus TCP gateway
 * [netatmo](https://github.com/matthewwall/weewx-netatmo) - Collect data from netatmo
@@ -131,41 +130,58 @@ These are drivers for the ObserverIP family of weather stations.
 
 Generally, these augment archive records with data from secondary data sources.  (Some entries on this list might be misplaced.)
 
-* [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) - Instead of every extension calculating aggregation values, this extension can do it and then the values can be used by all other extensions
+## Services for sensors
+
 * [airgradient](https://github.com/chaunceygardiner/weewx-airgradient) - Read an AirGradient air quality monitor on the local network and insert its readings — particulates, CO2, TVOC, NOx — into every loop packet
 * [airQ](https://github.com/roe-dl/weewx-airQ) - Retrieve air quality data from Air-Q device of Corant GmbH (PM<sub>1.0</sub>, PM<sub>2.5</sub>, PM<sub>10.0</sub>, TVOC, CO, CO<sub>2</sub>, O<sub>2</sub>, O<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>S, SO<sub>2</sub>, noise, health index, performance index)
-* [AirVisual](https://github.com/inguy24/weewx-airvisual) - Connect to IQ Air Air Visual API and add AQI data to your WeeWX database. 
-* [aqi](https://github.com/jonathankoren/weewx-aqi) - Calculate Air Quality Index
-* [as3935](as3935) - Augment station data with lightning strike data from AS3935 attached to RPi
-* [bme280wx](https://gitlab.com/wjcarpenter/bme280wx) - Use temp/pressure/humidity data from a BME280 attached to a Raspberry Pi
-* [cmon](cmon) - Monitor CPU, Memory, Disk, and Network on the computer running WeeWX
-* [csv](https://github.com/matthewwall/weewx-csv) - Emit loop or archive data to a file in CSV format
-* [davishealthapi](https://github.com/uajqq/weewx-davishealthapi) - Record and display Davis sensor health telemetry from the online API (signal strength, battery, etc.)
-* [DWD](https://github.com/roe-dl/weewx-DWD) - forecast and warnings data for WeeWX and Belchertown skin, augment WeeWX data by readings from governmental weather stations (possible data sources: OpenWeather, DWD Germany, ZAMG Austria, KNMI Netherlands, VAISALA Xweather, and by the Open-Meteo API MeteoFrance, MSC Canada, NOAA U.S.A., ECMWF E.U., MET Norway, JMA Japan), process DWD radar data and create animated GIFs
-* [filepile](https://github.com/tkeffer/filepile) - Add additional types to a WeeWX data stream via a file
-* [forecasting](forecasting) - Download, generate, and display forecasts and tides
 * [luxtronik](https://github.com/tsoodla/weewx-luxtronik) - Augment station data with data from Luxtronik heatpump controller
-* [Marine Data](https://github.com/inguy24/weewx-noaa_marine_API) - Real-time marine data such as tides, ocean temp and waves, for your WeeWX weather station from NOAA's official data sources
-* [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder
-* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages
 * [nmea-xdr](https://github.com/tkeffer/weewx-nmea-xdr) - Augment data from a source of NMEA 0183 XDR sentences 
-* [OpenWeather API](https://github.com/inguy24/weewx-openweather_API) - Extension to add openweathermap.org API (free version) data to your WeeWX database (current observations and AQI). 
-* [owfs](owfss) - Augment station data with data from one-wire sensors
 * [photovoltaics](https://github.com/roe-dl/weewx-photovoltaics) - Retrieve live data from E3/DC S10 solar system, save to a database, output to MQTT, and present in skins
-* [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
 * [PrecipMeter](https://github.com/roe-dl/weewx-precipmeter) - Receive, process and save data from disdrometers like Ott Parsivel<sup>2</sup> or Thies LNM or other devices that send data in ASCII format, includes precipitation intensity and kind (drizzle, rain snow, hail etc.), metorological optical range, radar reflectivity factor, etc.
 * [purple](https://github.com/chaunceygardiner/weewx-purple) - Read a PurpleAir air quality sensor on the local network and insert particulate concentrations, plus US EPA AQI (2024 definition), into every loop packet
 * [purpleair](https://github.com/bakerkj/weewx-purpleair) - Collect data from PurpleAir particulate sensor
-* [Reservoir](https://github.com/ziti/weewx-reservoir) - Add reservoir and lake-level data to WeeWX observations and reports
-* [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
-* [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator extension to track the amount of rain and ET since the last archive record, useful when updating webpages/apps from MQTT packets
-* [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
 * [SQM](https://github.com/open-astro/weewx-sqm) - Supports Unihedron SQM-LE Sky Quality Meter for measuring sky brightness at night for astronomers
-* [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor 
 * [tristar](https://github.com/jim-olsen/weewx_tristar) - Augment station data with solar controller data from a Tristar Charge Controller
-* [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
-* [xtide](https://github.com/chaunceygardiner/weewx-xtide) - High and low tide predictions from XTide, available as `$xtide.events()` in any report; includes an interactive tide-graph sample report with 2/7/30-day views, night shading, and click-for-exact-level
+
+### Services for maker-style sensors
+
+* [as3935](as3935) - Augment station data with lightning strike data from AS3935 attached to RPi
+* [bme280wx](https://gitlab.com/wjcarpenter/bme280wx) - Use temp/pressure/humidity data from a BME280 attached to a Raspberry Pi
+* [maxbotix](maxbotix) - Augment station data with data from maxbotix ultrasonic rangefinder
+* [owfs](owfss) - Augment station data with data from one-wire sensors
+* [PiSenseHat](https://github.com/sbsrouteur/weewx-PiSenseHat) - Add measure to loop data from PiSense Hat sensor set
+* [sds011](https://github.com/sbsrouteur/weewx-sds011) - Add pm measure to loop data (forked from SDS011 driver updated for python3) 
 * [NovaSDS011](https://github.com/Millardiang/weewx-NovaSDS011/tree/main) - Emit near realtime pm2.5 and pm10 particulate matter data and archiving   Tested with WeeWX 5.1 and Python 3.11
+
+### Services for computer monitoring
+
+* [cmon](cmon) - Monitor CPU, Memory, Disk, and Network on the computer running WeeWX
+
+### Services for local data
+
+* [csv](https://github.com/matthewwall/weewx-csv) - Emit loop or archive data to a file in CSV format
+* [filepile](https://github.com/tkeffer/filepile) - Add additional types to a WeeWX data stream via a file
+* [MQTTSubscribe](https://github.com/weewx-mqtt/subscribe) - Augment station data with JSON, keyword, or individual topic MQTT messages
+* [snmp](https://github.com/roe-dl/weewx-snmp)  - Retrieve data by SNMP (for sensors that speak SNMP and for monitoring equipment like UPS)
+
+### Services for cloud data
+
+* [AirVisual](https://github.com/inguy24/weewx-airvisual) - Connect to IQ Air Air Visual API and add AQI data to your WeeWX database. 
+* [DWD](https://github.com/roe-dl/weewx-DWD) - forecast and warnings data for WeeWX and Belchertown skin, augment WeeWX data by readings from governmental weather stations (possible data sources: OpenWeather, DWD Germany, ZAMG Austria, KNMI Netherlands, VAISALA Xweather, and by the Open-Meteo API MeteoFrance, MSC Canada, NOAA U.S.A., ECMWF E.U., MET Norway, JMA Japan), process DWD radar data and create animated GIFs
+* [davishealthapi](https://github.com/uajqq/weewx-davishealthapi) - Record and display Davis sensor health telemetry from the online API (signal strength, battery, etc.)
+* [forecasting](forecasting) - Download, generate, and display forecasts and tides
+* [Marine Data](https://github.com/inguy24/weewx-noaa_marine_API) - Real-time marine data such as tides, ocean temp and waves, for your WeeWX weather station from NOAA's official data sources
+* [OpenWeather API](https://github.com/inguy24/weewx-openweather_API) - Extension to add openweathermap.org API (free version) data to your WeeWX database (current observations and AQI). 
+* [Reservoir](https://github.com/ziti/weewx-reservoir) - Add reservoir and lake-level data to WeeWX observations and reports
+* [weewx-nws](https://github.com/chaunceygardiner/weewx-nws) - NWS Weather Forecast and Alerts WeeWX Extention
+
+### Services for calculating
+
+* [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) - Instead of every extension calculating aggregation values, this extension can do it and then the values can be used by all other extensions
+* [aqi](https://github.com/jonathankoren/weewx-aqi) - Calculate Air Quality Index
+* [Since Last Archive Accumulator](https://github.com/evilbunny2008/SinceLastArchiveAccumulator) - Simple accumulator extension to track the amount of rain and ET since the last archive record, useful when updating webpages/apps from MQTT packets
+* [sunduration](https://github.com/Jterrettaz/sunduration) - Augment station data with sunshine duration - for Davis Vantage Pro 2 with solar radiation sensor 
+* [xtide](https://github.com/chaunceygardiner/weewx-xtide) - High and low tide predictions from XTide, available as `$xtide.events()` in any report; includes an interactive tide-graph sample report with 2/7/30-day views, night shading, and click-for-exact-level
 
 ## Skins
 
