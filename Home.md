@@ -103,7 +103,9 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 
 ## Extensions
 
-See the [Extensions](Extensions) wiki page for a very large number of extensions to weewx. Extensions serve a variety of purposes (described more fully on the Extensions page), some of which are:
+See the [Extensions](Extensions) wiki page for a very large number of extensions to weewxs.  By definition, extensions are maintained outside of the weewx source tree, and intended to work in concert with weewx.
+
+Extensions serve a variety of purposes (described more fully on the Extensions page), some of which are:
   - drivers to use weather stations as primary sources
   - data services to get additional data, from sensors or the cloud
   - uploaders to send data elsewhere
