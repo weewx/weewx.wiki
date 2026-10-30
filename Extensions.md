@@ -205,6 +205,7 @@ These control the "look and feel" of a WeeWX report.
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
+* [InigoPlugin](https://github.com/evilbunny2008/InigoPlugin) This skin is needed to use the [WeeWX Weather Android App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki)
 * [jas](https://github.com/weewx-extensions/jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates
 * [JSON](https://github.com/teeks99/weewx-json) - add json output to an existing skin
 * [Metrics](https://github.com/Cosmospacedog/weewx-metrics) - a metrics endpoint designed for use with Prometheus and Grafana
@@ -218,7 +219,6 @@ These control the "look and feel" of a WeeWX report.
 * [SVG weather symbols and icons](https://github.com/roe-dl/weathericons) - not a complete skin but only the symbols and icons in Scalable Vector Graphics format
 * [weewx-live](https://github.com/Jterrettaz/WeewxLive) - A weewx skin with a modular dashboard, realtime data and charts, multi-model forecasts (+ meteogram and ensembles), configurable weather warnings (Europe, USA and Canada), monthly and yearly climatology and full archives of days, months and years.
 * [weewx-meteoalarm](https://github.com/Millardiang/weewx-meteoalarm) - Weather warnings from [www.meteoalarm.org](https://www.meteoalarm.org/) for your WeeWX station, covering the countries that take part in [EUMETNET](https://www.eumetnet.eu.org/). A standalone skin and/or to make additions to your existing skin. Features an [interactive map](https://millardiang.github.io/weewx-meteoalarm/v1/map/#level=2) to help alongside the native install process. 
-* [WeeWX Weather App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki) - Android
 * [WeeWX-WD](weewx-wd)
 * [weewx-wdc](https://github.com/Daveiano/weewx-wdc) - live weather feed
 * [weewx-weatherboard](https://github.com/chaunceygardiner/weewx-weatherboard) - [User Manual](https://chaunceygardiner.github.io/weewx-weatherboard/) - Read the weather from across the room: two full-screen pages for a wall-mounted tablet, powered by weewx-loopdata, updated every couple of seconds, available in nine languages
