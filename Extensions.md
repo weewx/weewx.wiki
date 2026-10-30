@@ -87,7 +87,7 @@ These are drivers for the Davis AirLink air quality sensor.
 
 #### Vantage/Vue
 
-* [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations
+* [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations (Luc's original driver wrappered for easier installation)
 * [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
 
 #### Weatherlink
