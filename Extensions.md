@@ -205,7 +205,8 @@ These control the "look and feel" of a WeeWX report.
 * [exfoliation](exfoliation)
 * [extended Seasons almanac page](https://github.com/roe-dl/weewx-skymap-almanac/tree/master/examples/Seasons) - replacement almanac page for the built-in Seasons skin to present additional data and diagrams
 * [Flat](http://projects.neoground.com/sofaskin) (sofaskin)
-* [InigoPlugin](https://github.com/evilbunny2008/InigoPlugin) This skin is needed to use the [WeeWX Weather Android App](https://github.com/evilbunny2008/weeWXWeatherApp/wiki)
+* [InigoPlugin](https://github.com/evilbunny2008/InigoPlugin) This skin is needed to transfer data to the [WeeWX Weather Android App](https://github.com/evilbunny2008/weeWXWeatherApp)
+  * Requires the [Aggregated Values](https://github.com/evilbunny2008/AggregatedValues) extension to be installed.
 * [jas](https://github.com/weewx-extensions/jas) - A highly configurable skin using ECharts for charting, Bootstrap for layout, and MQTT for live updates
 * [JSON](https://github.com/teeks99/weewx-json) - add json output to an existing skin
 * [Metrics](https://github.com/Cosmospacedog/weewx-metrics) - a metrics endpoint designed for use with Prometheus and Grafana
