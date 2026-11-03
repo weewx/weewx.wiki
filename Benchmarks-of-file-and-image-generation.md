@@ -12,13 +12,15 @@ Debian systems, please run `dpkg --print-architecture`, rather than relying on
 
 | Hardware                                                               | WeeWX      | Python  | Files (21) | Images (68) |   Total | Footnotes |
 |------------------------------------------------------------------------|------------|---------|-----------:|------------:|--------:|----------:|
-| MacBook Air, M3 2024                                                   | 5.1.0      | 3.7.16  |      0.54s |       0.75s |   1.29s |           |
+| MacBook Air, M3 2024                                                   | 5.6.0b1    | 3.13.13 |      0.46s |       0.34s |   0.80s |           |
+| MacBook Air, M3 2024                                                   | 5.5.2      | 3.13.13 |      0.53s |       0.61s |   1.14s |           |
+| NUC Pro i5-1340P, 13th gen                                             | 5.6.0b1    | 3.13.13 |      0.84s |       0.61s |   1.45s |           |
 | MacBook Air, M1 2020                                                   | 4.10.2     | 3.7.16  |      0.69s |       0.78s |   1.47s |           |
-| NUC Pro i5-1340P, 13th gen                                             | 5.5.1      | 3.13.13 |      0.90s |       0.62s |   1.52s |           |
 | MacBook Air, M1 2020                                                   | 5.0.2      | 3.7.16  |      0.69s |       0.93s |   1.62s |           |
 | Mac Mini, M1 2020 (Sonoma 14.0)                                        | 5.0.0b13   | 3.10.9  |      0.60s |       1.06s |   1.66s |           |
 | NUC Pro i5-1340P, 13th gen                                             | 5.5.1      | 3.6.15  |      0.80s |       0.88s |   1.68s |           |
 | NUC Core i7-1360P, 13th gen                                            | 5.1.0      | 3.7.17  |      0.76s |       0.99s |   1.75s |           |
+| NUC Pro i5-1340P, 13th gen                                             | 5.5.1      | 3.13.13 |      0.90s |       0.97s |   1.87s |           |
 | NUC Core i7-1165G7, 11th gen                                           | 5.0.0b13   | 3.7.10  |      0.89s |       1.14s |   2.03s |           |
 | Xen VM running on i5-9600K 3.7GHz                                      | 5.0.0rc1-1 | 3.11.2  |      1.44s |       1.51s |   2.95s |           |
 | RPi 5 Model B Rev 1.0<br>(4GB RaspiOS lite armhf 6.6.63-v8+)           | 5.1.0      | 3.11.2  |      1.44s |       1.82s |   3.26s |       (2) |
