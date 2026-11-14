@@ -55,6 +55,7 @@ Drivers typically collect weather data from your hardware.   (Following weewx ar
 * [swb](https://github.com/matthewwall/weewx-swb) - Collect data from SMA Sunny WebBox
 * [tempestWS](https://github.com/livysdad27/tempestWS) - Collect data from the Weatherflow Tempest Websocket API
 * [tfrc](https://github.com/matthewwall/weewx-tfrc) - Collect data from software-defined radio using tfrec
+* [Tigo](tigo-recipe) - Collect data from a Tigo solar monitor
 * [tracer](https://github.com/matthewwall/weewx-tracer) - Collect data from Tracer solar charge controllers
 * [twi](https://github.com/matthewwall/weewx-twi) - Collect data from Texas Weather Instruments hardware
 * [uradmon](https://github.com/glennmckechnie/weewx-uradmon) - Collect data from a Uradmon Environmental Monitor
