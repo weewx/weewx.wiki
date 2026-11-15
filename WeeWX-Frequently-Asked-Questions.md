@@ -79,6 +79,8 @@ At a minimum you must:
 
 There are many instructions and guides that will help you, but you must still think.
 
+Some user expectations are summarized [here](faq-user-expectations).
+
 ### How do I learn the things I need to run WeeWX?
 
 There are *dozens* of free Linux introductory courses available on Internet.   The [Introduction to Linux](https://www.edx.org/course/introduction-to-linux) is a free, self-paced course on edx.org, which has been taken by hundreds of thousands of people.  Or try the [Linux Journey](https://linuxjourney.com/)
