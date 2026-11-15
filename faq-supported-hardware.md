@@ -2,7 +2,7 @@
 
 Maybe.  Probably.   It depends.
 
-Please see the [wiki listing of compatible hardware](hardware.htm) for a list with pointers to which driver to use and how experimental that driver is for that particular hardware model.
+Please see the Drivers section of the [wiki listing of compatible hardware](Extensions#) for a list with pointers to which driver to use and how experimental that driver is for that particular hardware model.
 
 Systems that are based on Fine Offset, AcuRite, and WMR are particularly difficult to quantify, as they are rebranded to so many model numbers from so many vendors that it is hard to know for certain.
 
