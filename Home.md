@@ -79,6 +79,7 @@ Edit this page as you see fit; this wiki uses [Markdown](https://help.github.com
 * [Troubleshooting rsync configuration](rsync-troubleshooting)
 * [Troubleshooting weewx v5 performance issues](v5-performance-troubleshooting)
 * [Permission denied when writing web pages](web-permission-troubleshooting)
+* [Troubleshooting rtl433 issues](faq-rtl-433-file-not-found)
 
 ### Hardware
 
