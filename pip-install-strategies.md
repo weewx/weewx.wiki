@@ -182,3 +182,81 @@ environment. It's possible to get the location of that environment by using the
 
 - Another tool is involved.
 - Harder to understand what's happening.
+
+
+## Install using `uv`
+
+This method uses [`uv`](https://docs.astral.sh/uv/), a fast Python package
+and project manager written in Rust. It can be used as a high-performance,
+drop-in replacement for standard Python `venv` and `pip` workflows, creating
+virtual environments and installing WeeWX and its dependencies quickly.
+
+```shell
+cd ~
+# Create a virtual environment in weewx-venv
+uv venv weewx-venv
+# Activate it
+source weewx-venv/bin/activate
+# Install WeeWX using uv pip
+uv pip install weewx
+```
+
+Alternatively, `uv` can install WeeWX into an isolated environment and make
+its executables available on your PATH, similar to `pipx`:
+
+```shell
+uv tool install weewx
+```
+
+### Advantages
+
+- Extremely fast installation and dependency resolution.
+- Does not require root privileges.
+- Will not break existing systems programs.
+- Other users can run and use the results.
+- Everything ends up in one spot (`~/weewx-venv` in the virtual environment example).
+- Can automatically download and manage specific Python versions if needed (e.g., `uv venv --python 3.12`).
+- When using `uv tool install`, there is no need to activate a virtual environment.
+
+### Disadvantages
+
+- Another tool is involved (requires installing `uv` first).
+- With virtual environments, you must remember to activate the environment or
+  provide explicit paths in daemon service files.
+- If using `uv tool install`, injecting extension dependencies requires using
+  `uv tool install --with` or modifying the tool environment.
+
+
+## Run using `uvx`
+
+The [`uvx`](https://docs.astral.sh/uv/concepts/tools/) tool (bundled with `uv`,
+and equivalent to `uv tool run`) allows you to run Python CLI applications in an
+isolated, temporary environment without manually creating or activating a
+virtual environment first.
+
+This is particularly useful for one-off commands or utility operations, such as
+running `weectl`, without performing a permanent installation.
+
+```shell
+# Run weectl commands in a temporary, isolated environment
+uvx --from weewx weectl --help
+
+# Create a station configuration without a permanent installation
+uvx --from weewx weectl station create
+```
+
+### Advantages
+
+- Does not require root privileges.
+- Zero-install workflow: creates an ephemeral, isolated environment automatically.
+- Will not break or conflict with system or user Python packages.
+- Excellent for quick administrative tasks, diagnostics, or utility commands.
+
+### Disadvantages
+
+- Another tool is involved (requires `uv`/`uvx`).
+- Not suited for long-running daemon processes like `weewxd`.
+- Extra dependencies or extensions must be passed explicitly via `--with` at 
+  invocation time.
+- The initial execution will take a moment while `uvx` downloads and caches the 
+  required packages.
