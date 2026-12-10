@@ -1,6 +1,8 @@
 # Meteo-Services Institute Weather and Climateanalyses
 
-https://stations.meteo-services.com
+https://stations.meteo-services.com 
+### It´s completely new relaunch - startet 8. Dec. 2026 . Now local forecast with your station is available hourly up to 72 hours, the 3h up to 10 days.  
+Also some RADAR-Data is shown on the station-map. A lot of other improvements you can see. Its free - no charge - just add your station and share your data with us, we share our forecasts and model outputs with you.
 
 More than 30 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
 
@@ -16,7 +18,7 @@ Our LTE /5G SOLAR-powered-systems are now able to measure in every location - yo
 
 The MeteoServices extension mainly driven with weeWX-software (weewx.com). We created a small meteoservice WEEWX-extension. This extension allows weeWX to send data to the MeteoServices network. 
 
-The service is free. We use your weather data for model-control, development and climate-analyses / climate-predictions.  
+The service is free. We do not charge you ! We use your weather data for model-control, development and climate-analyses / climate-predictions.  
 The extension is available at:
 ```
 * latest update 2025-11-21 - version 3.4 (added leaf - parameters receiving leaf-parameters from soil station . 
@@ -107,6 +109,7 @@ or do it with one command
 * STATION: Neufahrn / Freising - near Munich Airport (Germany/Bavaria)  German and English Bulletin is available 
 * https://stations.meteo-services.com/wetterstation/index.php?station_id=1   
 
+* Dec/2026 - completely new from scratch - MeteoServices Relaunch 08.12.2026 
 * Nov/2025 - new meteoservices extension supporting leaf-parameters 
 * Feb/2025 - more then 9000 stations registered
 * Dec/2024 - small fixes with variables , optimized some code
