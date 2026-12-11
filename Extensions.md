@@ -303,7 +303,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://weewx.com/consumers/influx-logo.png" width='16'/> [influxdb](https://github.com/matthewwall/weewx-influx)
 * [knx](knx) - Send EIBnet/IP packets with weather information
 * <img src="http://mastodon.help/favicon.ico" width='16'/> [mastodon](https://github.com/glennmckechnie/weewx-mastodon)
-* <img src="https://meteo-services.com/images/weather365-logo-new.png" width='16'/> [Meteo-Services](Meteo-Services)
+* <img src="https://meteo-services.com/favicon.ico" width='16'/> [Meteo-Services]https://stations.meteo-services.com/wxupdates/EXTENSION/)
 * <img src="http://meteotemplate.com/web/logoBlack.png" width='16'/> [meteotemplate](https://github.com/matthewwall/weewx-meteotemplate)
 * <img src="https://www.neverin.hr/favicon-32x32.png" width='16'/> [neverin](https://github.com/neverinhr/weewx-neverin) - Upload weather data to Neverin
 * <img src="https://curl.se/favicon.ico" width='16'/> [notifier](https://github.com/teeks99/weewx-notify)
