@@ -85,8 +85,9 @@ We are able to provide a individual Station-Report - Existing stations are still
 Example Station-Report with LIVE WEATHER and LIVE_Prediction
 
 STATION: Neufahrn / Freising - near Munich Airport (Germany/Bavaria) German and English Bulletin is available
-
 https://stations.meteo-services.com/wetterstation/index.php?station_id=1
+
+Dec/2026 - Relaunch complete services 
 
 Nov/2025 - new meteoservices extension supporting leaf-parameters
 
