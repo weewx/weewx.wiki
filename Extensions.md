@@ -327,6 +327,7 @@ These are services configured in `restful_services`, mostly -- but read each ext
 * <img src="http://windfinder.com/favicon.ico" width='16'/> [windfinder](windfinder)
 * <img src="https://stations.windguru.cz/img/apple-touch-icon-precomposed.png" width='16'/> [windguru](https://github.com/claudobahn/weewx-windguru)
 * [wlip-emulator](https://github.com/iiseppi/wlip-emulator) - Emulate Davis WeatherLinkIP data logger and provide data to multiple different weather programs.
+* [WS40](https://github.com/pasqualinodemarco-create/weewx-ws40) - Upload live or archive data to a WS40 weather site (WordPress), using the open WS40 Meteotemplate v2 protocol
 * [wundergroundLike](https://github.com/smeisens/weewx-wundergroundlike) - upload archive records to a site expecting WU formatted data
 * [grid voltage monitoring project uploader](https://github.com/thomaslehmann1234/datenerfassung-ortsnetz-auslastung/tree/master/weewx-ortsnetz-auslastung)
 
