@@ -91,6 +91,7 @@ These are drivers for the Davis AirLink air quality sensor.
 
 * [rtldavis](https://github.com/weewx-contrib/weewx-rtldavis) - Collect data from software-defined radio (SDR) for Davis Vantage stations (Luc's original driver wrappered for easier installation)
 * [si1000](DavisSi1000-radio) - Collect data from Si1000 radio receiver (for Davis stations)
+* or see the uwn extension above for a gateway-less method
 
 #### Weatherlink
 
@@ -118,6 +119,7 @@ These are drivers for the Ecowitt family of weather stations.
 * [ecowittGateway](https://github.com/Millardiang/weewx-ecowittGateway) - A complete replacement for the original "weewx-GW1000" and "weewx-ecowitt_local_http" drivers, both originally coded by Gary Roderick. Native WeeWX prompted install, more compact, hardware sensor mapping, driver and service modes, catchup in both driver and service modes. Also options to output extremely comprehensive live json data or publish data to an MQTT broker/server but for only the sensors you have connected. Ability to merge data from multiple gateway devices. Can be easily setup for unattended installs for example Docker type situations. Automatically adds additional new sensors as and when they are introduced by Ecowitt and deployed by the user. Additional functionality developed and exhaustively tested with other users.
 * [gw1000](https://github.com/weewx-contrib/weewx-gw1000) - Collect data from Ecowitt GW1000/GW1100/GW2000
 * [Weewx_Ecowitt-Gateway-API_Driver](https://repo.w0chp.net/Chipster/Weewx_Ecowitt-Gateway-API_Driver) - *Native* Ecowitt Gateway JSON API Driver. Uses sensor CID's vs. channels for accuracy, and auto-maps sensors to fields. Native weewx install/configure support, in-place upgrades, lightweight and reliable. Tested and running on all `GWnnnn` gateways.
+* or see the uwn extension above for a gateway-less method
 
 ### MQTT
 
