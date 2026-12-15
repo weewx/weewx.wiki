@@ -59,7 +59,7 @@ Drivers typically collect weather data from your hardware.   (Following weewx ar
 * [tracer](https://github.com/matthewwall/weewx-tracer) - Collect data from Tracer solar charge controllers
 * [twi](https://github.com/matthewwall/weewx-twi) - Collect data from Texas Weather Instruments hardware
 * [uradmon](https://github.com/glennmckechnie/weewx-uradmon) - Collect data from a Uradmon Environmental Monitor
-* [uwn](https://github.com/franzenhof/universal-weather-node/blob/main/tools/weewx/README.md) - Collect data from a Universal Weather Node (Heltec WiFi LoRa 32 V4, ESP32-S3), a receiver for Davis, Ecowitt / Fine Offset, Bresser and TFA / LaCrosse wireless sensors; live loop packets plus the node's own archive records, with backfill after outages
+* [uwn](https://github.com/franzenhof/universal-weather-node/blob/main/tools/weewx/README.md) - Collect data from a [Universal Weather Node](https://github.com/franzenhof/universal-weather-node) (Heltec WiFi LoRa 32 V4, ESP32-S3), a receiver for Davis, Ecowitt / Fine Offset, Bresser and TFA / LaCrosse wireless sensors; live loop packets plus the node's own archive records, with backfill after outages
 * [vedirect](https://github.com/matthewwall/weewx-vedirect) - Collect data from Victron MPPT solar/battery controller
 * [w820](https://github.com/daduke/ventusw820) - Collect data from Ventus W820 bluetooth station
 * [wanet](https://sourceforge.net/projects/wariome11) - Collect data from Wanet Wario ME11/12 meteo station
