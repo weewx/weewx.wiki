@@ -3,7 +3,7 @@
 https://stations.meteo-services.com/
 
 2026-12-10 Relaunch completed with 10 day detailed station-forecasts, new algorithms, new design, new services for Europe, Radar ... 
-Just have look ans try 
+Just have look and try.
 
 More than 30 years of experience in marine-, agrarian- and media- weather forecasting give us the ability to provide you with the most precise and applicable weather service and data base for your weather predictions.
 
