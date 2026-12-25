@@ -377,5 +377,6 @@ Architecturally these are uploaders, but the point is to send alerts from weewx 
 
 ## Services that don't fit standard categories
 
+* [MQTTReplicate](https://github.com/weewx-mqtt/replicate) - Driver and service that replicates WeeWX databases using V5 of MQTT.
 * [SetProcessName](https://github.com/knight-of-ni/WeeWX-SetProcessName) -  Set the WeeWX process name to a user-specified value at startup
 
